@@ -1,0 +1,401 @@
+sub_id,customer_id,restaurant_id,plan_type,meals_per_week,price_per_week_aed,start_date,end_date,status,menu_variant,weeks_active,revenue_aed,cancellation_reason
+S0001,C01357,R_B,Lite,3,102,2025-07-28,2025-12-08,cancelled,rotating,19,1938,Found alternative
+S0002,C00658,R_B,Lite,3,102,2025-06-09,2025-08-25,cancelled,rotating,11,1122,No reason given
+S0003,C00797,R_A,Standard,5,155,2025-10-06,,active,rotating,29,4495,
+S0004,C01999,R_D,Standard,5,155,2025-09-22,2025-12-15,cancelled,fixed,12,1860,Menu repetitive
+S0005,C00109,R_A,Lite,3,102,2025-08-04,2026-02-09,cancelled,rotating,27,2754,No reason given
+S0006,C00016,R_C,Lite,3,102,2026-02-16,,active,fixed,10,1020,
+S0007,C01116,R_B,Lite,3,102,2026-03-02,,active,rotating,8,816,
+S0008,C01174,R_A,Lite,3,102,2026-02-02,2026-04-27,cancelled,rotating,12,1224,Found alternative
+S0009,C00335,R_D,Lite,3,102,2026-03-09,,active,fixed,7,714,
+S0010,C00430,R_A,Lite,3,102,2025-08-11,2026-01-12,cancelled,rotating,22,2244,Moving / travelling
+S0011,C01717,R_B,Pro,7,203,2025-06-23,,active,rotating,44,8932,
+S0012,C00308,R_A,Lite,3,102,2025-09-01,,active,rotating,34,3468,
+S0013,C01496,R_A,Pro,7,203,2025-07-28,,active,rotating,39,7917,
+S0014,C00465,R_D,Pro,7,203,2025-09-22,2026-03-30,cancelled,fixed,27,5481,No reason given
+S0015,C01428,R_B,Pro,7,203,2025-05-26,2026-01-05,cancelled,rotating,32,6496,No reason given
+S0016,C00955,R_C,Pro,7,203,2025-10-27,2026-01-26,cancelled,fixed,13,2639,Menu repetitive
+S0017,C00745,R_A,Lite,3,102,2025-06-16,2025-11-24,cancelled,rotating,23,2346,No reason given
+S0018,C00234,R_B,Lite,3,102,2025-10-13,2026-01-19,cancelled,rotating,14,1428,Too expensive
+S0019,C00164,R_B,Standard,5,155,2026-03-16,,active,rotating,6,930,
+S0020,C01370,R_C,Standard,5,155,2025-11-17,2026-04-06,cancelled,fixed,20,3100,Too expensive
+S0021,C01520,R_A,Standard,5,155,2026-01-19,,active,rotating,14,2170,
+S0022,C00396,R_A,Lite,3,102,2025-10-06,,active,rotating,29,2958,
+S0023,C00439,R_B,Lite,3,102,2025-09-15,,active,rotating,32,3264,
+S0024,C01323,R_B,Lite,3,102,2025-05-19,2026-01-05,cancelled,rotating,33,3366,Too expensive
+S0025,C01837,R_D,Standard,5,155,2025-10-20,2026-04-27,cancelled,fixed,27,4185,Menu repetitive
+S0026,C00450,R_C,Pro,7,203,2025-10-06,2025-12-01,cancelled,fixed,8,1624,Moving / travelling
+S0027,C01049,R_B,Standard,5,155,2025-07-28,,active,rotating,39,6045,
+S0028,C01729,R_A,Standard,5,155,2025-04-28,2025-11-17,cancelled,rotating,29,4495,Delivery issues
+S0029,C00668,R_A,Pro,7,203,2025-09-15,2026-01-12,cancelled,rotating,17,3451,Delivery issues
+S0030,C01304,R_C,Standard,5,155,2025-08-25,2026-02-23,cancelled,fixed,26,4030,Too expensive
+S0031,C01441,R_B,Pro,7,203,2025-11-24,,active,rotating,22,4466,
+S0032,C01462,R_A,Standard,5,155,2025-05-19,2025-08-18,cancelled,rotating,13,2015,Found alternative
+S0033,C00252,R_B,Standard,5,155,2026-03-09,,active,rotating,7,1085,
+S0034,C01080,R_B,Lite,3,102,2025-07-28,2026-01-05,cancelled,rotating,23,2346,Menu repetitive
+S0035,C00247,R_A,Standard,5,155,2025-07-07,2025-11-17,cancelled,rotating,19,2945,No reason given
+S0036,C00216,R_A,Standard,5,155,2026-02-09,,active,rotating,11,1705,
+S0037,C01577,R_D,Lite,3,102,2025-09-29,2026-01-05,cancelled,fixed,14,1428,Delivery issues
+S0038,C01153,R_B,Lite,3,102,2025-12-01,2026-03-23,cancelled,rotating,16,1632,No reason given
+S0039,C01745,R_C,Standard,5,155,2025-05-19,2025-09-29,cancelled,fixed,19,2945,Too expensive
+S0040,C00959,R_A,Lite,3,102,2025-07-14,2026-01-05,cancelled,rotating,25,2550,Found alternative
+S0041,C01680,R_D,Lite,3,102,2025-09-01,2026-02-09,cancelled,fixed,23,2346,Found alternative
+S0042,C01374,R_D,Standard,5,155,2026-01-05,,active,fixed,16,2480,
+S0043,C01087,R_D,Standard,5,155,2026-02-16,,active,fixed,10,1550,
+S0044,C00783,R_C,Standard,5,155,2025-05-12,2025-10-20,cancelled,fixed,23,3565,Found alternative
+S0045,C01692,R_A,Standard,5,155,2025-07-07,2026-01-19,cancelled,rotating,28,4340,Found alternative
+S0046,C00594,R_C,Standard,5,155,2025-12-29,2026-03-30,cancelled,fixed,13,2015,Found alternative
+S0047,C01350,R_C,Standard,5,155,2025-05-05,2025-09-22,cancelled,fixed,20,3100,Moving / travelling
+S0048,C01656,R_B,Standard,5,155,2025-11-10,,active,rotating,24,3720,
+S0049,C01638,R_A,Standard,5,155,2026-03-16,,active,rotating,6,930,
+S0050,C00718,R_B,Pro,7,203,2025-07-14,2026-03-09,cancelled,rotating,34,6902,Delivery issues
+S0051,C01040,R_A,Standard,5,155,2026-01-26,2026-04-13,cancelled,rotating,11,1705,Moving / travelling
+S0052,C01360,R_B,Pro,7,203,2025-08-25,,active,rotating,35,7105,
+S0053,C00828,R_B,Lite,3,102,2026-01-12,2026-04-20,cancelled,rotating,14,1428,Delivery issues
+S0054,C00964,R_A,Pro,7,203,2025-09-22,2026-03-30,cancelled,rotating,27,5481,Menu repetitive
+S0055,C00619,R_D,Standard,5,155,2026-03-02,,active,fixed,8,1240,
+S0056,C01125,R_A,Lite,3,102,2025-09-29,2025-11-17,cancelled,rotating,7,714,No reason given
+S0057,C00302,R_D,Lite,3,102,2025-10-20,2025-12-15,cancelled,fixed,8,816,Too expensive
+S0058,C01143,R_B,Lite,3,102,2025-07-28,,active,rotating,39,3978,
+S0059,C00774,R_B,Pro,7,203,2025-06-02,2025-08-04,cancelled,rotating,9,1827,Menu repetitive
+S0060,C01704,R_A,Pro,7,203,2025-05-19,2026-04-27,cancelled,rotating,49,9947,Too expensive
+S0061,C01785,R_D,Standard,5,155,2025-09-22,,active,fixed,31,4805,
+S0062,C00311,R_B,Pro,7,203,2025-05-19,2025-10-06,cancelled,rotating,20,4060,Found alternative
+S0063,C01440,R_A,Standard,5,155,2026-01-26,,active,rotating,13,2015,
+S0064,C00325,R_B,Standard,5,155,2025-06-16,2026-02-23,cancelled,rotating,36,5580,No reason given
+S0065,C00683,R_C,Pro,7,203,2025-08-11,2025-11-17,cancelled,fixed,14,2842,Too expensive
+S0066,C00586,R_B,Lite,3,102,2025-06-09,,active,rotating,46,4692,
+S0067,C00514,R_B,Standard,5,155,2026-01-26,,active,rotating,13,2015,
+S0068,C00026,R_C,Standard,5,155,2025-06-09,2025-06-30,cancelled,fixed,3,465,Too expensive
+S0069,C00021,R_B,Pro,7,203,2025-10-27,2026-03-23,cancelled,rotating,21,4263,Moving / travelling
+S0070,C01193,R_C,Standard,5,155,2026-02-09,,active,fixed,11,1705,
+S0071,C01772,R_C,Lite,3,102,2025-12-29,,active,fixed,17,1734,
+S0072,C00027,R_B,Standard,5,155,2025-09-08,,active,rotating,33,5115,
+S0073,C01951,R_C,Lite,3,102,2025-06-09,2025-11-24,cancelled,fixed,24,2448,Too expensive
+S0074,C00651,R_B,Lite,3,102,2025-07-28,,active,rotating,39,3978,
+S0075,C00674,R_B,Lite,3,102,2025-07-21,2025-12-08,cancelled,rotating,20,2040,Delivery issues
+S0076,C01502,R_D,Standard,5,155,2025-12-22,,active,fixed,18,2790,
+S0077,C00424,R_B,Pro,7,203,2025-09-01,,active,rotating,34,6902,
+S0078,C01882,R_B,Pro,7,203,2025-06-30,2025-09-29,cancelled,rotating,13,2639,Menu repetitive
+S0079,C00813,R_D,Pro,7,203,2026-01-26,,active,fixed,13,2639,
+S0080,C00001,R_D,Standard,5,155,2026-01-05,,active,fixed,16,2480,
+S0081,C00529,R_B,Pro,7,203,2026-03-09,,active,rotating,7,1421,
+S0082,C01866,R_C,Standard,5,155,2025-07-14,2025-08-25,cancelled,fixed,6,930,Menu repetitive
+S0083,C00567,R_C,Standard,5,155,2026-03-02,,active,fixed,8,1240,
+S0084,C01800,R_B,Standard,5,155,2025-06-30,2025-08-04,cancelled,rotating,5,775,Menu repetitive
+S0085,C00062,R_B,Lite,3,102,2025-11-24,2026-03-09,cancelled,rotating,15,1530,Too expensive
+S0086,C00469,R_C,Lite,3,102,2025-08-11,2026-02-02,cancelled,fixed,25,2550,No reason given
+S0087,C01394,R_C,Standard,5,155,2025-08-11,2025-12-22,cancelled,fixed,19,2945,Menu repetitive
+S0088,C00686,R_A,Pro,7,203,2025-10-06,,active,rotating,29,5887,
+S0089,C00694,R_D,Lite,3,102,2026-02-09,2026-03-09,cancelled,fixed,4,408,Too expensive
+S0090,C00961,R_A,Standard,5,155,2025-07-07,2025-12-15,cancelled,rotating,23,3565,No reason given
+S0091,C00963,R_D,Standard,5,155,2026-01-19,,active,fixed,14,2170,
+S0092,C00849,R_B,Standard,5,155,2025-10-20,2026-01-12,cancelled,rotating,12,1860,Too expensive
+S0093,C01530,R_C,Standard,5,155,2026-03-02,,active,fixed,8,1240,
+S0094,C01480,R_A,Pro,7,203,2026-02-02,,active,rotating,12,2436,
+S0095,C00494,R_D,Pro,7,203,2025-09-15,2025-12-22,cancelled,fixed,14,2842,Found alternative
+S0096,C01017,R_B,Lite,3,102,2025-10-27,2026-01-12,cancelled,rotating,11,1122,No reason given
+S0097,C01023,R_C,Pro,7,203,2025-11-10,2026-02-16,cancelled,fixed,14,2842,Menu repetitive
+S0098,C01365,R_C,Standard,5,155,2025-05-19,2025-06-30,cancelled,fixed,6,930,Menu repetitive
+S0099,C01641,R_B,Pro,7,203,2025-09-22,2025-10-13,cancelled,rotating,3,609,Moving / travelling
+S0100,C00187,R_B,Lite,3,102,2025-07-14,2025-11-10,cancelled,rotating,17,1734,Moving / travelling
+S0101,C00697,R_B,Pro,7,203,2026-01-12,2026-03-30,cancelled,rotating,11,2233,No reason given
+S0102,C00513,R_B,Pro,7,203,2025-11-17,2026-03-09,cancelled,rotating,16,3248,Portion size
+S0103,C01230,R_A,Standard,5,155,2026-01-26,2026-03-30,cancelled,rotating,9,1395,Found alternative
+S0104,C00081,R_A,Standard,5,155,2025-06-02,2026-04-13,cancelled,rotating,45,6975,Menu repetitive
+S0105,C01037,R_B,Lite,3,102,2025-09-01,2025-10-20,cancelled,rotating,7,714,Too expensive
+S0106,C01922,R_B,Lite,3,102,2026-02-02,,active,rotating,12,1224,
+S0107,C01526,R_A,Standard,5,155,2025-05-12,2025-10-20,cancelled,rotating,23,3565,Delivery issues
+S0108,C00775,R_C,Standard,5,155,2025-05-05,2025-05-26,cancelled,fixed,3,465,No reason given
+S0109,C00504,R_B,Standard,5,155,2025-06-16,2026-02-02,cancelled,rotating,33,5115,Portion size
+S0110,C01790,R_C,Pro,7,203,2025-07-14,2026-01-05,cancelled,fixed,25,5075,Delivery issues
+S0111,C00321,R_A,Pro,7,203,2025-12-22,2026-01-26,cancelled,rotating,5,1015,Portion size
+S0112,C01990,R_B,Standard,5,155,2025-09-29,2026-02-09,cancelled,rotating,19,2945,Too expensive
+S0113,C01531,R_C,Standard,5,155,2025-09-01,2026-01-12,cancelled,fixed,19,2945,Too expensive
+S0114,C01489,R_C,Lite,3,102,2026-02-09,2026-04-20,cancelled,fixed,10,1020,Too expensive
+S0115,C00388,R_D,Lite,3,102,2025-08-04,2025-12-01,cancelled,fixed,17,1734,Too expensive
+S0116,C00985,R_A,Lite,3,102,2025-12-29,2026-04-13,cancelled,rotating,15,1530,No reason given
+S0117,C01952,R_C,Lite,3,102,2026-01-12,2026-03-16,cancelled,fixed,9,918,Moving / travelling
+S0118,C00107,R_B,Pro,7,203,2025-05-05,,active,rotating,51,10353,
+S0119,C01150,R_A,Standard,5,155,2025-06-16,2025-11-17,cancelled,rotating,22,3410,Menu repetitive
+S0120,C01678,R_D,Standard,5,155,2025-12-01,2026-04-06,cancelled,fixed,18,2790,Too expensive
+S0121,C01838,R_C,Lite,3,102,2025-11-10,2026-01-19,cancelled,fixed,10,1020,Delivery issues
+S0122,C00356,R_C,Standard,5,155,2025-07-28,2025-12-22,cancelled,fixed,21,3255,Menu repetitive
+S0123,C01630,R_A,Pro,7,203,2026-02-16,,active,rotating,10,2030,
+S0124,C01933,R_C,Standard,5,155,2025-09-15,2025-11-03,cancelled,fixed,7,1085,Too expensive
+S0125,C01812,R_D,Lite,3,102,2026-02-02,,active,fixed,12,1224,
+S0126,C00564,R_A,Pro,7,203,2025-09-15,2026-02-02,cancelled,rotating,20,4060,Too expensive
+S0127,C00111,R_B,Standard,5,155,2026-03-16,,active,rotating,6,930,
+S0128,C01783,R_C,Pro,7,203,2025-07-21,2025-09-22,cancelled,fixed,9,1827,Moving / travelling
+S0129,C00870,R_A,Standard,5,155,2025-06-02,2026-02-02,cancelled,rotating,35,5425,No reason given
+S0130,C01341,R_A,Lite,3,102,2026-02-02,2026-04-13,cancelled,rotating,10,1020,Portion size
+S0131,C00296,R_B,Standard,5,155,2025-07-28,2026-03-23,cancelled,rotating,34,5270,Found alternative
+S0132,C00010,R_C,Lite,3,102,2025-05-19,2025-08-11,cancelled,fixed,12,1224,Delivery issues
+S0133,C01977,R_C,Pro,7,203,2025-06-09,2025-07-28,cancelled,fixed,7,1421,Portion size
+S0134,C01065,R_B,Lite,3,102,2025-11-10,,active,rotating,24,2448,
+S0135,C01351,R_A,Lite,3,102,2026-01-19,,active,rotating,14,1428,
+S0136,C01700,R_C,Lite,3,102,2026-02-16,,active,fixed,10,1020,
+S0137,C01433,R_A,Standard,5,155,2026-02-02,,active,rotating,12,1860,
+S0138,C01594,R_A,Pro,7,203,2025-08-11,2026-01-26,cancelled,rotating,24,4872,Found alternative
+S0139,C00423,R_C,Lite,3,102,2025-08-11,2025-10-27,cancelled,fixed,11,1122,No reason given
+S0140,C01699,R_B,Lite,3,102,2025-06-02,,active,rotating,47,4794,
+S0141,C01935,R_A,Pro,7,203,2025-10-06,2026-02-09,cancelled,rotating,18,3654,Too expensive
+S0142,C00553,R_A,Pro,7,203,2025-10-06,,active,rotating,29,5887,
+S0143,C01937,R_C,Standard,5,155,2025-05-05,2025-12-29,cancelled,fixed,34,5270,Too expensive
+S0144,C00395,R_C,Lite,3,102,2025-10-27,2025-12-01,cancelled,fixed,5,510,Too expensive
+S0145,C00218,R_A,Lite,3,102,2026-01-12,,active,rotating,15,1530,
+S0146,C01113,R_B,Lite,3,102,2025-12-29,,active,rotating,17,1734,
+S0147,C00621,R_B,Standard,5,155,2025-11-03,,active,rotating,25,3875,
+S0148,C01803,R_B,Standard,5,155,2025-10-13,2026-02-02,cancelled,rotating,16,2480,Too expensive
+S0149,C00157,R_C,Standard,5,155,2025-06-30,2025-09-29,cancelled,fixed,13,2015,Too expensive
+S0150,C01921,R_C,Standard,5,155,2025-09-15,2025-12-29,cancelled,fixed,15,2325,Moving / travelling
+S0151,C00496,R_C,Lite,3,102,2025-05-12,2025-12-01,cancelled,fixed,29,2958,Menu repetitive
+S0152,C01152,R_B,Standard,5,155,2025-09-22,2026-03-09,cancelled,rotating,24,3720,Found alternative
+S0153,C01055,R_A,Lite,3,102,2025-12-22,,active,rotating,18,1836,
+S0154,C00766,R_A,Lite,3,102,2026-02-02,,active,rotating,12,1224,
+S0155,C01721,R_C,Lite,3,102,2025-12-29,2026-02-23,cancelled,fixed,8,816,Moving / travelling
+S0156,C00200,R_A,Pro,7,203,2025-12-15,,active,rotating,19,3857,
+S0157,C01364,R_D,Pro,7,203,2025-09-29,,active,fixed,30,6090,
+S0158,C01997,R_A,Pro,7,203,2026-03-02,,active,rotating,8,1624,
+S0159,C00659,R_A,Lite,3,102,2025-07-07,2026-02-09,cancelled,rotating,31,3162,Delivery issues
+S0160,C01634,R_B,Standard,5,155,2025-10-27,,active,rotating,26,4030,
+S0161,C01421,R_C,Standard,5,155,2026-01-19,,active,fixed,14,2170,
+S0162,C01099,R_A,Standard,5,155,2026-02-09,,active,rotating,11,1705,
+S0163,C01244,R_B,Standard,5,155,2025-05-05,2025-09-29,cancelled,rotating,21,3255,Delivery issues
+S0164,C00406,R_C,Pro,7,203,2025-06-23,2025-10-27,cancelled,fixed,18,3654,Portion size
+S0165,C00721,R_D,Pro,7,203,2025-08-25,2026-01-12,cancelled,fixed,20,4060,Found alternative
+S0166,C01732,R_B,Standard,5,155,2025-09-15,,active,rotating,32,4960,
+S0167,C00278,R_B,Pro,7,203,2025-11-24,2026-04-13,cancelled,rotating,20,4060,Found alternative
+S0168,C00832,R_B,Standard,5,155,2025-07-07,,active,rotating,42,6510,
+S0169,C01598,R_A,Standard,5,155,2025-09-08,2026-04-20,cancelled,rotating,32,4960,Too expensive
+S0170,C01956,R_A,Lite,3,102,2025-05-19,2025-12-08,cancelled,rotating,29,2958,Delivery issues
+S0171,C01514,R_C,Standard,5,155,2025-06-30,2025-10-06,cancelled,fixed,14,2170,Delivery issues
+S0172,C01877,R_C,Standard,5,155,2026-01-19,,active,fixed,14,2170,
+S0173,C01965,R_B,Standard,5,155,2025-09-08,2026-03-16,cancelled,rotating,27,4185,Found alternative
+S0174,C01539,R_B,Lite,3,102,2025-11-10,2026-04-06,cancelled,rotating,21,2142,Too expensive
+S0175,C01918,R_D,Pro,7,203,2026-03-16,,active,fixed,6,1218,
+S0176,C00156,R_B,Lite,3,102,2025-09-29,,active,rotating,30,3060,
+S0177,C01129,R_A,Standard,5,155,2025-11-24,2025-12-29,cancelled,rotating,5,775,Too expensive
+S0178,C00266,R_C,Lite,3,102,2026-02-02,,active,fixed,12,1224,
+S0179,C00419,R_A,Standard,5,155,2025-12-08,2026-02-16,cancelled,rotating,10,1550,Menu repetitive
+S0180,C00235,R_A,Lite,3,102,2025-10-27,2026-04-27,cancelled,rotating,26,2652,Delivery issues
+S0181,C01201,R_A,Pro,7,203,2025-09-29,2025-12-22,cancelled,rotating,12,2436,No reason given
+S0182,C01564,R_B,Lite,3,102,2025-08-18,2026-01-05,cancelled,rotating,20,2040,No reason given
+S0183,C01224,R_D,Lite,3,102,2025-08-25,2026-03-30,cancelled,fixed,31,3162,Too expensive
+S0184,C01050,R_A,Lite,3,102,2026-01-19,2026-04-20,cancelled,rotating,13,1326,Delivery issues
+S0185,C00382,R_A,Pro,7,203,2025-10-20,,active,rotating,27,5481,
+S0186,C01013,R_C,Standard,5,155,2026-02-02,2026-04-06,cancelled,fixed,9,1395,Moving / travelling
+S0187,C01346,R_C,Standard,5,155,2025-09-08,2026-01-05,cancelled,fixed,17,2635,Moving / travelling
+S0188,C01892,R_C,Standard,5,155,2025-06-16,2025-07-28,cancelled,fixed,6,930,Found alternative
+S0189,C00853,R_A,Standard,5,155,2026-03-09,,active,rotating,7,1085,
+S0190,C00054,R_A,Pro,7,203,2025-10-06,,active,rotating,29,5887,
+S0191,C01865,R_D,Standard,5,155,2025-10-20,,active,fixed,27,4185,
+S0192,C00597,R_D,Standard,5,155,2026-03-09,,active,fixed,7,1085,
+S0193,C00608,R_B,Standard,5,155,2026-02-23,,active,rotating,9,1395,
+S0194,C00900,R_D,Standard,5,155,2025-11-24,2026-01-05,cancelled,fixed,6,930,Too expensive
+S0195,C00541,R_C,Pro,7,203,2026-02-09,2026-04-06,cancelled,fixed,8,1624,Too expensive
+S0196,C00641,R_C,Pro,7,203,2025-06-16,2025-08-25,cancelled,fixed,10,2030,Found alternative
+S0197,C01383,R_B,Lite,3,102,2025-07-07,2025-10-27,cancelled,rotating,16,1632,Delivery issues
+S0198,C00882,R_B,Lite,3,102,2025-12-01,2026-02-02,cancelled,rotating,9,918,Found alternative
+S0199,C00662,R_C,Lite,3,102,2026-03-09,2026-04-06,cancelled,fixed,4,408,Found alternative
+S0200,C01796,R_B,Pro,7,203,2026-02-23,,active,rotating,9,1827,
+S0201,C00933,R_A,Standard,5,155,2025-08-04,2025-10-13,cancelled,rotating,10,1550,No reason given
+S0202,C01121,R_D,Pro,7,203,2025-09-22,2026-01-26,cancelled,fixed,18,3654,Delivery issues
+S0203,C00742,R_A,Lite,3,102,2026-01-19,2026-03-16,cancelled,rotating,8,816,Too expensive
+S0204,C01911,R_A,Standard,5,155,2025-11-03,2025-12-08,cancelled,rotating,5,775,Found alternative
+S0205,C00094,R_C,Lite,3,102,2025-07-14,2025-10-13,cancelled,fixed,13,1326,Found alternative
+S0206,C00074,R_A,Standard,5,155,2026-01-12,,active,rotating,15,2325,
+S0207,C01030,R_B,Standard,5,155,2025-06-23,2025-12-01,cancelled,rotating,23,3565,Found alternative
+S0208,C01311,R_C,Pro,7,203,2025-06-16,2025-11-03,cancelled,fixed,20,4060,No reason given
+S0209,C01139,R_C,Standard,5,155,2025-12-08,2026-03-16,cancelled,fixed,14,2170,Too expensive
+S0210,C01934,R_B,Lite,3,102,2025-07-28,2026-04-13,cancelled,rotating,37,3774,Menu repetitive
+S0211,C00837,R_A,Lite,3,102,2025-06-02,2025-09-01,cancelled,rotating,13,1326,Delivery issues
+S0212,C01661,R_D,Standard,5,155,2025-09-29,2026-02-16,cancelled,fixed,20,3100,Portion size
+S0213,C01240,R_B,Pro,7,203,2025-06-30,2026-04-13,cancelled,rotating,41,8323,Moving / travelling
+S0214,C00739,R_C,Lite,3,102,2026-02-16,,active,fixed,10,1020,
+S0215,C00866,R_A,Pro,7,203,2025-10-20,,active,rotating,27,5481,
+S0216,C01077,R_C,Lite,3,102,2025-06-30,2025-09-22,cancelled,fixed,12,1224,Too expensive
+S0217,C00854,R_C,Lite,3,102,2025-07-28,2026-01-26,cancelled,fixed,26,2652,Portion size
+S0218,C01014,R_C,Pro,7,203,2025-12-22,,active,fixed,18,3654,
+S0219,C01622,R_D,Lite,3,102,2025-12-15,2026-02-23,cancelled,fixed,10,1020,Too expensive
+S0220,C01689,R_C,Lite,3,102,2025-06-16,2025-10-13,cancelled,fixed,17,1734,Moving / travelling
+S0221,C00509,R_C,Standard,5,155,2025-06-23,2025-09-29,cancelled,fixed,14,2170,Portion size
+S0222,C00158,R_A,Pro,7,203,2026-02-02,,active,rotating,12,2436,
+S0223,C00518,R_B,Pro,7,203,2025-12-29,,active,rotating,17,3451,
+S0224,C01029,R_C,Standard,5,155,2025-07-28,2025-08-25,cancelled,fixed,4,620,Too expensive
+S0225,C00460,R_B,Standard,5,155,2025-11-03,2026-02-02,cancelled,rotating,13,2015,Delivery issues
+S0226,C01451,R_C,Standard,5,155,2025-10-13,2026-03-02,cancelled,fixed,20,3100,Menu repetitive
+S0227,C00127,R_D,Pro,7,203,2025-08-04,2026-01-12,cancelled,fixed,23,4669,Delivery issues
+S0228,C00483,R_A,Standard,5,155,2026-01-05,,active,rotating,16,2480,
+S0229,C00033,R_B,Lite,3,102,2025-06-16,2025-12-15,cancelled,rotating,26,2652,Moving / travelling
+S0230,C00031,R_A,Lite,3,102,2026-01-05,,active,rotating,16,1632,
+S0231,C01209,R_A,Pro,7,203,2025-10-27,,active,rotating,26,5278,
+S0232,C00282,R_A,Standard,5,155,2025-07-14,2026-01-26,cancelled,rotating,28,4340,Too expensive
+S0233,C01903,R_A,Standard,5,155,2025-07-14,2025-12-29,cancelled,rotating,24,3720,Moving / travelling
+S0234,C00646,R_B,Standard,5,155,2025-10-06,,active,rotating,29,4495,
+S0235,C00957,R_C,Standard,5,155,2025-09-22,2025-11-24,cancelled,fixed,9,1395,Moving / travelling
+S0236,C00364,R_B,Lite,3,102,2025-11-17,,active,rotating,23,2346,
+S0237,C01478,R_C,Standard,5,155,2025-07-28,2025-11-24,cancelled,fixed,17,2635,Found alternative
+S0238,C01522,R_D,Pro,7,203,2025-08-04,2025-09-22,cancelled,fixed,7,1421,Moving / travelling
+S0239,C01621,R_D,Pro,7,203,2026-01-05,,active,fixed,16,3248,
+S0240,C01294,R_A,Standard,5,155,2025-06-30,,active,rotating,43,6665,
+S0241,C00289,R_A,Pro,7,203,2025-06-23,2026-04-20,cancelled,rotating,43,8729,Found alternative
+S0242,C00591,R_B,Lite,3,102,2025-06-30,2025-09-22,cancelled,rotating,12,1224,Too expensive
+S0243,C01595,R_D,Lite,3,102,2025-08-11,2026-03-02,cancelled,fixed,29,2958,Moving / travelling
+S0244,C00827,R_B,Standard,5,155,2025-09-29,2026-04-20,cancelled,rotating,29,4495,Delivery issues
+S0245,C00789,R_C,Standard,5,155,2025-11-10,,active,fixed,24,3720,
+S0246,C00161,R_D,Pro,7,203,2025-08-04,2026-01-26,cancelled,fixed,25,5075,Menu repetitive
+S0247,C01504,R_C,Pro,7,203,2025-09-22,2026-03-02,cancelled,fixed,23,4669,Too expensive
+S0248,C00932,R_B,Standard,5,155,2025-07-28,2025-10-20,cancelled,rotating,12,1860,Delivery issues
+S0249,C00734,R_D,Lite,3,102,2025-09-01,2026-03-23,cancelled,fixed,29,2958,Found alternative
+S0250,C01861,R_A,Pro,7,203,2025-08-04,,active,rotating,38,7714,
+S0251,C01741,R_C,Lite,3,102,2025-06-09,2025-10-20,cancelled,fixed,19,1938,No reason given
+S0252,C01797,R_D,Lite,3,102,2026-01-26,,active,fixed,13,1326,
+S0253,C01345,R_C,Standard,5,155,2025-08-04,2025-11-24,cancelled,fixed,16,2480,No reason given
+S0254,C01173,R_B,Lite,3,102,2026-02-09,,active,rotating,11,1122,
+S0255,C00177,R_A,Standard,5,155,2026-01-12,,active,rotating,15,2325,
+S0256,C00550,R_B,Standard,5,155,2025-09-15,,active,rotating,32,4960,
+S0257,C00060,R_A,Standard,5,155,2026-02-09,,active,rotating,11,1705,
+S0258,C01874,R_A,Lite,3,102,2025-12-15,2026-03-30,cancelled,rotating,15,1530,Moving / travelling
+S0259,C00752,R_C,Pro,7,203,2026-01-19,,active,fixed,14,2842,
+S0260,C01315,R_B,Standard,5,155,2025-06-02,2025-09-29,cancelled,rotating,17,2635,No reason given
+S0261,C01340,R_B,Standard,5,155,2025-06-30,2025-10-27,cancelled,rotating,17,2635,Found alternative
+S0262,C01944,R_D,Standard,5,155,2025-11-03,2026-04-13,cancelled,fixed,23,3565,Delivery issues
+S0263,C00979,R_D,Standard,5,155,2025-08-18,2025-11-03,cancelled,fixed,11,1705,Delivery issues
+S0264,C01036,R_A,Lite,3,102,2025-06-30,2025-12-15,cancelled,rotating,24,2448,Moving / travelling
+S0265,C01763,R_B,Pro,7,203,2026-02-09,,active,rotating,11,2233,
+S0266,C01567,R_C,Pro,7,203,2026-01-12,,active,fixed,15,3045,
+S0267,C00387,R_A,Pro,7,203,2025-12-08,,active,rotating,20,4060,
+S0268,C00229,R_A,Standard,5,155,2025-10-27,2026-04-20,cancelled,rotating,25,3875,Too expensive
+S0269,C00120,R_A,Standard,5,155,2025-08-11,2025-11-17,cancelled,rotating,14,2170,Moving / travelling
+S0270,C01813,R_A,Lite,3,102,2025-04-28,2025-10-06,cancelled,rotating,23,2346,Menu repetitive
+S0271,C01829,R_B,Lite,3,102,2025-05-26,2025-10-20,cancelled,rotating,21,2142,Portion size
+S0272,C01321,R_A,Lite,3,102,2025-05-12,,active,rotating,50,5100,
+S0273,C00967,R_A,Standard,5,155,2025-06-30,2025-12-01,cancelled,rotating,22,3410,Menu repetitive
+S0274,C01978,R_B,Pro,7,203,2025-12-29,,active,rotating,17,3451,
+S0275,C00879,R_D,Standard,5,155,2026-01-19,2026-03-23,cancelled,fixed,9,1395,No reason given
+S0276,C00361,R_A,Lite,3,102,2025-05-12,2026-01-26,cancelled,rotating,37,3774,No reason given
+S0277,C00179,R_C,Lite,3,102,2025-08-11,2026-04-06,cancelled,fixed,34,3468,Too expensive
+S0278,C01998,R_B,Lite,3,102,2025-07-14,2025-09-29,cancelled,rotating,11,1122,Moving / travelling
+S0279,C01225,R_A,Pro,7,203,2025-09-15,,active,rotating,32,6496,
+S0280,C01000,R_B,Standard,5,155,2025-09-22,,active,rotating,31,4805,
+S0281,C00457,R_D,Lite,3,102,2025-12-22,,active,fixed,18,1836,
+S0282,C01654,R_C,Pro,7,203,2025-05-05,2025-09-22,cancelled,fixed,20,4060,Menu repetitive
+S0283,C01541,R_C,Lite,3,102,2025-08-18,2025-09-29,cancelled,fixed,6,612,Found alternative
+S0284,C00359,R_B,Pro,7,203,2026-02-02,,active,rotating,12,2436,
+S0285,C01332,R_B,Lite,3,102,2025-08-11,2025-11-17,cancelled,rotating,14,1428,Menu repetitive
+S0286,C00803,R_C,Lite,3,102,2025-06-23,2025-08-25,cancelled,fixed,9,918,Delivery issues
+S0287,C01278,R_C,Standard,5,155,2025-12-01,,active,fixed,21,3255,
+S0288,C01679,R_A,Lite,3,102,2026-03-16,,active,rotating,6,612,
+S0289,C01506,R_B,Standard,5,155,2025-08-04,,active,rotating,38,5890,
+S0290,C00549,R_D,Lite,3,102,2025-11-17,2026-01-05,cancelled,fixed,7,714,Portion size
+S0291,C01228,R_A,Standard,5,155,2025-05-19,2025-12-29,cancelled,rotating,32,4960,Moving / travelling
+S0292,C01376,R_A,Standard,5,155,2025-07-14,2025-09-15,cancelled,rotating,9,1395,Found alternative
+S0293,C00862,R_A,Lite,3,102,2025-05-05,2025-10-20,cancelled,rotating,24,2448,Moving / travelling
+S0294,C00323,R_A,Standard,5,155,2025-12-08,,active,rotating,20,3100,
+S0295,C00092,R_B,Standard,5,155,2025-09-08,2026-02-16,cancelled,rotating,23,3565,Found alternative
+S0296,C00823,R_B,Lite,3,102,2026-01-19,,active,rotating,14,1428,
+S0297,C00333,R_B,Standard,5,155,2026-03-02,2026-04-06,cancelled,rotating,5,775,Too expensive
+S0298,C01111,R_D,Lite,3,102,2025-12-22,2026-03-16,cancelled,fixed,12,1224,No reason given
+S0299,C00571,R_A,Pro,7,203,2025-05-26,2026-04-06,cancelled,rotating,45,9135,Delivery issues
+S0300,C00398,R_B,Standard,5,155,2025-05-19,2025-07-21,cancelled,rotating,9,1395,Too expensive
+S0301,C00735,R_C,Pro,7,203,2025-11-17,2026-01-12,cancelled,fixed,8,1624,Menu repetitive
+S0302,C01010,R_B,Lite,3,102,2025-10-27,2025-12-01,cancelled,rotating,5,510,Delivery issues
+S0303,C00362,R_A,Lite,3,102,2026-02-09,,active,rotating,11,1122,
+S0304,C01869,R_C,Lite,3,102,2025-12-29,,active,fixed,17,1734,
+S0305,C00543,R_C,Standard,5,155,2025-11-10,2026-04-27,cancelled,fixed,24,3720,Menu repetitive
+S0306,C01142,R_B,Standard,5,155,2025-09-29,,active,rotating,30,4650,
+S0307,C01774,R_A,Standard,5,155,2025-05-05,2025-07-28,cancelled,rotating,12,1860,Moving / travelling
+S0308,C00122,R_B,Lite,3,102,2025-04-28,2025-08-11,cancelled,rotating,15,1530,Too expensive
+S0309,C01208,R_C,Pro,7,203,2025-07-07,2025-10-13,cancelled,fixed,14,2842,Moving / travelling
+S0310,C00889,R_B,Standard,5,155,2025-09-22,,active,rotating,31,4805,
+S0311,C01348,R_C,Lite,3,102,2025-07-21,2025-10-27,cancelled,fixed,14,1428,Moving / travelling
+S0312,C01889,R_B,Standard,5,155,2025-07-21,2025-09-29,cancelled,rotating,10,1550,Too expensive
+S0313,C01885,R_A,Lite,3,102,2025-09-29,2026-04-13,cancelled,rotating,28,2856,Too expensive
+S0314,C00940,R_B,Lite,3,102,2025-06-09,2026-01-19,cancelled,rotating,32,3264,Found alternative
+S0315,C00263,R_C,Pro,7,203,2025-05-05,2025-07-07,cancelled,fixed,9,1827,Delivery issues
+S0316,C01961,R_C,Standard,5,155,2025-11-03,2026-03-16,cancelled,fixed,19,2945,Menu repetitive
+S0317,C01633,R_B,Standard,5,155,2025-12-08,2026-04-13,cancelled,rotating,18,2790,Found alternative
+S0318,C01855,R_D,Lite,3,102,2026-02-09,,active,fixed,11,1122,
+S0319,C01200,R_A,Standard,5,155,2026-01-05,2026-03-16,cancelled,rotating,10,1550,Too expensive
+S0320,C01375,R_B,Standard,5,155,2025-11-10,,active,rotating,24,3720,
+S0321,C00787,R_D,Lite,3,102,2026-03-09,,active,fixed,7,714,
+S0322,C01694,R_B,Lite,3,102,2025-07-14,2025-12-01,cancelled,rotating,20,2040,Moving / travelling
+S0323,C00443,R_B,Pro,7,203,2025-07-28,2026-02-02,cancelled,rotating,27,5481,Found alternative
+S0324,C00413,R_A,Pro,7,203,2025-07-21,2026-03-09,cancelled,rotating,33,6699,Moving / travelling
+S0325,C00741,R_B,Standard,5,155,2025-05-05,2025-10-27,cancelled,rotating,25,3875,Portion size
+S0326,C00221,R_B,Standard,5,155,2025-06-30,2026-03-16,cancelled,rotating,37,5735,Delivery issues
+S0327,C01159,R_A,Standard,5,155,2025-12-15,2026-01-12,cancelled,rotating,4,620,No reason given
+S0328,C00935,R_D,Pro,7,203,2025-11-17,,active,fixed,23,4669,
+S0329,C00869,R_C,Lite,3,102,2025-07-14,2025-10-20,cancelled,fixed,14,1428,Too expensive
+S0330,C00256,R_C,Pro,7,203,2025-05-19,2025-08-18,cancelled,fixed,13,2639,Menu repetitive
+S0331,C00574,R_C,Standard,5,155,2025-10-13,2025-11-03,cancelled,fixed,3,465,Found alternative
+S0332,C01146,R_C,Standard,5,155,2025-09-15,2025-12-15,cancelled,fixed,13,2015,Menu repetitive
+S0333,C01494,R_B,Pro,7,203,2025-11-17,,active,rotating,23,4669,
+S0334,C01117,R_D,Lite,3,102,2025-10-06,,active,fixed,29,2958,
+S0335,C00160,R_A,Lite,3,102,2025-05-12,,active,rotating,50,5100,
+S0336,C01398,R_D,Pro,7,203,2025-09-29,2025-12-15,cancelled,fixed,11,2233,Menu repetitive
+S0337,C01676,R_B,Standard,5,155,2025-06-23,2025-10-13,cancelled,rotating,16,2480,Too expensive
+S0338,C00274,R_B,Standard,5,155,2025-09-01,2026-01-19,cancelled,rotating,20,3100,Moving / travelling
+S0339,C00536,R_B,Standard,5,155,2025-05-05,2026-04-13,cancelled,rotating,49,7595,Delivery issues
+S0340,C00643,R_B,Pro,7,203,2025-12-15,2026-02-23,cancelled,rotating,10,2030,Menu repetitive
+S0341,C01535,R_C,Pro,7,203,2025-11-24,2026-04-20,cancelled,fixed,21,4263,Delivery issues
+S0342,C01161,R_B,Standard,5,155,2025-08-11,2025-11-17,cancelled,rotating,14,2170,Delivery issues
+S0343,C00454,R_C,Lite,3,102,2025-10-20,2025-11-17,cancelled,fixed,4,408,Too expensive
+S0344,C00602,R_D,Lite,3,102,2025-08-11,2026-02-16,cancelled,fixed,27,2754,Too expensive
+S0345,C01979,R_B,Lite,3,102,2025-06-16,2025-08-25,cancelled,rotating,10,1020,Moving / travelling
+S0346,C00255,R_A,Standard,5,155,2025-08-25,2026-01-19,cancelled,rotating,21,3255,Too expensive
+S0347,C01932,R_A,Standard,5,155,2026-03-02,,active,rotating,8,1240,
+S0348,C01811,R_D,Lite,3,102,2025-08-04,2026-04-20,cancelled,fixed,37,3774,Found alternative
+S0349,C00559,R_C,Standard,5,155,2025-11-03,2026-02-16,cancelled,fixed,15,2325,Moving / travelling
+S0350,C00738,R_B,Lite,3,102,2025-07-07,2026-04-06,cancelled,rotating,39,3978,Too expensive
+S0351,C00942,R_B,Pro,7,203,2025-09-01,,active,rotating,34,6902,
+S0352,C01267,R_B,Pro,7,203,2025-08-04,2025-12-15,cancelled,rotating,19,3857,Delivery issues
+S0353,C00007,R_B,Pro,7,203,2025-12-08,,active,rotating,20,4060,
+S0354,C01241,R_C,Standard,5,155,2026-02-23,,active,fixed,9,1395,
+S0355,C01118,R_A,Lite,3,102,2025-05-05,2025-06-16,cancelled,rotating,6,612,Portion size
+S0356,C01138,R_D,Standard,5,155,2026-03-02,,active,fixed,8,1240,
+S0357,C00183,R_D,Standard,5,155,2025-08-11,2025-12-29,cancelled,fixed,20,3100,Too expensive
+S0358,C01094,R_C,Standard,5,155,2025-10-20,2025-11-10,cancelled,fixed,3,465,No reason given
+S0359,C00809,R_C,Lite,3,102,2025-08-18,2025-10-27,cancelled,fixed,10,1020,Delivery issues
+S0360,C01493,R_A,Pro,7,203,2025-07-21,2025-11-24,cancelled,rotating,18,3654,Delivery issues
+S0361,C01949,R_A,Standard,5,155,2025-11-24,,active,rotating,22,3410,
+S0362,C00150,R_C,Standard,5,155,2025-10-13,2026-04-27,cancelled,fixed,28,4340,Portion size
+S0363,C00814,R_A,Standard,5,155,2025-07-14,2025-11-10,cancelled,rotating,17,2635,Too expensive
+S0364,C00318,R_B,Pro,7,203,2025-09-22,,active,rotating,31,6293,
+S0365,C00339,R_C,Pro,7,203,2025-08-11,2025-11-17,cancelled,fixed,14,2842,Moving / travelling
+S0366,C01279,R_D,Lite,3,102,2025-11-03,,active,fixed,25,2550,
+S0367,C00367,R_B,Pro,7,203,2025-06-09,2026-03-09,cancelled,rotating,39,7917,Delivery issues
+S0368,C01434,R_B,Standard,5,155,2025-12-08,,active,rotating,20,3100,
+S0369,C00976,R_B,Standard,5,155,2025-11-10,2025-12-08,cancelled,rotating,4,620,Too expensive
+S0370,C01245,R_B,Lite,3,102,2025-12-15,2026-03-16,cancelled,rotating,13,1326,No reason given
+S0371,C00487,R_C,Lite,3,102,2025-07-21,2026-01-26,cancelled,fixed,27,2754,Moving / travelling
+S0372,C00159,R_B,Pro,7,203,2025-07-28,,active,rotating,39,7917,
+S0373,C01095,R_D,Standard,5,155,2025-11-17,2026-04-20,cancelled,fixed,22,3410,Delivery issues
+S0374,C01058,R_C,Pro,7,203,2025-05-19,2025-10-13,cancelled,fixed,21,4263,Menu repetitive
+S0375,C00962,R_C,Lite,3,102,2025-08-04,2025-10-20,cancelled,fixed,11,1122,Too expensive
+S0376,C00918,R_A,Standard,5,155,2025-12-15,,active,rotating,19,2945,
+S0377,C00228,R_A,Lite,3,102,2025-08-11,,active,rotating,37,3774,
+S0378,C01449,R_A,Pro,7,203,2025-09-15,2025-11-03,cancelled,rotating,7,1421,No reason given
+S0379,C00949,R_A,Standard,5,155,2025-06-09,2025-10-27,cancelled,rotating,20,3100,Too expensive
+S0380,C00129,R_C,Pro,7,203,2026-02-23,,active,fixed,9,1827,
+S0381,C00699,R_B,Standard,5,155,2026-03-09,,active,rotating,7,1085,
+S0382,C00804,R_B,Lite,3,102,2025-08-25,2025-11-03,cancelled,rotating,10,1020,Delivery issues
+S0383,C00065,R_C,Standard,5,155,2025-12-15,2026-04-06,cancelled,fixed,16,2480,Found alternative
+S0384,C00476,R_C,Standard,5,155,2025-05-19,2025-07-21,cancelled,fixed,9,1395,Too expensive
+S0385,C00254,R_A,Standard,5,155,2026-02-09,,active,rotating,11,1705,
+S0386,C00047,R_A,Pro,7,203,2025-06-23,2026-03-30,cancelled,rotating,40,8120,Portion size
+S0387,C01486,R_D,Pro,7,203,2026-01-19,2026-03-16,cancelled,fixed,8,1624,Menu repetitive
+S0388,C01580,R_B,Lite,3,102,2025-04-28,2025-08-11,cancelled,rotating,15,1530,Too expensive
+S0389,C00931,R_D,Pro,7,203,2025-11-17,,active,fixed,23,4669,
+S0390,C00507,R_A,Standard,5,155,2025-07-28,2025-12-22,cancelled,rotating,21,3255,Portion size
+S0391,C00716,R_C,Lite,3,102,2025-11-03,2025-12-22,cancelled,fixed,7,714,Found alternative
+S0392,C01964,R_C,Lite,3,102,2025-10-20,2026-02-09,cancelled,fixed,16,1632,Moving / travelling
+S0393,C01775,R_C,Pro,7,203,2025-05-05,2025-10-27,cancelled,fixed,25,5075,Found alternative
+S0394,C01982,R_B,Standard,5,155,2025-10-13,2025-12-01,cancelled,rotating,7,1085,Menu repetitive
+S0395,C00286,R_A,Pro,7,203,2025-06-30,2026-02-16,cancelled,rotating,33,6699,Menu repetitive
+S0396,C01742,R_C,Lite,3,102,2025-08-04,2026-01-19,cancelled,fixed,24,2448,Too expensive
+S0397,C00005,R_A,Lite,3,102,2025-08-18,2025-11-03,cancelled,rotating,11,1122,No reason given
+S0398,C00715,R_C,Standard,5,155,2025-07-07,2025-11-17,cancelled,fixed,19,2945,Too expensive
+S0399,C00566,R_D,Pro,7,203,2026-02-02,,active,fixed,12,2436,
+S0400,C00116,R_B,Pro,7,203,2025-06-02,,active,rotating,47,9541,

@@ -1,0 +1,56 @@
+item_id,restaurant_id,item_name,cuisine,category,is_veg,price_aed,item_cost_aed,prep_time_min
+R_A_I001,R_A,Hyderabadi Chicken Biryani,Indian,main,0,33.0,13.09,22
+R_A_I002,R_A,Butter Chicken,Indian,main,0,35.0,13.17,18
+R_A_I003,R_A,Paneer Tikka Masala,Indian,main,1,30.0,12.05,17
+R_A_I004,R_A,Dal Makhani,Indian,main,1,23.0,9.02,15
+R_A_I005,R_A,Chicken Tikka,Indian,starter,0,27.0,7.57,14
+R_A_I006,R_A,Garlic Naan,Indian,side,1,9.0,2.42,6
+R_A_I007,R_A,Raita,Indian,side,1,9.0,2.34,3
+R_A_I008,R_A,Gulab Jamun,Indian,dessert,1,13.0,3.81,4
+R_A_I009,R_A,Mango Lassi,Indian,beverage,1,12.0,1.69,4
+R_A_I010,R_A,Kung Pao Chicken,Chinese,main,0,32.0,12.06,16
+R_A_I011,R_A,Veg Hakka Noodles,Chinese,main,1,23.0,8.56,13
+R_A_I012,R_A,Chicken Fried Rice,Chinese,main,0,24.0,9.74,13
+R_A_I013,R_A,Spring Rolls,Chinese,starter,1,17.0,5.22,9
+R_A_I014,R_A,Beef Burrito,Mexican,main,0,35.0,13.99,15
+R_A_I015,R_A,Loaded Nachos,Mexican,starter,1,24.0,7.13,10
+R_A_I016,R_A,Lamb Machboos,Emirati,main,0,42.0,15.26,26
+R_B_I001,R_B,Truffle Mushroom Risotto,Italian,main,1,81.0,31.05,22
+R_B_I002,R_B,Spaghetti Carbonara,Italian,main,0,71.0,25.1,18
+R_B_I003,R_B,Margherita Pizza,Italian,main,1,65.0,25.99,17
+R_B_I004,R_B,Bruschetta,Italian,starter,1,38.0,11.64,8
+R_B_I005,R_B,Tiramisu,Italian,dessert,1,40.0,11.66,5
+R_B_I006,R_B,Grilled Salmon,Continental,main,0,117.0,57.14,24
+R_B_I007,R_B,Ribeye Steak,Continental,main,0,151.0,74.69,26
+R_B_I008,R_B,Caesar Salad,Continental,starter,0,44.0,14.03,7
+R_B_I009,R_B,Truffle Fries,Continental,side,1,33.0,8.62,8
+R_B_I010,R_B,Garlic Bread,Continental,side,1,25.0,5.94,6
+R_B_I011,R_B,Mixed Grill Platter,Lebanese,main,0,134.0,50.65,28
+R_B_I012,R_B,Shish Taouk,Lebanese,main,0,71.0,25.01,18
+R_B_I013,R_B,Hummus,Lebanese,starter,1,29.0,8.22,5
+R_B_I014,R_B,Arabic Bread Basket,Lebanese,side,1,15.0,3.86,4
+R_B_I015,R_B,Fresh Orange Juice,Continental,beverage,1,27.0,4.21,3
+R_C_I001,R_C,Chicken Biryani,Indian,main,0,18.0,7.35,20
+R_C_I002,R_C,Mutton Biryani,Indian,main,0,24.0,8.87,24
+R_C_I003,R_C,Chicken Curry,Indian,main,0,17.0,6.33,15
+R_C_I004,R_C,Palak Paneer,Indian,main,1,16.0,6.05,14
+R_C_I005,R_C,Tandoori Chicken,Indian,starter,0,19.0,5.42,18
+R_C_I006,R_C,Samosa (2 pcs),Indian,starter,1,7.0,1.98,6
+R_C_I007,R_C,Tandoori Roti,Indian,side,1,3.0,0.75,4
+R_C_I008,R_C,Raita,Indian,side,1,4.0,0.96,3
+R_C_I009,R_C,Gulab Jamun,Indian,dessert,1,7.0,2.01,3
+R_C_I010,R_C,Karak Chai,Indian,beverage,1,2.0,0.3,3
+R_C_I011,R_C,Chicken Machboos,Emirati,main,0,20.0,8.0,22
+R_C_I012,R_C,Luqaimat,Emirati,dessert,1,8.0,2.31,7
+R_D_I001,R_D,Grilled Chicken Quinoa Bowl,Healthy,main,0,30.0,11.06,12
+R_D_I002,R_D,Falafel Power Bowl,Healthy,main,1,26.0,10.41,11
+R_D_I003,R_D,Salmon Poke Bowl,Healthy,main,0,38.0,19.93,10
+R_D_I004,R_D,Chicken Caesar Wrap,Healthy,main,0,23.0,8.58,9
+R_D_I005,R_D,Greek Salad,Healthy,starter,1,22.0,6.38,6
+R_D_I006,R_D,Sweet Potato Fries,Healthy,side,1,15.0,3.86,9
+R_D_I007,R_D,Green Detox Smoothie,Healthy,beverage,1,18.0,2.54,5
+R_D_I008,R_D,Berry Protein Shake,Healthy,beverage,1,19.0,2.71,5
+R_D_I009,R_D,Chicken Biryani (Light),Indian,main,0,26.0,9.1,18
+R_D_I010,R_D,Dal Tadka,Indian,main,1,18.0,7.15,12
+R_D_I011,R_D,Multigrain Roti,Indian,side,1,5.0,1.28,4
+R_D_I012,R_D,Cucumber Raita,Indian,side,1,7.0,1.81,3

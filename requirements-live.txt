@@ -1,0 +1,8 @@
+# Extra dependencies for the live/streaming dashboard (app_live.py).
+# Install alongside requirements.txt:  pip install -r requirements.txt -r requirements-live.txt
+sqlalchemy>=2.0
+psycopg2-binary>=2.9
+scikit-fuzzy>=0.5
+networkx>=3.0
+python-dotenv>=1.0
+streamlit-autorefresh>=1.0

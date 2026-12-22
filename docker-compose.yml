@@ -1,0 +1,22 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: saffron_live_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: saffron_live
+      POSTGRES_USER: saffron
+      POSTGRES_PASSWORD: saffron_local_dev
+    ports:
+      - "5432:5432"
+    volumes:
+      - saffron_live_pgdata:/var/lib/postgresql/data
+      - ./streaming/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U saffron -d saffron_live"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  saffron_live_pgdata:

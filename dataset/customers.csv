@@ -1,0 +1,2001 @@
+customer_id,signup_date,home_zone,age_band,acquisition_channel,referred_by_flag,preferred_platform,churned
+C00001,2026-02-14,JLT,18-24,Instagram Ads,0,iOS App,0
+C00002,2024-06-04,Sheikh Zayed Road,25-34,Referral,1,iOS App,0
+C00003,2024-10-01,Bur Dubai,25-34,Food Aggregator,0,Android App,1
+C00004,2026-02-19,Academic City,35-44,Food Aggregator,0,iOS App,0
+C00005,2025-06-05,Academic City,18-24,Instagram Ads,1,iOS App,0
+C00006,2024-12-14,Deira,25-34,Google Ads,0,iOS App,0
+C00007,2025-11-04,Sheikh Zayed Road,35-44,Walk-in,0,Aggregator App,0
+C00008,2024-09-20,Bur Dubai,18-24,Instagram Ads,0,iOS App,0
+C00009,2025-12-24,JLT,45-54,Google Ads,0,Android App,0
+C00010,2024-12-24,Karama,25-34,Walk-in,0,Android App,0
+C00011,2025-05-31,Bur Dubai,25-34,Organic Search,0,Android App,0
+C00012,2025-12-15,Bur Dubai,25-34,Referral,1,Android App,0
+C00013,2024-07-04,Downtown Dubai,25-34,Food Aggregator,0,iOS App,0
+C00014,2026-01-01,Dubai Silicon Oasis,25-34,Organic Search,0,iOS App,-1
+C00015,2026-01-21,Business Bay,25-34,Food Aggregator,0,Android App,0
+C00016,2024-10-24,Mirdif,35-44,Google Ads,0,Aggregator App,0
+C00017,2024-08-17,Business Bay,25-34,Food Aggregator,0,Android App,1
+C00018,2026-03-11,Dubai Marina,25-34,Walk-in,1,Android App,0
+C00019,2024-05-20,International City,35-44,Food Aggregator,0,Aggregator App,0
+C00020,2025-04-17,Dubai Silicon Oasis,25-34,Organic Search,0,Web,0
+C00021,2024-04-13,Downtown Dubai,35-44,Food Aggregator,0,Web,1
+C00022,2024-11-23,Downtown Dubai,45-54,Walk-in,0,Android App,0
+C00023,2024-12-08,Deira,25-34,Referral,1,Aggregator App,0
+C00024,2024-12-14,Bur Dubai,35-44,Referral,1,Android App,-1
+C00025,2025-01-26,JLT,55+,Organic Search,0,Android App,0
+C00026,2026-01-23,Deira,25-34,Food Aggregator,0,Web,0
+C00027,2025-02-05,Business Bay,55+,Organic Search,0,Android App,0
+C00028,2025-11-13,Dubai Marina,25-34,Instagram Ads,0,Aggregator App,1
+C00029,2026-03-02,Mirdif,35-44,Walk-in,0,Aggregator App,0
+C00030,2026-02-03,Dubai Silicon Oasis,25-34,Walk-in,0,Android App,0
+C00031,2026-01-20,Dubai Silicon Oasis,18-24,Walk-in,0,iOS App,0
+C00032,2024-03-16,JLT,55+,Google Ads,0,Web,0
+C00033,2024-11-08,Sheikh Zayed Road,25-34,Organic Search,0,iOS App,0
+C00034,2025-12-20,Mirdif,55+,Google Ads,0,Android App,0
+C00035,2024-05-05,Bur Dubai,35-44,Organic Search,0,iOS App,0
+C00036,2026-02-23,Academic City,45-54,Food Aggregator,0,Web,0
+C00037,2026-01-14,Deira,55+,Google Ads,0,Aggregator App,0
+C00038,2025-12-24,Sheikh Zayed Road,35-44,Instagram Ads,0,iOS App,0
+C00039,2025-08-02,Business Bay,55+,Organic Search,0,Web,0
+C00040,2025-06-11,Downtown Dubai,35-44,Instagram Ads,0,Aggregator App,0
+C00041,2025-07-03,Karama,25-34,Food Aggregator,0,iOS App,0
+C00042,2026-01-29,Business Bay,35-44,Referral,1,iOS App,0
+C00043,2026-02-24,Dubai Silicon Oasis,25-34,Organic Search,0,Android App,0
+C00044,2025-06-29,Academic City,18-24,Organic Search,0,Aggregator App,0
+C00045,2026-03-04,Al Barsha,25-34,Instagram Ads,0,Android App,0
+C00046,2025-09-12,JVC,25-34,Organic Search,0,iOS App,-1
+C00047,2026-01-19,JLT,25-34,Walk-in,0,iOS App,0
+C00048,2025-06-27,International City,25-34,Referral,1,Android App,0
+C00049,2024-04-21,Al Barsha,35-44,Organic Search,0,iOS App,0
+C00050,2024-10-16,JLT,35-44,Food Aggregator,0,Android App,0
+C00051,2024-11-27,JLT,45-54,Instagram Ads,0,iOS App,0
+C00052,2025-02-11,Sheikh Zayed Road,55+,Instagram Ads,0,Web,-1
+C00053,2025-02-07,International City,45-54,Google Ads,0,Web,0
+C00054,2025-12-17,Dubai Silicon Oasis,35-44,Organic Search,0,Aggregator App,0
+C00055,2024-12-30,JVC,25-34,Google Ads,0,iOS App,-1
+C00056,2025-09-04,Sheikh Zayed Road,55+,Food Aggregator,0,Android App,0
+C00057,2025-09-28,Mirdif,25-34,Walk-in,0,Web,0
+C00058,2025-11-20,Downtown Dubai,18-24,Instagram Ads,1,Android App,0
+C00059,2025-11-09,Karama,25-34,Referral,1,iOS App,0
+C00060,2025-10-08,Mirdif,35-44,Instagram Ads,0,iOS App,0
+C00061,2026-03-20,Dubai Marina,35-44,Google Ads,0,Android App,-1
+C00062,2024-08-27,JLT,18-24,Instagram Ads,0,Android App,-1
+C00063,2024-10-05,JLT,35-44,Referral,1,Aggregator App,0
+C00064,2025-06-10,Business Bay,25-34,Organic Search,0,Aggregator App,-1
+C00065,2026-02-24,Karama,25-34,Walk-in,0,Web,0
+C00066,2024-04-23,Karama,25-34,Food Aggregator,0,Aggregator App,-1
+C00067,2024-03-26,Deira,25-34,Instagram Ads,1,Web,1
+C00068,2026-02-26,Dubai Silicon Oasis,35-44,Food Aggregator,0,iOS App,0
+C00069,2026-04-10,Business Bay,18-24,Organic Search,0,iOS App,0
+C00070,2024-06-29,Dubai Silicon Oasis,25-34,Food Aggregator,0,Web,1
+C00071,2024-06-15,Bur Dubai,18-24,Instagram Ads,0,Android App,1
+C00072,2024-12-04,Downtown Dubai,35-44,Organic Search,0,Aggregator App,0
+C00073,2025-03-19,Academic City,55+,Referral,1,iOS App,0
+C00074,2026-01-29,Dubai Silicon Oasis,35-44,Google Ads,0,iOS App,0
+C00075,2024-06-14,Karama,35-44,Google Ads,0,Web,0
+C00076,2024-11-15,Mirdif,45-54,Google Ads,0,Aggregator App,0
+C00077,2024-03-13,JVC,25-34,Organic Search,1,Aggregator App,0
+C00078,2025-03-06,Karama,18-24,Organic Search,0,iOS App,0
+C00079,2025-11-09,Downtown Dubai,25-34,Referral,1,Android App,0
+C00080,2025-07-14,Karama,25-34,Referral,1,Android App,0
+C00081,2024-09-02,Dubai Silicon Oasis,25-34,Organic Search,0,Aggregator App,0
+C00082,2024-07-12,Al Barsha,25-34,Instagram Ads,0,iOS App,0
+C00083,2025-07-23,Sheikh Zayed Road,25-34,Referral,1,Android App,1
+C00084,2025-11-13,JLT,25-34,Referral,1,iOS App,0
+C00085,2025-04-02,Dubai Silicon Oasis,25-34,Food Aggregator,1,Web,-1
+C00086,2025-07-28,Sheikh Zayed Road,18-24,Google Ads,0,iOS App,-1
+C00087,2025-11-05,Bur Dubai,45-54,Google Ads,0,Aggregator App,0
+C00088,2026-01-11,Al Barsha,35-44,Referral,1,iOS App,0
+C00089,2024-12-05,Bur Dubai,18-24,Instagram Ads,0,Web,-1
+C00090,2026-01-26,Sheikh Zayed Road,18-24,Organic Search,0,Web,0
+C00091,2024-09-24,International City,18-24,Organic Search,0,iOS App,1
+C00092,2025-11-29,Downtown Dubai,18-24,Food Aggregator,0,iOS App,0
+C00093,2024-10-30,Bur Dubai,18-24,Instagram Ads,0,Android App,1
+C00094,2025-02-26,Sheikh Zayed Road,18-24,Referral,1,Android App,-1
+C00095,2024-12-28,Dubai Silicon Oasis,45-54,Referral,1,Web,-1
+C00096,2025-11-01,Dubai Marina,45-54,Instagram Ads,0,Android App,0
+C00097,2025-05-06,JVC,35-44,Food Aggregator,1,iOS App,-1
+C00098,2024-06-15,Academic City,35-44,Referral,1,Aggregator App,0
+C00099,2024-10-01,Bur Dubai,35-44,Organic Search,0,iOS App,1
+C00100,2025-12-30,Academic City,35-44,Food Aggregator,1,Android App,0
+C00101,2025-05-06,Deira,45-54,Google Ads,0,Aggregator App,0
+C00102,2025-06-05,International City,35-44,Instagram Ads,1,Aggregator App,0
+C00103,2025-03-10,Deira,35-44,Food Aggregator,0,iOS App,0
+C00104,2025-12-24,JLT,45-54,Referral,1,iOS App,0
+C00105,2026-04-10,JLT,35-44,Instagram Ads,0,Android App,0
+C00106,2025-12-10,Academic City,25-34,Walk-in,0,iOS App,0
+C00107,2025-11-27,JVC,18-24,Referral,1,Web,0
+C00108,2026-04-09,International City,25-34,Referral,1,Android App,-1
+C00109,2024-07-15,Dubai Silicon Oasis,18-24,Organic Search,0,iOS App,0
+C00110,2025-07-29,Bur Dubai,25-34,Instagram Ads,0,Android App,0
+C00111,2025-09-03,Business Bay,18-24,Google Ads,0,Web,0
+C00112,2026-04-02,Dubai Marina,25-34,Referral,1,Web,0
+C00113,2026-03-09,Dubai Marina,55+,Google Ads,0,Android App,0
+C00114,2026-03-07,Downtown Dubai,25-34,Food Aggregator,0,iOS App,0
+C00115,2025-05-06,Al Barsha,25-34,Instagram Ads,0,Android App,1
+C00116,2024-09-16,Downtown Dubai,25-34,Referral,1,Android App,1
+C00117,2025-02-22,Bur Dubai,25-34,Food Aggregator,0,Web,0
+C00118,2026-03-22,International City,35-44,Food Aggregator,0,Aggregator App,0
+C00119,2026-02-16,JVC,35-44,Food Aggregator,0,Aggregator App,0
+C00120,2025-06-13,Mirdif,18-24,Food Aggregator,0,Android App,1
+C00121,2025-10-22,Dubai Silicon Oasis,25-34,Organic Search,0,Aggregator App,0
+C00122,2025-08-05,Business Bay,18-24,Referral,1,iOS App,0
+C00123,2024-11-25,Al Barsha,35-44,Walk-in,0,Android App,0
+C00124,2024-08-23,JVC,45-54,Referral,1,Android App,0
+C00125,2025-07-20,JLT,45-54,Instagram Ads,0,Web,0
+C00126,2024-04-01,JVC,25-34,Walk-in,0,Web,0
+C00127,2024-07-10,JVC,35-44,Organic Search,0,iOS App,0
+C00128,2026-01-08,Bur Dubai,35-44,Instagram Ads,0,Aggregator App,0
+C00129,2025-01-23,Downtown Dubai,45-54,Organic Search,0,Aggregator App,0
+C00130,2026-02-02,JLT,25-34,Google Ads,0,Aggregator App,-1
+C00131,2025-12-19,Deira,25-34,Instagram Ads,0,Android App,0
+C00132,2025-08-26,Business Bay,25-34,Google Ads,0,Aggregator App,0
+C00133,2025-11-17,Dubai Silicon Oasis,18-24,Walk-in,0,Web,-1
+C00134,2026-01-16,JLT,35-44,Google Ads,0,Android App,0
+C00135,2025-11-27,International City,25-34,Google Ads,0,Android App,0
+C00136,2025-12-25,JVC,25-34,Food Aggregator,0,Aggregator App,0
+C00137,2025-01-21,International City,45-54,Food Aggregator,0,Web,0
+C00138,2025-10-02,Academic City,25-34,Instagram Ads,0,Android App,0
+C00139,2026-02-21,Dubai Marina,55+,Organic Search,0,Aggregator App,0
+C00140,2026-02-17,Academic City,35-44,Referral,1,iOS App,0
+C00141,2026-01-08,Mirdif,45-54,Food Aggregator,0,Android App,0
+C00142,2025-01-11,Karama,35-44,Google Ads,0,iOS App,0
+C00143,2025-06-26,Dubai Marina,18-24,Instagram Ads,0,Android App,1
+C00144,2024-08-21,Mirdif,18-24,Food Aggregator,0,iOS App,-1
+C00145,2024-10-26,Downtown Dubai,45-54,Referral,1,iOS App,0
+C00146,2025-02-06,JLT,18-24,Google Ads,0,Android App,1
+C00147,2024-10-23,Al Barsha,25-34,Food Aggregator,0,iOS App,1
+C00148,2025-08-28,Bur Dubai,35-44,Food Aggregator,0,iOS App,0
+C00149,2024-11-26,Academic City,25-34,Referral,1,Web,0
+C00150,2026-01-13,Dubai Silicon Oasis,25-34,Referral,1,iOS App,1
+C00151,2025-06-10,International City,25-34,Referral,1,iOS App,0
+C00152,2025-08-26,Academic City,25-34,Google Ads,0,iOS App,0
+C00153,2025-09-19,Deira,35-44,Google Ads,0,iOS App,0
+C00154,2025-11-12,Academic City,18-24,Referral,1,iOS App,0
+C00155,2025-11-02,Bur Dubai,25-34,Referral,1,Aggregator App,0
+C00156,2024-11-11,Deira,25-34,Google Ads,0,Android App,0
+C00157,2025-10-20,Karama,35-44,Organic Search,0,Android App,0
+C00158,2026-03-20,Mirdif,18-24,Referral,1,Android App,0
+C00159,2025-09-16,Dubai Marina,25-34,Referral,1,iOS App,0
+C00160,2025-10-23,JLT,45-54,Instagram Ads,0,Web,0
+C00161,2025-07-28,JLT,25-34,Instagram Ads,0,Aggregator App,0
+C00162,2024-06-15,Academic City,35-44,Instagram Ads,0,iOS App,-1
+C00163,2025-08-03,Academic City,25-34,Walk-in,0,iOS App,0
+C00164,2026-03-05,JVC,25-34,Food Aggregator,0,Android App,0
+C00165,2026-03-28,Business Bay,25-34,Google Ads,0,iOS App,0
+C00166,2025-09-15,Downtown Dubai,45-54,Instagram Ads,0,iOS App,0
+C00167,2026-03-07,Sheikh Zayed Road,25-34,Food Aggregator,0,Web,0
+C00168,2026-02-06,Deira,25-34,Google Ads,0,Android App,0
+C00169,2025-08-08,Al Barsha,25-34,Walk-in,0,iOS App,0
+C00170,2025-01-26,Downtown Dubai,25-34,Organic Search,0,Aggregator App,1
+C00171,2025-08-15,JVC,35-44,Organic Search,0,iOS App,1
+C00172,2026-02-07,Dubai Silicon Oasis,55+,Google Ads,0,iOS App,0
+C00173,2026-01-23,Bur Dubai,25-34,Instagram Ads,0,Web,0
+C00174,2024-12-26,Karama,25-34,Referral,1,Android App,1
+C00175,2025-01-16,Academic City,25-34,Food Aggregator,0,Android App,1
+C00176,2025-10-20,Academic City,55+,Organic Search,0,Web,0
+C00177,2026-02-06,Business Bay,25-34,Google Ads,0,Android App,0
+C00178,2025-01-14,Al Barsha,25-34,Referral,1,Aggregator App,1
+C00179,2025-12-15,Karama,55+,Food Aggregator,0,Android App,0
+C00180,2024-06-24,JVC,55+,Google Ads,0,Android App,0
+C00181,2026-01-02,Dubai Marina,25-34,Instagram Ads,1,Web,0
+C00182,2025-11-19,Sheikh Zayed Road,25-34,Referral,1,iOS App,0
+C00183,2024-10-14,JLT,35-44,Google Ads,0,Web,0
+C00184,2024-06-07,Dubai Silicon Oasis,45-54,Food Aggregator,0,iOS App,1
+C00185,2024-06-12,Academic City,25-34,Google Ads,0,Android App,0
+C00186,2024-10-04,Dubai Marina,25-34,Instagram Ads,0,Web,0
+C00187,2025-04-16,Dubai Marina,25-34,Food Aggregator,0,Android App,0
+C00188,2025-08-30,International City,25-34,Google Ads,0,iOS App,0
+C00189,2025-11-13,Bur Dubai,18-24,Organic Search,0,Android App,0
+C00190,2024-07-01,Karama,35-44,Google Ads,0,Web,0
+C00191,2025-04-19,Dubai Marina,18-24,Walk-in,0,Aggregator App,1
+C00192,2025-10-21,Karama,25-34,Referral,1,Android App,0
+C00193,2025-03-31,Business Bay,45-54,Instagram Ads,1,iOS App,0
+C00194,2025-11-12,Business Bay,25-34,Food Aggregator,0,Android App,0
+C00195,2025-10-30,Business Bay,25-34,Instagram Ads,1,Android App,0
+C00196,2025-03-23,Deira,55+,Google Ads,0,iOS App,0
+C00197,2024-08-06,Dubai Marina,18-24,Google Ads,0,Aggregator App,0
+C00198,2024-06-15,Sheikh Zayed Road,45-54,Instagram Ads,0,Android App,1
+C00199,2025-10-23,International City,18-24,Instagram Ads,0,Android App,1
+C00200,2024-07-15,International City,25-34,Walk-in,0,Android App,1
+C00201,2025-08-06,JLT,35-44,Instagram Ads,0,iOS App,-1
+C00202,2024-09-19,Dubai Marina,25-34,Food Aggregator,0,Android App,0
+C00203,2026-03-28,Academic City,25-34,Referral,1,Android App,0
+C00204,2024-07-20,Dubai Silicon Oasis,25-34,Google Ads,0,Android App,0
+C00205,2024-08-05,Karama,35-44,Organic Search,1,Android App,0
+C00206,2026-01-29,Academic City,18-24,Instagram Ads,0,Android App,0
+C00207,2026-03-31,Dubai Marina,35-44,Organic Search,1,Android App,0
+C00208,2025-06-23,Downtown Dubai,35-44,Referral,1,Aggregator App,1
+C00209,2024-12-14,Academic City,25-34,Walk-in,1,Android App,0
+C00210,2025-05-16,JVC,18-24,Food Aggregator,0,Android App,0
+C00211,2025-05-11,Mirdif,25-34,Organic Search,0,Aggregator App,0
+C00212,2026-01-05,Downtown Dubai,35-44,Instagram Ads,0,Android App,0
+C00213,2024-08-17,Academic City,25-34,Organic Search,0,Android App,0
+C00214,2025-08-24,Academic City,35-44,Walk-in,0,Web,0
+C00215,2026-01-11,Dubai Silicon Oasis,18-24,Instagram Ads,0,Android App,0
+C00216,2025-04-11,Dubai Silicon Oasis,25-34,Instagram Ads,0,Aggregator App,1
+C00217,2025-10-08,Mirdif,35-44,Referral,1,Android App,0
+C00218,2026-02-25,Dubai Silicon Oasis,18-24,Google Ads,0,Android App,0
+C00219,2026-01-13,Karama,25-34,Instagram Ads,0,iOS App,0
+C00220,2024-08-01,Deira,35-44,Referral,1,iOS App,0
+C00221,2026-04-06,Business Bay,35-44,Organic Search,0,Android App,0
+C00222,2024-09-09,Downtown Dubai,18-24,Organic Search,1,iOS App,0
+C00223,2024-04-26,Bur Dubai,18-24,Organic Search,0,Android App,0
+C00224,2025-01-30,JVC,25-34,Instagram Ads,1,iOS App,-1
+C00225,2024-12-13,Dubai Marina,35-44,Walk-in,1,iOS App,-1
+C00226,2024-09-21,Dubai Silicon Oasis,25-34,Google Ads,0,Android App,0
+C00227,2025-02-08,Mirdif,35-44,Food Aggregator,0,Android App,0
+C00228,2026-04-01,International City,35-44,Instagram Ads,0,iOS App,0
+C00229,2025-08-07,International City,55+,Food Aggregator,0,Web,0
+C00230,2025-06-17,Bur Dubai,25-34,Walk-in,0,iOS App,-1
+C00231,2025-10-09,Business Bay,25-34,Instagram Ads,0,iOS App,0
+C00232,2025-03-22,Dubai Silicon Oasis,25-34,Walk-in,0,Aggregator App,0
+C00233,2025-11-27,Business Bay,18-24,Referral,1,Aggregator App,-1
+C00234,2025-07-20,Bur Dubai,25-34,Food Aggregator,0,Android App,0
+C00235,2024-05-21,Dubai Silicon Oasis,45-54,Instagram Ads,0,Android App,-1
+C00236,2025-08-05,Dubai Marina,25-34,Referral,1,Aggregator App,0
+C00237,2025-01-18,Dubai Silicon Oasis,18-24,Google Ads,0,Android App,0
+C00238,2025-07-03,JVC,25-34,Walk-in,0,iOS App,0
+C00239,2024-12-08,Dubai Silicon Oasis,55+,Walk-in,0,iOS App,-1
+C00240,2025-12-12,Dubai Marina,25-34,Instagram Ads,0,iOS App,0
+C00241,2026-03-29,JVC,35-44,Walk-in,1,Web,-1
+C00242,2025-09-15,Al Barsha,45-54,Food Aggregator,1,Android App,0
+C00243,2024-07-12,Dubai Marina,25-34,Referral,1,iOS App,0
+C00244,2024-09-17,JLT,35-44,Organic Search,0,iOS App,1
+C00245,2025-09-24,Deira,25-34,Organic Search,0,iOS App,0
+C00246,2025-09-02,JLT,25-34,Organic Search,1,Web,1
+C00247,2024-05-31,Academic City,25-34,Organic Search,0,Aggregator App,0
+C00248,2026-01-28,Bur Dubai,18-24,Walk-in,0,Android App,0
+C00249,2024-04-07,Bur Dubai,35-44,Instagram Ads,0,Web,1
+C00250,2024-09-15,Dubai Marina,45-54,Referral,1,iOS App,0
+C00251,2025-02-23,Sheikh Zayed Road,25-34,Referral,1,Android App,0
+C00252,2024-09-02,Business Bay,35-44,Referral,1,Android App,0
+C00253,2025-07-13,Deira,25-34,Instagram Ads,0,iOS App,1
+C00254,2025-08-09,International City,18-24,Referral,1,Android App,0
+C00255,2025-08-13,Academic City,35-44,Referral,1,Aggregator App,0
+C00256,2024-10-04,Sheikh Zayed Road,18-24,Referral,1,iOS App,0
+C00257,2026-01-26,Business Bay,35-44,Organic Search,1,Android App,0
+C00258,2025-04-05,International City,25-34,Food Aggregator,0,Aggregator App,-1
+C00259,2025-12-30,Business Bay,45-54,Organic Search,0,Web,0
+C00260,2026-03-09,Business Bay,25-34,Referral,1,Android App,-1
+C00261,2026-03-13,Downtown Dubai,25-34,Google Ads,0,iOS App,0
+C00262,2024-06-17,Business Bay,35-44,Instagram Ads,0,Aggregator App,0
+C00263,2024-06-20,Deira,25-34,Food Aggregator,0,iOS App,0
+C00264,2025-10-21,Downtown Dubai,25-34,Organic Search,0,iOS App,0
+C00265,2025-08-06,Al Barsha,45-54,Walk-in,0,iOS App,0
+C00266,2025-07-21,JVC,25-34,Food Aggregator,0,Android App,0
+C00267,2025-06-19,Sheikh Zayed Road,18-24,Instagram Ads,0,Android App,0
+C00268,2024-11-21,Downtown Dubai,25-34,Instagram Ads,0,Aggregator App,0
+C00269,2025-09-06,Bur Dubai,35-44,Organic Search,0,Android App,0
+C00270,2025-10-26,Dubai Marina,35-44,Walk-in,0,Aggregator App,0
+C00271,2025-07-05,Deira,45-54,Referral,1,Android App,0
+C00272,2025-01-24,Dubai Marina,35-44,Organic Search,0,Android App,0
+C00273,2026-01-21,Bur Dubai,25-34,Google Ads,1,iOS App,0
+C00274,2025-10-20,Karama,25-34,Organic Search,0,iOS App,0
+C00275,2025-12-31,Downtown Dubai,18-24,Referral,1,Android App,0
+C00276,2025-05-25,JLT,35-44,Google Ads,0,Web,-1
+C00277,2024-09-20,Mirdif,18-24,Organic Search,0,iOS App,1
+C00278,2026-03-03,Deira,35-44,Food Aggregator,0,Android App,0
+C00279,2025-11-24,Dubai Marina,35-44,Instagram Ads,0,Android App,0
+C00280,2025-07-20,Academic City,35-44,Google Ads,0,Android App,0
+C00281,2025-10-02,Karama,18-24,Referral,1,iOS App,0
+C00282,2024-03-23,Dubai Silicon Oasis,25-34,Walk-in,1,iOS App,0
+C00283,2024-08-14,JLT,45-54,Google Ads,0,iOS App,0
+C00284,2025-01-13,Dubai Silicon Oasis,35-44,Walk-in,0,Aggregator App,0
+C00285,2025-10-12,JVC,25-34,Instagram Ads,0,Web,0
+C00286,2026-01-09,Academic City,35-44,Food Aggregator,0,iOS App,0
+C00287,2025-11-14,Al Barsha,45-54,Instagram Ads,0,iOS App,-1
+C00288,2025-10-13,Dubai Marina,25-34,Referral,1,Android App,0
+C00289,2024-06-03,Karama,45-54,Organic Search,0,iOS App,0
+C00290,2024-10-22,JLT,18-24,Walk-in,0,Aggregator App,1
+C00291,2025-01-05,Dubai Marina,55+,Walk-in,1,Android App,0
+C00292,2024-09-16,Al Barsha,25-34,Google Ads,0,Aggregator App,1
+C00293,2025-08-28,International City,25-34,Google Ads,0,iOS App,-1
+C00294,2025-01-06,Karama,18-24,Referral,1,Aggregator App,0
+C00295,2026-03-13,Dubai Silicon Oasis,45-54,Instagram Ads,0,Web,0
+C00296,2024-07-02,Karama,55+,Referral,1,Web,0
+C00297,2024-10-17,Mirdif,25-34,Referral,1,Aggregator App,0
+C00298,2024-03-09,Bur Dubai,25-34,Google Ads,0,Android App,-1
+C00299,2025-09-21,Bur Dubai,25-34,Organic Search,0,iOS App,0
+C00300,2024-12-10,Sheikh Zayed Road,18-24,Walk-in,0,Android App,0
+C00301,2025-08-12,Bur Dubai,35-44,Organic Search,0,Web,0
+C00302,2025-04-30,JLT,18-24,Referral,1,Aggregator App,0
+C00303,2024-06-07,Dubai Marina,55+,Organic Search,0,Android App,0
+C00304,2024-04-12,Bur Dubai,45-54,Organic Search,0,Web,-1
+C00305,2025-06-18,Karama,18-24,Organic Search,0,iOS App,0
+C00306,2025-09-06,JVC,25-34,Instagram Ads,0,iOS App,0
+C00307,2025-07-24,Academic City,55+,Referral,1,Android App,0
+C00308,2025-03-08,Academic City,45-54,Google Ads,0,Android App,0
+C00309,2024-05-02,Dubai Silicon Oasis,35-44,Referral,1,iOS App,0
+C00310,2025-04-15,Deira,18-24,Referral,1,Web,-1
+C00311,2026-02-05,Business Bay,18-24,Organic Search,0,Android App,0
+C00312,2024-09-30,JLT,35-44,Organic Search,0,Android App,0
+C00313,2025-11-05,Deira,25-34,Referral,1,iOS App,0
+C00314,2025-01-18,Downtown Dubai,35-44,Referral,1,iOS App,0
+C00315,2025-10-08,JVC,35-44,Google Ads,0,Web,0
+C00316,2024-09-11,JLT,25-34,Instagram Ads,0,Aggregator App,0
+C00317,2026-01-18,International City,18-24,Food Aggregator,0,iOS App,0
+C00318,2025-11-12,Business Bay,25-34,Organic Search,0,Web,0
+C00319,2024-08-11,Downtown Dubai,45-54,Referral,1,Web,-1
+C00320,2026-01-05,Mirdif,25-34,Organic Search,0,Web,0
+C00321,2024-12-04,Academic City,18-24,Referral,1,Android App,0
+C00322,2024-05-23,JVC,55+,Instagram Ads,0,Android App,0
+C00323,2025-01-03,Sheikh Zayed Road,35-44,Food Aggregator,0,Web,1
+C00324,2024-09-17,Business Bay,35-44,Organic Search,0,Android App,-1
+C00325,2026-01-30,JLT,45-54,Google Ads,0,iOS App,-1
+C00326,2024-05-25,Bur Dubai,25-34,Organic Search,0,Android App,0
+C00327,2025-05-25,JVC,55+,Referral,1,Android App,0
+C00328,2024-09-27,JLT,45-54,Organic Search,0,Android App,0
+C00329,2025-02-21,Sheikh Zayed Road,25-34,Organic Search,0,Aggregator App,0
+C00330,2026-02-11,Business Bay,25-34,Food Aggregator,0,Android App,0
+C00331,2026-01-28,Al Barsha,25-34,Organic Search,0,iOS App,0
+C00332,2025-01-02,JLT,35-44,Instagram Ads,0,Aggregator App,0
+C00333,2025-10-27,Al Barsha,35-44,Food Aggregator,0,iOS App,0
+C00334,2026-03-27,Academic City,25-34,Food Aggregator,0,iOS App,0
+C00335,2026-03-09,Dubai Marina,55+,Food Aggregator,0,Aggregator App,0
+C00336,2025-09-08,Deira,25-34,Instagram Ads,0,Aggregator App,0
+C00337,2026-03-06,Academic City,35-44,Google Ads,0,Web,0
+C00338,2025-07-12,Karama,35-44,Food Aggregator,0,Android App,0
+C00339,2024-05-30,Deira,25-34,Organic Search,0,Android App,0
+C00340,2024-08-07,Dubai Silicon Oasis,18-24,Food Aggregator,0,Aggregator App,-1
+C00341,2024-07-26,Sheikh Zayed Road,35-44,Organic Search,0,Aggregator App,1
+C00342,2025-03-19,Dubai Marina,35-44,Walk-in,0,iOS App,0
+C00343,2025-03-22,Downtown Dubai,18-24,Referral,1,Aggregator App,1
+C00344,2026-02-14,Sheikh Zayed Road,35-44,Google Ads,0,Android App,0
+C00345,2024-08-14,Sheikh Zayed Road,25-34,Google Ads,0,iOS App,1
+C00346,2025-12-11,Downtown Dubai,25-34,Organic Search,0,iOS App,0
+C00347,2025-06-13,JVC,45-54,Instagram Ads,0,iOS App,0
+C00348,2024-07-03,JLT,25-34,Food Aggregator,0,Aggregator App,0
+C00349,2026-01-01,Academic City,35-44,Google Ads,0,Android App,0
+C00350,2025-09-06,Al Barsha,35-44,Google Ads,0,Web,0
+C00351,2026-03-18,JVC,18-24,Organic Search,0,iOS App,0
+C00352,2024-06-03,Downtown Dubai,25-34,Referral,1,Web,0
+C00353,2024-12-21,Dubai Marina,25-34,Instagram Ads,0,Android App,0
+C00354,2026-03-20,Academic City,25-34,Organic Search,0,Aggregator App,0
+C00355,2025-03-23,Al Barsha,35-44,Walk-in,0,Android App,0
+C00356,2025-12-15,Deira,18-24,Google Ads,0,Web,0
+C00357,2024-05-10,Deira,55+,Google Ads,0,Android App,0
+C00358,2025-10-19,Dubai Silicon Oasis,25-34,Walk-in,0,Android App,1
+C00359,2025-12-13,JVC,25-34,Instagram Ads,1,Aggregator App,0
+C00360,2026-01-31,Dubai Silicon Oasis,45-54,Walk-in,0,Android App,0
+C00361,2024-04-21,International City,25-34,Referral,1,Aggregator App,0
+C00362,2025-04-14,Academic City,35-44,Referral,1,iOS App,0
+C00363,2025-06-04,JLT,35-44,Instagram Ads,0,Android App,0
+C00364,2025-11-19,Mirdif,45-54,Organic Search,0,Aggregator App,0
+C00365,2024-07-16,JVC,18-24,Google Ads,0,Aggregator App,-1
+C00366,2025-12-11,Deira,18-24,Organic Search,0,Android App,0
+C00367,2024-12-13,Dubai Silicon Oasis,55+,Organic Search,0,Android App,0
+C00368,2026-01-21,Dubai Silicon Oasis,18-24,Referral,1,Web,0
+C00369,2025-12-05,Dubai Silicon Oasis,35-44,Food Aggregator,0,iOS App,0
+C00370,2024-09-07,Karama,35-44,Organic Search,0,Aggregator App,0
+C00371,2025-10-09,Dubai Marina,35-44,Food Aggregator,0,iOS App,0
+C00372,2026-02-24,International City,35-44,Walk-in,0,iOS App,0
+C00373,2024-07-17,Dubai Marina,55+,Food Aggregator,0,Web,0
+C00374,2025-03-29,Dubai Silicon Oasis,18-24,Food Aggregator,0,Android App,-1
+C00375,2025-12-11,Dubai Marina,35-44,Referral,1,Android App,0
+C00376,2025-09-02,JVC,35-44,Instagram Ads,0,iOS App,0
+C00377,2024-07-15,JLT,25-34,Instagram Ads,0,Aggregator App,0
+C00378,2025-12-08,JLT,45-54,Walk-in,0,Android App,0
+C00379,2024-10-30,Dubai Marina,25-34,Referral,1,Aggregator App,0
+C00380,2025-11-01,Dubai Silicon Oasis,25-34,Food Aggregator,0,Android App,0
+C00381,2025-10-13,Mirdif,45-54,Walk-in,0,Android App,0
+C00382,2026-02-18,Academic City,55+,Instagram Ads,0,iOS App,0
+C00383,2026-01-07,Bur Dubai,18-24,Instagram Ads,0,Android App,0
+C00384,2024-08-14,JLT,35-44,Referral,1,iOS App,0
+C00385,2025-10-14,Karama,25-34,Organic Search,0,iOS App,0
+C00386,2025-10-02,Dubai Marina,18-24,Referral,1,Android App,0
+C00387,2025-06-17,Academic City,25-34,Food Aggregator,0,Web,1
+C00388,2025-11-12,JLT,45-54,Referral,1,Android App,0
+C00389,2026-02-20,Mirdif,18-24,Instagram Ads,0,Android App,0
+C00390,2025-11-17,International City,18-24,Food Aggregator,0,Android App,-1
+C00391,2025-07-13,JLT,35-44,Organic Search,0,Android App,0
+C00392,2025-12-08,Al Barsha,25-34,Walk-in,0,Web,0
+C00393,2026-02-28,Karama,18-24,Organic Search,0,Web,0
+C00394,2026-02-13,Dubai Silicon Oasis,25-34,Food Aggregator,0,Aggregator App,0
+C00395,2026-02-28,Karama,35-44,Google Ads,0,iOS App,0
+C00396,2024-11-07,Dubai Silicon Oasis,35-44,Google Ads,0,Android App,-1
+C00397,2024-05-08,JVC,35-44,Google Ads,0,Aggregator App,0
+C00398,2025-08-17,JLT,18-24,Instagram Ads,0,Aggregator App,0
+C00399,2025-10-24,Mirdif,25-34,Google Ads,0,Android App,0
+C00400,2026-02-23,Dubai Silicon Oasis,35-44,Food Aggregator,0,Android App,0
+C00401,2025-07-12,Mirdif,25-34,Food Aggregator,0,Web,1
+C00402,2024-05-31,Al Barsha,25-34,Organic Search,0,Aggregator App,0
+C00403,2026-02-17,Sheikh Zayed Road,25-34,Referral,1,Android App,0
+C00404,2024-10-01,JLT,25-34,Food Aggregator,0,iOS App,1
+C00405,2025-04-20,Deira,25-34,Food Aggregator,0,Aggregator App,1
+C00406,2024-10-14,Bur Dubai,55+,Google Ads,0,Web,0
+C00407,2026-03-02,Academic City,25-34,Organic Search,0,iOS App,0
+C00408,2024-12-08,Al Barsha,35-44,Walk-in,0,iOS App,-1
+C00409,2026-03-13,Downtown Dubai,18-24,Instagram Ads,0,Android App,0
+C00410,2026-01-01,Karama,35-44,Instagram Ads,0,Web,0
+C00411,2026-03-29,JLT,35-44,Food Aggregator,0,Web,0
+C00412,2025-10-18,Deira,45-54,Instagram Ads,0,iOS App,0
+C00413,2024-04-23,Al Barsha,25-34,Food Aggregator,0,iOS App,0
+C00414,2025-11-15,Academic City,35-44,Organic Search,0,Web,0
+C00415,2025-02-14,Bur Dubai,25-34,Food Aggregator,0,iOS App,-1
+C00416,2024-06-15,Business Bay,35-44,Walk-in,0,Android App,0
+C00417,2024-04-23,Sheikh Zayed Road,45-54,Walk-in,0,Android App,1
+C00418,2024-10-26,Academic City,35-44,Walk-in,0,iOS App,-1
+C00419,2025-03-03,Academic City,35-44,Food Aggregator,0,Web,-1
+C00420,2024-05-22,International City,45-54,Instagram Ads,0,iOS App,0
+C00421,2025-12-06,Downtown Dubai,45-54,Walk-in,0,Web,0
+C00422,2025-12-12,Business Bay,25-34,Walk-in,0,Android App,0
+C00423,2026-03-06,Karama,25-34,Google Ads,0,Android App,0
+C00424,2025-01-11,Karama,35-44,Instagram Ads,1,Aggregator App,0
+C00425,2025-10-29,Business Bay,55+,Organic Search,0,iOS App,0
+C00426,2025-12-24,Business Bay,25-34,Referral,1,Web,0
+C00427,2025-04-12,Mirdif,25-34,Referral,1,iOS App,1
+C00428,2025-01-15,Karama,25-34,Instagram Ads,0,Aggregator App,1
+C00429,2025-07-06,Downtown Dubai,18-24,Instagram Ads,0,iOS App,0
+C00430,2025-12-27,Dubai Silicon Oasis,25-34,Referral,1,Android App,0
+C00431,2026-01-07,Business Bay,18-24,Organic Search,0,iOS App,0
+C00432,2025-11-22,Sheikh Zayed Road,18-24,Walk-in,0,Android App,0
+C00433,2025-01-26,International City,35-44,Instagram Ads,0,iOS App,0
+C00434,2025-11-18,Bur Dubai,25-34,Organic Search,0,iOS App,0
+C00435,2025-06-09,Bur Dubai,25-34,Organic Search,0,iOS App,0
+C00436,2025-03-14,JLT,25-34,Food Aggregator,0,iOS App,1
+C00437,2024-05-24,Deira,25-34,Food Aggregator,0,Web,1
+C00438,2024-07-23,Deira,25-34,Organic Search,0,Android App,0
+C00439,2024-06-18,Downtown Dubai,25-34,Organic Search,0,iOS App,-1
+C00440,2025-01-06,JLT,18-24,Google Ads,0,Aggregator App,0
+C00441,2025-11-21,Bur Dubai,35-44,Organic Search,0,Web,0
+C00442,2025-01-17,Business Bay,18-24,Food Aggregator,0,iOS App,1
+C00443,2024-10-02,Karama,25-34,Organic Search,0,Android App,0
+C00444,2025-02-23,Business Bay,25-34,Google Ads,0,Android App,0
+C00445,2025-08-14,Bur Dubai,25-34,Instagram Ads,0,Android App,0
+C00446,2025-05-13,JLT,25-34,Google Ads,0,Aggregator App,0
+C00447,2025-03-17,JVC,25-34,Google Ads,0,Android App,0
+C00448,2024-09-01,JVC,25-34,Organic Search,0,Aggregator App,1
+C00449,2026-01-16,Bur Dubai,18-24,Instagram Ads,0,Web,0
+C00450,2024-04-08,Bur Dubai,45-54,Organic Search,0,Aggregator App,0
+C00451,2024-09-03,Dubai Marina,25-34,Organic Search,0,Android App,0
+C00452,2025-04-05,Downtown Dubai,18-24,Walk-in,0,Web,0
+C00453,2024-06-25,Dubai Marina,25-34,Instagram Ads,0,Web,1
+C00454,2025-05-11,Bur Dubai,18-24,Instagram Ads,0,Web,0
+C00455,2025-12-12,Academic City,35-44,Organic Search,0,iOS App,-1
+C00456,2024-06-04,Dubai Silicon Oasis,18-24,Food Aggregator,0,iOS App,1
+C00457,2026-02-10,Dubai Marina,25-34,Walk-in,0,iOS App,0
+C00458,2025-09-09,Dubai Silicon Oasis,55+,Food Aggregator,0,iOS App,-1
+C00459,2024-09-15,International City,18-24,Referral,1,Aggregator App,1
+C00460,2024-07-28,Downtown Dubai,25-34,Food Aggregator,0,Web,1
+C00461,2025-07-03,Mirdif,35-44,Instagram Ads,1,iOS App,0
+C00462,2025-08-10,Downtown Dubai,55+,Food Aggregator,0,Android App,0
+C00463,2026-02-01,JLT,25-34,Food Aggregator,0,iOS App,0
+C00464,2025-09-24,Dubai Silicon Oasis,35-44,Organic Search,0,Aggregator App,0
+C00465,2024-12-13,Dubai Marina,18-24,Google Ads,0,Aggregator App,0
+C00466,2025-11-29,Dubai Marina,35-44,Instagram Ads,0,iOS App,0
+C00467,2025-09-28,Business Bay,25-34,Organic Search,0,Android App,0
+C00468,2025-11-19,Academic City,35-44,Food Aggregator,0,Aggregator App,0
+C00469,2026-02-17,Karama,18-24,Organic Search,0,Android App,0
+C00470,2024-08-31,Academic City,25-34,Food Aggregator,0,Aggregator App,1
+C00471,2025-02-06,Business Bay,25-34,Walk-in,0,Android App,0
+C00472,2025-09-12,Al Barsha,35-44,Google Ads,0,iOS App,0
+C00473,2025-01-02,Al Barsha,35-44,Instagram Ads,0,Web,0
+C00474,2026-03-24,JLT,45-54,Referral,1,iOS App,0
+C00475,2025-01-04,Downtown Dubai,55+,Food Aggregator,1,Aggregator App,1
+C00476,2024-11-03,Deira,25-34,Instagram Ads,0,Web,0
+C00477,2025-08-27,JLT,35-44,Instagram Ads,0,iOS App,0
+C00478,2025-10-23,Business Bay,18-24,Referral,1,Android App,0
+C00479,2026-04-08,Deira,45-54,Walk-in,0,Web,-1
+C00480,2025-09-07,Dubai Silicon Oasis,35-44,Instagram Ads,0,Aggregator App,0
+C00481,2026-01-19,Mirdif,25-34,Instagram Ads,0,Android App,0
+C00482,2024-06-03,Bur Dubai,25-34,Walk-in,0,Web,1
+C00483,2024-05-19,Mirdif,35-44,Organic Search,0,iOS App,0
+C00484,2025-09-15,Mirdif,45-54,Organic Search,0,Aggregator App,0
+C00485,2025-02-25,Dubai Marina,45-54,Referral,1,Web,0
+C00486,2025-01-06,Al Barsha,25-34,Organic Search,0,iOS App,0
+C00487,2025-02-03,Bur Dubai,25-34,Organic Search,0,Web,0
+C00488,2025-01-06,Dubai Marina,55+,Referral,1,Web,0
+C00489,2025-04-22,Al Barsha,35-44,Referral,1,Web,0
+C00490,2025-08-28,Academic City,35-44,Google Ads,0,Android App,0
+C00491,2024-04-27,Sheikh Zayed Road,35-44,Instagram Ads,0,Web,0
+C00492,2024-09-06,Business Bay,35-44,Referral,1,Aggregator App,0
+C00493,2026-02-06,Dubai Silicon Oasis,35-44,Referral,1,Android App,0
+C00494,2025-11-22,JLT,35-44,Food Aggregator,0,iOS App,0
+C00495,2026-03-18,Business Bay,45-54,Food Aggregator,0,Aggregator App,0
+C00496,2025-07-29,Sheikh Zayed Road,45-54,Referral,1,Android App,0
+C00497,2025-11-01,Academic City,25-34,Walk-in,0,Android App,0
+C00498,2025-10-07,Mirdif,25-34,Food Aggregator,0,Aggregator App,0
+C00499,2025-05-13,JVC,35-44,Organic Search,0,iOS App,0
+C00500,2024-05-11,Dubai Silicon Oasis,35-44,Walk-in,0,Web,0
+C00501,2025-11-01,International City,25-34,Walk-in,0,Android App,0
+C00502,2024-11-18,Downtown Dubai,45-54,Instagram Ads,0,iOS App,0
+C00503,2025-09-15,Bur Dubai,18-24,Organic Search,0,Aggregator App,0
+C00504,2025-01-04,Karama,25-34,Referral,1,Web,0
+C00505,2024-09-06,Bur Dubai,45-54,Google Ads,0,iOS App,0
+C00506,2026-02-26,Dubai Silicon Oasis,45-54,Food Aggregator,0,Aggregator App,0
+C00507,2024-08-30,International City,25-34,Google Ads,0,Aggregator App,0
+C00508,2024-03-08,Dubai Marina,25-34,Organic Search,0,Web,0
+C00509,2025-02-24,Deira,25-34,Instagram Ads,0,iOS App,0
+C00510,2024-03-27,Deira,25-34,Food Aggregator,0,iOS App,-1
+C00511,2024-12-02,Deira,25-34,Organic Search,0,Web,0
+C00512,2026-01-14,JLT,25-34,Food Aggregator,0,Aggregator App,0
+C00513,2026-01-31,Dubai Silicon Oasis,25-34,Instagram Ads,0,iOS App,0
+C00514,2025-11-19,Business Bay,35-44,Google Ads,0,Android App,0
+C00515,2024-07-04,Bur Dubai,35-44,Google Ads,0,iOS App,0
+C00516,2024-06-27,Downtown Dubai,35-44,Instagram Ads,0,Android App,0
+C00517,2025-12-01,Dubai Marina,25-34,Referral,1,Android App,0
+C00518,2025-12-23,Sheikh Zayed Road,25-34,Referral,1,iOS App,0
+C00519,2025-12-07,JLT,25-34,Organic Search,0,Android App,-1
+C00520,2026-03-05,Dubai Marina,55+,Instagram Ads,0,Android App,0
+C00521,2024-05-26,Bur Dubai,25-34,Food Aggregator,0,Android App,1
+C00522,2025-08-02,JVC,35-44,Food Aggregator,0,Aggregator App,0
+C00523,2025-03-22,Karama,25-34,Google Ads,0,iOS App,-1
+C00524,2025-06-11,Dubai Marina,45-54,Food Aggregator,0,iOS App,0
+C00525,2024-04-14,Downtown Dubai,25-34,Organic Search,1,Android App,1
+C00526,2024-12-30,Bur Dubai,25-34,Organic Search,1,Android App,0
+C00527,2025-11-23,Bur Dubai,45-54,Referral,1,iOS App,0
+C00528,2026-04-01,Academic City,25-34,Referral,1,Aggregator App,0
+C00529,2026-02-14,Business Bay,35-44,Food Aggregator,0,iOS App,0
+C00530,2026-03-28,JVC,25-34,Organic Search,1,iOS App,0
+C00531,2024-08-02,Karama,55+,Google Ads,0,Web,0
+C00532,2024-12-09,Mirdif,35-44,Referral,1,Aggregator App,1
+C00533,2024-12-19,Downtown Dubai,18-24,Instagram Ads,0,Android App,1
+C00534,2026-02-16,Mirdif,45-54,Google Ads,0,iOS App,0
+C00535,2025-02-10,Dubai Silicon Oasis,35-44,Referral,1,Android App,0
+C00536,2024-10-31,JVC,35-44,Instagram Ads,0,iOS App,0
+C00537,2025-08-18,Sheikh Zayed Road,25-34,Instagram Ads,0,Android App,1
+C00538,2024-04-14,Downtown Dubai,18-24,Instagram Ads,0,Web,1
+C00539,2025-04-08,Karama,35-44,Walk-in,0,Android App,0
+C00540,2025-12-21,Dubai Silicon Oasis,25-34,Instagram Ads,0,Android App,0
+C00541,2025-04-27,International City,45-54,Organic Search,0,Web,0
+C00542,2024-11-26,JLT,25-34,Organic Search,0,iOS App,0
+C00543,2025-03-05,Karama,35-44,Organic Search,0,iOS App,-1
+C00544,2025-10-09,Al Barsha,25-34,Organic Search,0,Web,0
+C00545,2024-10-17,Karama,35-44,Referral,1,iOS App,0
+C00546,2024-05-11,Sheikh Zayed Road,18-24,Organic Search,0,iOS App,0
+C00547,2024-10-23,JLT,25-34,Instagram Ads,0,iOS App,0
+C00548,2024-08-03,JVC,25-34,Organic Search,0,Android App,0
+C00549,2024-07-04,JLT,35-44,Instagram Ads,0,Android App,0
+C00550,2026-04-05,Al Barsha,25-34,Organic Search,0,Android App,-1
+C00551,2024-11-10,JLT,35-44,Referral,1,Android App,0
+C00552,2025-10-29,Dubai Marina,18-24,Referral,1,Android App,0
+C00553,2025-10-17,Academic City,35-44,Food Aggregator,0,iOS App,0
+C00554,2025-10-01,JLT,35-44,Instagram Ads,0,Aggregator App,0
+C00555,2026-01-04,Sheikh Zayed Road,18-24,Food Aggregator,0,Aggregator App,0
+C00556,2025-11-04,Bur Dubai,18-24,Referral,1,Android App,0
+C00557,2025-02-22,Deira,25-34,Organic Search,0,Android App,0
+C00558,2024-07-29,Al Barsha,35-44,Google Ads,0,Web,1
+C00559,2025-11-08,Al Barsha,55+,Food Aggregator,0,iOS App,0
+C00560,2025-11-01,Downtown Dubai,18-24,Instagram Ads,0,iOS App,-1
+C00561,2026-03-08,JLT,35-44,Instagram Ads,0,Aggregator App,0
+C00562,2026-01-08,JLT,35-44,Referral,1,iOS App,-1
+C00563,2025-11-25,Downtown Dubai,35-44,Organic Search,0,iOS App,0
+C00564,2026-01-29,Academic City,25-34,Walk-in,0,Android App,-1
+C00565,2024-12-20,Dubai Silicon Oasis,55+,Organic Search,0,Android App,0
+C00566,2025-12-06,JLT,25-34,Organic Search,0,Android App,0
+C00567,2025-08-13,Bur Dubai,45-54,Organic Search,0,iOS App,0
+C00568,2024-12-28,Al Barsha,25-34,Instagram Ads,1,Web,-1
+C00569,2024-06-29,Sheikh Zayed Road,45-54,Food Aggregator,0,iOS App,1
+C00570,2025-10-07,Al Barsha,55+,Food Aggregator,0,Aggregator App,0
+C00571,2024-10-12,Business Bay,45-54,Walk-in,0,iOS App,0
+C00572,2025-08-16,Dubai Marina,25-34,Google Ads,0,iOS App,0
+C00573,2026-03-10,Dubai Silicon Oasis,45-54,Google Ads,0,Android App,0
+C00574,2025-07-22,Bur Dubai,18-24,Instagram Ads,0,iOS App,1
+C00575,2026-02-18,Dubai Marina,35-44,Organic Search,0,Android App,0
+C00576,2025-09-22,JVC,25-34,Walk-in,0,iOS App,0
+C00577,2025-08-30,Dubai Marina,35-44,Google Ads,0,Android App,0
+C00578,2026-02-26,Dubai Silicon Oasis,25-34,Google Ads,0,iOS App,0
+C00579,2025-12-10,Business Bay,18-24,Google Ads,0,Android App,0
+C00580,2025-08-25,Dubai Silicon Oasis,25-34,Food Aggregator,0,iOS App,1
+C00581,2025-06-27,Academic City,18-24,Instagram Ads,0,iOS App,0
+C00582,2025-08-13,Deira,25-34,Referral,1,iOS App,0
+C00583,2025-03-19,JLT,45-54,Food Aggregator,0,Web,0
+C00584,2025-10-12,JLT,35-44,Food Aggregator,0,Web,1
+C00585,2025-08-09,Dubai Marina,35-44,Organic Search,0,iOS App,1
+C00586,2024-07-26,JLT,45-54,Organic Search,0,iOS App,1
+C00587,2024-09-23,Dubai Marina,25-34,Google Ads,0,iOS App,0
+C00588,2026-04-09,Dubai Silicon Oasis,25-34,Food Aggregator,0,iOS App,-1
+C00589,2024-11-14,International City,25-34,Walk-in,1,Android App,0
+C00590,2025-08-10,Karama,18-24,Referral,1,Android App,0
+C00591,2026-02-04,Dubai Marina,35-44,Instagram Ads,0,Aggregator App,0
+C00592,2024-09-18,Dubai Silicon Oasis,35-44,Organic Search,0,Web,0
+C00593,2025-12-28,Bur Dubai,35-44,Referral,1,iOS App,1
+C00594,2025-11-04,Deira,35-44,Instagram Ads,0,iOS App,1
+C00595,2024-03-11,Dubai Silicon Oasis,18-24,Google Ads,0,iOS App,-1
+C00596,2024-09-25,Business Bay,35-44,Food Aggregator,0,iOS App,-1
+C00597,2025-09-28,JVC,25-34,Instagram Ads,0,Android App,0
+C00598,2025-03-22,Deira,45-54,Instagram Ads,0,iOS App,0
+C00599,2025-09-23,International City,25-34,Organic Search,1,iOS App,0
+C00600,2024-08-16,Dubai Marina,25-34,Instagram Ads,0,iOS App,1
+C00601,2025-07-07,Downtown Dubai,25-34,Referral,1,Web,0
+C00602,2025-03-27,Dubai Marina,25-34,Instagram Ads,0,iOS App,0
+C00603,2024-07-20,Downtown Dubai,25-34,Organic Search,0,Aggregator App,0
+C00604,2025-12-15,Karama,25-34,Organic Search,0,Android App,0
+C00605,2024-05-20,Business Bay,35-44,Organic Search,0,iOS App,0
+C00606,2025-12-20,International City,45-54,Referral,1,Android App,0
+C00607,2025-08-24,JVC,25-34,Referral,1,Android App,1
+C00608,2025-01-29,Mirdif,25-34,Google Ads,0,Android App,0
+C00609,2024-05-27,Dubai Silicon Oasis,45-54,Google Ads,0,Android App,1
+C00610,2025-08-16,Downtown Dubai,25-34,Organic Search,0,iOS App,0
+C00611,2026-04-08,JLT,45-54,Google Ads,0,iOS App,-1
+C00612,2024-05-02,Dubai Marina,25-34,Organic Search,0,iOS App,0
+C00613,2025-10-15,Al Barsha,25-34,Walk-in,0,Web,0
+C00614,2025-12-09,Downtown Dubai,18-24,Organic Search,0,Android App,0
+C00615,2026-03-01,Business Bay,18-24,Google Ads,0,Web,0
+C00616,2026-01-12,Academic City,35-44,Organic Search,0,Aggregator App,0
+C00617,2025-10-20,Karama,45-54,Food Aggregator,0,Android App,1
+C00618,2024-04-02,Al Barsha,18-24,Organic Search,0,Aggregator App,0
+C00619,2024-05-07,JLT,45-54,Walk-in,0,Android App,0
+C00620,2025-06-27,Karama,25-34,Organic Search,1,Android App,0
+C00621,2026-02-11,Business Bay,25-34,Food Aggregator,0,Android App,0
+C00622,2026-03-13,JVC,45-54,Referral,1,iOS App,0
+C00623,2026-04-08,Bur Dubai,45-54,Instagram Ads,1,iOS App,0
+C00624,2026-03-06,Academic City,25-34,Instagram Ads,0,Android App,0
+C00625,2026-01-18,Business Bay,25-34,Instagram Ads,0,iOS App,0
+C00626,2025-10-23,Dubai Silicon Oasis,25-34,Food Aggregator,0,iOS App,0
+C00627,2026-01-18,Mirdif,25-34,Food Aggregator,1,Web,0
+C00628,2026-03-30,Dubai Silicon Oasis,35-44,Organic Search,1,Android App,0
+C00629,2025-04-23,Sheikh Zayed Road,25-34,Instagram Ads,0,iOS App,0
+C00630,2025-11-17,Karama,35-44,Instagram Ads,0,iOS App,0
+C00631,2026-01-11,Downtown Dubai,25-34,Organic Search,0,Aggregator App,0
+C00632,2026-02-28,Business Bay,25-34,Referral,1,Aggregator App,0
+C00633,2025-11-07,Al Barsha,25-34,Instagram Ads,0,Android App,0
+C00634,2024-06-24,JLT,25-34,Instagram Ads,0,iOS App,1
+C00635,2024-07-13,Bur Dubai,35-44,Food Aggregator,0,Android App,-1
+C00636,2024-07-30,Downtown Dubai,55+,Food Aggregator,0,iOS App,0
+C00637,2025-10-23,JVC,45-54,Food Aggregator,0,Web,0
+C00638,2026-01-14,International City,35-44,Organic Search,0,Android App,0
+C00639,2025-08-26,Downtown Dubai,18-24,Walk-in,1,Web,0
+C00640,2025-06-15,JVC,45-54,Referral,1,Android App,0
+C00641,2024-06-30,Bur Dubai,45-54,Google Ads,0,Aggregator App,0
+C00642,2024-04-20,JLT,45-54,Organic Search,0,Android App,0
+C00643,2025-07-04,Karama,25-34,Walk-in,0,Android App,0
+C00644,2025-06-20,Deira,25-34,Google Ads,1,Android App,1
+C00645,2025-03-10,Downtown Dubai,35-44,Food Aggregator,0,Android App,0
+C00646,2026-01-04,International City,25-34,Referral,1,Aggregator App,0
+C00647,2026-02-08,Downtown Dubai,25-34,Food Aggregator,0,Android App,0
+C00648,2024-06-16,Academic City,25-34,Referral,1,Aggregator App,0
+C00649,2024-06-10,Dubai Marina,35-44,Walk-in,0,Android App,0
+C00650,2025-09-12,Downtown Dubai,25-34,Instagram Ads,0,iOS App,0
+C00651,2024-10-16,Bur Dubai,35-44,Instagram Ads,0,iOS App,0
+C00652,2024-07-05,Dubai Marina,35-44,Food Aggregator,0,iOS App,0
+C00653,2024-06-23,JLT,25-34,Google Ads,0,Aggregator App,-1
+C00654,2024-04-01,Sheikh Zayed Road,18-24,Referral,1,iOS App,0
+C00655,2025-12-04,Sheikh Zayed Road,45-54,Referral,1,iOS App,0
+C00656,2024-06-10,Al Barsha,25-34,Google Ads,0,iOS App,0
+C00657,2026-03-08,Deira,25-34,Food Aggregator,0,Web,0
+C00658,2025-03-02,Dubai Marina,25-34,Instagram Ads,0,Aggregator App,1
+C00659,2025-01-21,JVC,25-34,Food Aggregator,0,Web,1
+C00660,2024-05-28,JLT,35-44,Organic Search,0,iOS App,0
+C00661,2025-08-22,Mirdif,18-24,Referral,1,Android App,-1
+C00662,2024-04-18,Bur Dubai,45-54,Walk-in,0,iOS App,0
+C00663,2024-12-06,Dubai Silicon Oasis,18-24,Instagram Ads,0,Aggregator App,1
+C00664,2024-12-25,Deira,55+,Instagram Ads,0,iOS App,0
+C00665,2025-02-25,Al Barsha,35-44,Instagram Ads,0,Aggregator App,1
+C00666,2025-05-14,Bur Dubai,18-24,Google Ads,0,Web,0
+C00667,2025-10-23,Business Bay,35-44,Instagram Ads,0,Web,0
+C00668,2024-04-28,Dubai Silicon Oasis,25-34,Organic Search,0,Web,-1
+C00669,2024-07-23,Al Barsha,55+,Walk-in,0,iOS App,-1
+C00670,2024-08-29,Dubai Silicon Oasis,35-44,Instagram Ads,0,iOS App,0
+C00671,2026-02-09,Dubai Silicon Oasis,25-34,Google Ads,0,Android App,0
+C00672,2024-05-03,International City,25-34,Referral,1,iOS App,0
+C00673,2025-02-26,Dubai Silicon Oasis,55+,Organic Search,0,Web,0
+C00674,2025-05-05,Sheikh Zayed Road,35-44,Organic Search,0,Android App,0
+C00675,2026-02-15,Bur Dubai,25-34,Walk-in,0,Aggregator App,0
+C00676,2024-08-03,Downtown Dubai,25-34,Referral,1,Aggregator App,0
+C00677,2025-07-11,Dubai Silicon Oasis,25-34,Organic Search,0,iOS App,0
+C00678,2026-02-04,Academic City,35-44,Food Aggregator,0,iOS App,0
+C00679,2026-03-22,Business Bay,35-44,Google Ads,0,Android App,-1
+C00680,2024-05-18,Dubai Silicon Oasis,45-54,Organic Search,0,iOS App,0
+C00681,2024-03-09,JLT,35-44,Referral,1,Web,1
+C00682,2025-07-11,Mirdif,35-44,Google Ads,0,Web,0
+C00683,2025-08-11,Downtown Dubai,25-34,Instagram Ads,0,Web,0
+C00684,2024-10-12,Business Bay,35-44,Food Aggregator,0,Android App,0
+C00685,2026-01-10,Business Bay,25-34,Instagram Ads,0,Aggregator App,0
+C00686,2024-08-26,Dubai Silicon Oasis,45-54,Instagram Ads,0,Android App,-1
+C00687,2025-03-14,Academic City,25-34,Instagram Ads,0,Aggregator App,0
+C00688,2025-12-05,Dubai Marina,35-44,Food Aggregator,0,Web,0
+C00689,2024-03-25,Dubai Silicon Oasis,45-54,Referral,1,Web,-1
+C00690,2026-04-01,Bur Dubai,35-44,Walk-in,0,iOS App,0
+C00691,2024-06-10,Sheikh Zayed Road,25-34,Instagram Ads,0,Aggregator App,-1
+C00692,2025-12-11,Downtown Dubai,35-44,Food Aggregator,0,iOS App,0
+C00693,2025-05-23,Business Bay,25-34,Referral,1,Android App,0
+C00694,2025-02-11,JLT,18-24,Instagram Ads,0,Android App,0
+C00695,2025-06-09,Dubai Marina,35-44,Organic Search,0,iOS App,0
+C00696,2025-04-18,International City,45-54,Food Aggregator,0,iOS App,-1
+C00697,2025-10-10,Downtown Dubai,18-24,Instagram Ads,0,iOS App,0
+C00698,2025-12-04,International City,55+,Referral,1,Web,0
+C00699,2024-11-27,Sheikh Zayed Road,25-34,Google Ads,0,Android App,1
+C00700,2025-11-12,Deira,45-54,Organic Search,0,Aggregator App,0
+C00701,2026-01-06,International City,35-44,Walk-in,0,Aggregator App,0
+C00702,2024-07-10,Downtown Dubai,45-54,Food Aggregator,0,Android App,0
+C00703,2026-01-08,JVC,45-54,Google Ads,0,Web,0
+C00704,2026-03-16,Dubai Silicon Oasis,55+,Referral,1,Android App,0
+C00705,2025-08-18,Sheikh Zayed Road,35-44,Google Ads,0,iOS App,-1
+C00706,2025-12-07,JLT,25-34,Food Aggregator,0,Aggregator App,0
+C00707,2025-08-23,Academic City,25-34,Organic Search,0,Aggregator App,0
+C00708,2025-08-03,Dubai Silicon Oasis,35-44,Google Ads,0,iOS App,0
+C00709,2025-07-10,Academic City,18-24,Instagram Ads,0,Aggregator App,0
+C00710,2025-03-17,JVC,45-54,Google Ads,0,iOS App,1
+C00711,2026-03-07,Dubai Silicon Oasis,25-34,Google Ads,0,Aggregator App,0
+C00712,2024-03-19,Mirdif,45-54,Organic Search,0,Android App,0
+C00713,2024-10-13,Dubai Silicon Oasis,25-34,Walk-in,0,iOS App,0
+C00714,2025-09-09,Academic City,45-54,Organic Search,0,Web,0
+C00715,2025-05-14,Karama,55+,Organic Search,0,Android App,0
+C00716,2024-09-12,International City,25-34,Instagram Ads,0,iOS App,0
+C00717,2024-11-28,Bur Dubai,35-44,Referral,1,Web,0
+C00718,2025-07-01,Karama,25-34,Organic Search,0,Web,0
+C00719,2025-01-06,Dubai Marina,45-54,Google Ads,0,Android App,-1
+C00720,2026-03-26,Dubai Silicon Oasis,45-54,Food Aggregator,0,Web,0
+C00721,2025-12-21,Dubai Marina,25-34,Organic Search,0,iOS App,0
+C00722,2024-06-20,Karama,18-24,Walk-in,0,iOS App,1
+C00723,2025-08-02,Mirdif,25-34,Instagram Ads,0,Web,0
+C00724,2024-12-22,JLT,25-34,Referral,1,iOS App,1
+C00725,2025-08-31,Dubai Marina,45-54,Organic Search,0,Android App,0
+C00726,2025-08-11,International City,25-34,Referral,1,Aggregator App,1
+C00727,2024-08-05,JVC,55+,Food Aggregator,0,Aggregator App,1
+C00728,2024-05-26,Sheikh Zayed Road,55+,Organic Search,0,Android App,1
+C00729,2025-12-31,Karama,45-54,Organic Search,0,Android App,0
+C00730,2025-04-15,Al Barsha,35-44,Instagram Ads,0,Aggregator App,1
+C00731,2024-07-28,Business Bay,25-34,Organic Search,0,Aggregator App,0
+C00732,2024-11-10,Dubai Marina,45-54,Walk-in,0,iOS App,0
+C00733,2025-03-06,Downtown Dubai,35-44,Referral,1,Android App,0
+C00734,2025-08-20,Dubai Marina,55+,Referral,1,iOS App,0
+C00735,2025-06-09,Karama,25-34,Walk-in,0,iOS App,1
+C00736,2025-09-28,Mirdif,18-24,Food Aggregator,0,iOS App,0
+C00737,2024-11-21,Business Bay,55+,Food Aggregator,0,Android App,1
+C00738,2024-07-24,Downtown Dubai,45-54,Instagram Ads,0,Web,0
+C00739,2025-08-30,Dubai Silicon Oasis,25-34,Instagram Ads,0,Aggregator App,0
+C00740,2024-04-27,Dubai Silicon Oasis,35-44,Instagram Ads,0,Android App,0
+C00741,2024-11-25,Downtown Dubai,18-24,Instagram Ads,0,Android App,-1
+C00742,2024-05-25,Dubai Silicon Oasis,35-44,Instagram Ads,0,iOS App,0
+C00743,2025-09-10,Mirdif,25-34,Organic Search,0,iOS App,1
+C00744,2025-07-15,JLT,25-34,Instagram Ads,0,iOS App,0
+C00745,2025-09-24,JLT,25-34,Google Ads,0,Aggregator App,0
+C00746,2025-03-25,JLT,25-34,Instagram Ads,1,iOS App,0
+C00747,2026-02-23,Downtown Dubai,25-34,Organic Search,0,Web,0
+C00748,2025-11-29,JVC,25-34,Instagram Ads,0,iOS App,0
+C00749,2024-04-25,Karama,25-34,Google Ads,0,Android App,0
+C00750,2025-12-27,Academic City,35-44,Food Aggregator,0,Aggregator App,0
+C00751,2024-04-15,Academic City,35-44,Food Aggregator,0,Aggregator App,1
+C00752,2024-10-22,Deira,35-44,Instagram Ads,0,iOS App,0
+C00753,2024-06-08,Mirdif,25-34,Organic Search,0,Aggregator App,0
+C00754,2025-01-26,Bur Dubai,18-24,Instagram Ads,0,iOS App,-1
+C00755,2025-07-20,Al Barsha,45-54,Organic Search,0,Web,1
+C00756,2025-09-25,Dubai Silicon Oasis,45-54,Instagram Ads,0,iOS App,-1
+C00757,2025-04-15,Dubai Silicon Oasis,55+,Walk-in,0,Android App,0
+C00758,2026-01-30,Al Barsha,55+,Organic Search,0,Web,0
+C00759,2026-02-18,Karama,35-44,Instagram Ads,0,Aggregator App,0
+C00760,2025-10-06,Academic City,45-54,Food Aggregator,0,Aggregator App,0
+C00761,2024-06-04,JVC,25-34,Google Ads,1,iOS App,0
+C00762,2025-05-21,JVC,35-44,Organic Search,0,Aggregator App,0
+C00763,2025-11-08,Bur Dubai,55+,Organic Search,0,iOS App,0
+C00764,2025-03-30,Karama,35-44,Walk-in,0,iOS App,0
+C00765,2025-09-12,International City,25-34,Organic Search,1,iOS App,0
+C00766,2024-04-05,Dubai Silicon Oasis,25-34,Referral,1,iOS App,0
+C00767,2024-03-26,Karama,25-34,Food Aggregator,0,iOS App,0
+C00768,2024-03-08,Downtown Dubai,25-34,Instagram Ads,0,Web,0
+C00769,2026-03-12,Deira,45-54,Food Aggregator,0,iOS App,0
+C00770,2025-02-11,Dubai Marina,35-44,Organic Search,0,Android App,1
+C00771,2025-07-16,Dubai Silicon Oasis,25-34,Instagram Ads,0,iOS App,0
+C00772,2026-02-07,Karama,35-44,Instagram Ads,0,Web,0
+C00773,2025-10-07,International City,25-34,Walk-in,1,iOS App,0
+C00774,2025-08-30,Dubai Marina,35-44,Instagram Ads,0,iOS App,0
+C00775,2026-02-18,International City,25-34,Organic Search,0,Android App,0
+C00776,2025-12-27,Karama,25-34,Walk-in,0,Aggregator App,0
+C00777,2025-12-17,Bur Dubai,35-44,Organic Search,0,Aggregator App,0
+C00778,2024-05-21,Business Bay,35-44,Food Aggregator,0,Android App,0
+C00779,2025-07-18,Deira,35-44,Referral,1,Aggregator App,0
+C00780,2025-02-24,JLT,25-34,Referral,1,Android App,0
+C00781,2025-03-12,Bur Dubai,35-44,Food Aggregator,0,Aggregator App,0
+C00782,2024-07-30,JLT,25-34,Food Aggregator,0,iOS App,0
+C00783,2026-03-13,Al Barsha,25-34,Organic Search,0,iOS App,0
+C00784,2025-03-07,Business Bay,35-44,Walk-in,0,iOS App,0
+C00785,2025-11-16,Bur Dubai,35-44,Walk-in,0,Web,0
+C00786,2025-08-21,Dubai Silicon Oasis,45-54,Walk-in,0,iOS App,0
+C00787,2024-03-29,Dubai Marina,25-34,Referral,1,iOS App,0
+C00788,2025-02-04,Bur Dubai,45-54,Google Ads,0,Android App,0
+C00789,2025-08-12,Business Bay,25-34,Google Ads,0,Aggregator App,0
+C00790,2026-02-16,Dubai Silicon Oasis,35-44,Organic Search,0,Android App,0
+C00791,2024-10-27,JVC,45-54,Google Ads,0,Web,0
+C00792,2024-04-08,Business Bay,35-44,Referral,1,iOS App,0
+C00793,2025-09-13,Deira,45-54,Referral,1,Aggregator App,0
+C00794,2025-07-22,Academic City,45-54,Instagram Ads,0,iOS App,0
+C00795,2026-01-18,Al Barsha,25-34,Google Ads,0,iOS App,0
+C00796,2025-08-09,Mirdif,55+,Referral,1,Android App,0
+C00797,2024-08-23,Mirdif,45-54,Google Ads,0,iOS App,0
+C00798,2025-06-09,Dubai Marina,25-34,Walk-in,0,Web,1
+C00799,2025-05-15,JVC,18-24,Referral,1,Web,0
+C00800,2025-06-24,Mirdif,25-34,Organic Search,0,iOS App,0
+C00801,2024-03-12,Sheikh Zayed Road,45-54,Organic Search,0,iOS App,-1
+C00802,2024-11-18,JLT,55+,Referral,1,iOS App,0
+C00803,2024-09-03,JVC,45-54,Instagram Ads,0,iOS App,0
+C00804,2025-06-12,Business Bay,25-34,Food Aggregator,0,Aggregator App,1
+C00805,2024-04-27,Bur Dubai,18-24,Organic Search,0,Android App,1
+C00806,2025-11-16,JLT,25-34,Organic Search,0,iOS App,0
+C00807,2024-06-07,JLT,25-34,Instagram Ads,0,iOS App,0
+C00808,2026-03-10,JLT,18-24,Food Aggregator,0,Web,0
+C00809,2025-12-16,Bur Dubai,18-24,Walk-in,0,Web,0
+C00810,2026-01-13,Academic City,18-24,Food Aggregator,0,Aggregator App,0
+C00811,2025-05-05,JVC,25-34,Google Ads,0,iOS App,0
+C00812,2024-11-29,Dubai Marina,35-44,Food Aggregator,0,Android App,1
+C00813,2025-06-13,Dubai Marina,25-34,Organic Search,0,iOS App,0
+C00814,2024-08-30,Dubai Silicon Oasis,25-34,Referral,1,Web,0
+C00815,2025-12-01,Mirdif,35-44,Walk-in,0,Android App,0
+C00816,2026-03-14,JLT,55+,Instagram Ads,0,Web,0
+C00817,2025-08-29,Dubai Silicon Oasis,35-44,Walk-in,0,iOS App,0
+C00818,2025-04-17,Al Barsha,35-44,Instagram Ads,0,Web,0
+C00819,2024-08-21,Business Bay,35-44,Organic Search,0,iOS App,0
+C00820,2024-08-08,JLT,35-44,Google Ads,0,Aggregator App,0
+C00821,2026-04-02,JVC,35-44,Walk-in,0,iOS App,-1
+C00822,2024-07-27,Business Bay,25-34,Instagram Ads,0,Web,0
+C00823,2024-08-24,Downtown Dubai,35-44,Food Aggregator,1,iOS App,0
+C00824,2024-03-24,Karama,25-34,Organic Search,0,Web,0
+C00825,2024-10-15,Karama,25-34,Food Aggregator,0,Web,1
+C00826,2025-07-04,Business Bay,25-34,Google Ads,0,Android App,0
+C00827,2024-07-31,Karama,25-34,Organic Search,0,iOS App,1
+C00828,2025-12-14,JVC,25-34,Food Aggregator,0,Android App,0
+C00829,2025-08-24,Sheikh Zayed Road,35-44,Food Aggregator,0,iOS App,0
+C00830,2025-11-29,Mirdif,25-34,Google Ads,0,Android App,0
+C00831,2025-10-29,Business Bay,18-24,Instagram Ads,0,iOS App,0
+C00832,2026-02-11,Business Bay,25-34,Organic Search,0,iOS App,0
+C00833,2026-03-10,Academic City,25-34,Walk-in,0,iOS App,0
+C00834,2026-01-02,Mirdif,35-44,Referral,1,iOS App,0
+C00835,2024-10-28,Deira,25-34,Food Aggregator,0,iOS App,1
+C00836,2025-02-26,Downtown Dubai,18-24,Referral,1,Web,0
+C00837,2024-03-08,Al Barsha,18-24,Food Aggregator,0,iOS App,1
+C00838,2025-09-10,International City,25-34,Organic Search,0,Aggregator App,0
+C00839,2026-03-04,Dubai Silicon Oasis,25-34,Google Ads,0,Web,0
+C00840,2025-08-07,JLT,25-34,Referral,1,Android App,0
+C00841,2024-10-31,JVC,35-44,Organic Search,0,Aggregator App,0
+C00842,2025-07-19,International City,45-54,Organic Search,0,Android App,0
+C00843,2026-03-05,Mirdif,35-44,Referral,1,Android App,0
+C00844,2026-01-15,Mirdif,18-24,Food Aggregator,0,iOS App,0
+C00845,2025-07-02,Bur Dubai,25-34,Referral,1,Web,0
+C00846,2025-10-19,Sheikh Zayed Road,35-44,Organic Search,0,iOS App,0
+C00847,2025-03-01,International City,25-34,Walk-in,0,Android App,0
+C00848,2025-04-23,Dubai Silicon Oasis,45-54,Organic Search,0,iOS App,0
+C00849,2024-06-17,Sheikh Zayed Road,25-34,Instagram Ads,0,Android App,0
+C00850,2025-03-12,Al Barsha,18-24,Walk-in,0,Android App,1
+C00851,2025-07-28,Deira,25-34,Food Aggregator,0,iOS App,1
+C00852,2026-03-27,Bur Dubai,45-54,Walk-in,0,iOS App,-1
+C00853,2024-03-10,Academic City,55+,Food Aggregator,0,Web,0
+C00854,2026-03-12,International City,45-54,Referral,1,iOS App,0
+C00855,2025-06-28,Downtown Dubai,25-34,Instagram Ads,0,iOS App,0
+C00856,2024-11-11,JLT,35-44,Instagram Ads,0,iOS App,0
+C00857,2025-12-30,JVC,25-34,Walk-in,0,Aggregator App,0
+C00858,2024-09-30,JVC,25-34,Food Aggregator,0,Web,1
+C00859,2025-07-01,Al Barsha,35-44,Instagram Ads,1,Android App,0
+C00860,2026-03-04,Al Barsha,55+,Instagram Ads,0,Aggregator App,0
+C00861,2025-09-27,Al Barsha,25-34,Instagram Ads,0,Web,0
+C00862,2024-12-16,Dubai Silicon Oasis,25-34,Instagram Ads,0,Web,1
+C00863,2026-04-03,Academic City,25-34,Food Aggregator,0,Android App,0
+C00864,2024-05-16,Downtown Dubai,25-34,Organic Search,0,Aggregator App,0
+C00865,2024-12-03,Bur Dubai,18-24,Google Ads,0,Android App,1
+C00866,2025-04-29,Dubai Silicon Oasis,45-54,Walk-in,0,iOS App,0
+C00867,2025-12-30,Dubai Marina,18-24,Google Ads,0,iOS App,0
+C00868,2025-05-07,Karama,35-44,Google Ads,0,iOS App,0
+C00869,2024-08-05,Bur Dubai,25-34,Instagram Ads,0,Android App,0
+C00870,2026-01-05,Mirdif,25-34,Organic Search,0,Aggregator App,0
+C00871,2024-07-04,International City,25-34,Instagram Ads,0,Web,0
+C00872,2025-04-23,Mirdif,25-34,Organic Search,0,Web,1
+C00873,2025-09-30,Dubai Marina,35-44,Organic Search,0,Web,0
+C00874,2024-10-01,Karama,35-44,Organic Search,0,Aggregator App,1
+C00875,2025-09-17,JLT,55+,Instagram Ads,0,Web,0
+C00876,2025-10-25,Downtown Dubai,25-34,Organic Search,0,iOS App,0
+C00877,2025-10-11,Business Bay,35-44,Walk-in,0,Android App,0
+C00878,2024-07-14,Business Bay,45-54,Organic Search,0,Android App,0
+C00879,2025-02-17,JLT,25-34,Instagram Ads,0,iOS App,0
+C00880,2025-09-30,JLT,45-54,Food Aggregator,0,iOS App,0
+C00881,2024-06-23,Mirdif,55+,Organic Search,0,iOS App,0
+C00882,2026-03-19,Al Barsha,45-54,Google Ads,0,iOS App,0
+C00883,2025-03-31,Academic City,35-44,Food Aggregator,0,iOS App,1
+C00884,2025-04-01,JVC,35-44,Google Ads,0,Aggregator App,1
+C00885,2025-03-10,Dubai Silicon Oasis,25-34,Instagram Ads,0,Android App,0
+C00886,2025-05-27,International City,35-44,Food Aggregator,0,Aggregator App,-1
+C00887,2025-04-08,Dubai Marina,55+,Referral,1,iOS App,0
+C00888,2025-04-29,Mirdif,25-34,Instagram Ads,0,Aggregator App,1
+C00889,2024-03-18,Business Bay,35-44,Organic Search,0,Web,0
+C00890,2026-01-13,Sheikh Zayed Road,25-34,Organic Search,0,Aggregator App,-1
+C00891,2024-05-30,International City,25-34,Food Aggregator,0,Android App,-1
+C00892,2024-07-09,JLT,35-44,Instagram Ads,0,Android App,1
+C00893,2025-08-27,Dubai Marina,35-44,Organic Search,0,Android App,-1
+C00894,2025-12-03,Dubai Marina,35-44,Google Ads,0,Android App,0
+C00895,2026-01-26,Downtown Dubai,45-54,Walk-in,1,Web,-1
+C00896,2026-01-03,Bur Dubai,25-34,Organic Search,0,iOS App,0
+C00897,2024-10-29,International City,45-54,Organic Search,0,iOS App,1
+C00898,2025-10-02,International City,35-44,Instagram Ads,0,Aggregator App,0
+C00899,2024-06-28,Mirdif,45-54,Referral,1,iOS App,0
+C00900,2026-01-31,Al Barsha,25-34,Google Ads,1,Web,0
+C00901,2026-02-06,JVC,25-34,Walk-in,0,iOS App,0
+C00902,2025-07-11,JLT,45-54,Organic Search,0,Android App,0
+C00903,2025-07-16,Bur Dubai,18-24,Instagram Ads,0,iOS App,0
+C00904,2026-01-11,Bur Dubai,25-34,Instagram Ads,0,Android App,0
+C00905,2026-02-03,Bur Dubai,35-44,Instagram Ads,0,Aggregator App,0
+C00906,2024-12-14,Bur Dubai,35-44,Google Ads,0,Aggregator App,0
+C00907,2024-05-16,Business Bay,45-54,Food Aggregator,0,iOS App,0
+C00908,2025-06-29,Academic City,35-44,Instagram Ads,0,iOS App,0
+C00909,2026-03-03,Academic City,55+,Food Aggregator,0,Aggregator App,0
+C00910,2025-03-23,Al Barsha,25-34,Organic Search,1,iOS App,-1
+C00911,2025-01-01,Sheikh Zayed Road,35-44,Google Ads,0,iOS App,-1
+C00912,2024-08-06,Al Barsha,45-54,Instagram Ads,0,Android App,1
+C00913,2024-09-16,Mirdif,35-44,Google Ads,0,Web,0
+C00914,2025-10-07,Bur Dubai,18-24,Organic Search,0,iOS App,0
+C00915,2025-08-21,Mirdif,25-34,Walk-in,0,iOS App,0
+C00916,2025-07-30,International City,35-44,Walk-in,0,Aggregator App,0
+C00917,2025-04-14,Dubai Silicon Oasis,35-44,Food Aggregator,0,Aggregator App,-1
+C00918,2024-11-12,Academic City,35-44,Walk-in,0,Android App,0
+C00919,2026-02-04,JVC,35-44,Organic Search,0,Web,0
+C00920,2024-12-02,Downtown Dubai,45-54,Google Ads,0,Aggregator App,0
+C00921,2024-08-16,Karama,25-34,Instagram Ads,0,Android App,1
+C00922,2025-11-21,Sheikh Zayed Road,35-44,Food Aggregator,0,Web,0
+C00923,2025-10-10,Business Bay,35-44,Organic Search,0,Android App,0
+C00924,2025-05-08,Bur Dubai,25-34,Instagram Ads,0,iOS App,0
+C00925,2025-11-02,Mirdif,25-34,Referral,1,Aggregator App,0
+C00926,2025-07-08,Al Barsha,35-44,Organic Search,0,Web,1
+C00927,2024-05-01,Dubai Marina,45-54,Food Aggregator,0,iOS App,-1
+C00928,2025-09-19,JLT,25-34,Instagram Ads,0,Android App,0
+C00929,2024-06-26,Sheikh Zayed Road,18-24,Referral,1,Web,0
+C00930,2024-07-02,Academic City,25-34,Food Aggregator,0,iOS App,1
+C00931,2025-11-25,JVC,45-54,Referral,1,Web,0
+C00932,2025-04-07,Downtown Dubai,35-44,Instagram Ads,0,iOS App,0
+C00933,2024-06-08,Dubai Silicon Oasis,25-34,Organic Search,0,Android App,1
+C00934,2024-11-13,Downtown Dubai,45-54,Organic Search,0,Aggregator App,0
+C00935,2026-02-10,Dubai Marina,18-24,Organic Search,0,Aggregator App,0
+C00936,2025-06-22,Karama,25-34,Referral,1,Aggregator App,0
+C00937,2024-10-22,JLT,25-34,Instagram Ads,0,Web,1
+C00938,2025-06-06,Dubai Marina,35-44,Instagram Ads,0,Android App,0
+C00939,2025-09-06,Mirdif,45-54,Instagram Ads,0,Web,0
+C00940,2025-03-16,JVC,18-24,Walk-in,0,iOS App,0
+C00941,2024-06-10,Sheikh Zayed Road,35-44,Organic Search,0,Android App,0
+C00942,2024-07-11,Deira,35-44,Instagram Ads,0,Android App,0
+C00943,2025-11-16,Dubai Silicon Oasis,45-54,Google Ads,0,Android App,0
+C00944,2024-06-30,Al Barsha,45-54,Organic Search,0,Android App,0
+C00945,2025-07-15,International City,35-44,Walk-in,0,Android App,0
+C00946,2025-06-16,Dubai Silicon Oasis,25-34,Organic Search,0,iOS App,1
+C00947,2025-08-10,Sheikh Zayed Road,25-34,Referral,1,iOS App,0
+C00948,2025-08-12,Academic City,45-54,Referral,1,Android App,0
+C00949,2026-04-08,Academic City,35-44,Food Aggregator,0,iOS App,0
+C00950,2025-08-16,Karama,25-34,Referral,1,Aggregator App,0
+C00951,2026-01-24,Business Bay,45-54,Food Aggregator,0,iOS App,0
+C00952,2025-04-23,JVC,45-54,Google Ads,0,Aggregator App,1
+C00953,2024-08-03,Downtown Dubai,35-44,Google Ads,0,iOS App,1
+C00954,2024-08-05,JLT,45-54,Referral,1,Aggregator App,0
+C00955,2024-07-17,Sheikh Zayed Road,18-24,Google Ads,0,Web,0
+C00956,2024-06-20,Deira,35-44,Google Ads,0,Aggregator App,0
+C00957,2024-06-24,Karama,55+,Instagram Ads,0,Aggregator App,0
+C00958,2025-11-13,Sheikh Zayed Road,18-24,Instagram Ads,0,Web,0
+C00959,2025-06-17,Al Barsha,25-34,Instagram Ads,0,iOS App,0
+C00960,2024-04-09,Downtown Dubai,35-44,Organic Search,0,Android App,0
+C00961,2025-08-13,Mirdif,25-34,Instagram Ads,1,iOS App,0
+C00962,2025-11-23,Deira,18-24,Organic Search,0,Aggregator App,0
+C00963,2025-06-18,Dubai Marina,25-34,Google Ads,0,Aggregator App,0
+C00964,2025-09-06,Dubai Silicon Oasis,25-34,Referral,1,iOS App,0
+C00965,2025-02-02,Sheikh Zayed Road,25-34,Google Ads,0,Web,1
+C00966,2024-08-07,JVC,45-54,Referral,1,iOS App,-1
+C00967,2024-09-30,JLT,35-44,Organic Search,0,Web,-1
+C00968,2025-07-28,Al Barsha,35-44,Organic Search,0,Android App,0
+C00969,2024-07-25,Bur Dubai,18-24,Referral,1,Android App,0
+C00970,2026-03-31,Deira,25-34,Food Aggregator,0,Aggregator App,0
+C00971,2024-09-17,Downtown Dubai,25-34,Food Aggregator,0,iOS App,-1
+C00972,2024-08-14,Al Barsha,45-54,Referral,1,Web,0
+C00973,2025-05-27,Business Bay,55+,Referral,1,Web,0
+C00974,2024-09-04,JLT,25-34,Food Aggregator,0,iOS App,1
+C00975,2025-03-06,Business Bay,55+,Food Aggregator,0,Android App,0
+C00976,2026-02-28,Bur Dubai,18-24,Food Aggregator,1,iOS App,0
+C00977,2024-03-27,JLT,25-34,Organic Search,0,Android App,0
+C00978,2025-09-09,Bur Dubai,35-44,Organic Search,0,Aggregator App,0
+C00979,2025-11-24,JVC,25-34,Instagram Ads,0,iOS App,0
+C00980,2026-01-15,Business Bay,45-54,Google Ads,0,iOS App,1
+C00981,2024-08-15,Deira,25-34,Food Aggregator,0,Android App,0
+C00982,2026-01-08,Downtown Dubai,35-44,Instagram Ads,0,iOS App,0
+C00983,2025-02-16,Business Bay,25-34,Instagram Ads,0,iOS App,0
+C00984,2026-02-12,Sheikh Zayed Road,25-34,Food Aggregator,0,Android App,0
+C00985,2024-08-15,Academic City,25-34,Instagram Ads,0,Android App,0
+C00986,2024-07-27,Dubai Silicon Oasis,55+,Food Aggregator,0,Aggregator App,-1
+C00987,2024-09-04,Deira,35-44,Organic Search,0,Android App,0
+C00988,2024-04-27,Deira,35-44,Instagram Ads,0,Android App,0
+C00989,2024-07-17,Deira,18-24,Instagram Ads,0,Android App,1
+C00990,2025-10-02,Dubai Silicon Oasis,18-24,Instagram Ads,0,iOS App,0
+C00991,2025-10-22,Downtown Dubai,18-24,Organic Search,0,Android App,0
+C00992,2026-03-26,Mirdif,45-54,Instagram Ads,0,Web,0
+C00993,2026-01-22,JLT,25-34,Instagram Ads,0,Aggregator App,0
+C00994,2025-06-19,Dubai Marina,25-34,Instagram Ads,0,iOS App,1
+C00995,2026-02-14,International City,35-44,Food Aggregator,0,Android App,0
+C00996,2026-02-17,Deira,35-44,Organic Search,0,Android App,0
+C00997,2024-10-02,Academic City,25-34,Instagram Ads,0,iOS App,0
+C00998,2025-12-27,International City,18-24,Organic Search,0,Aggregator App,0
+C00999,2026-02-24,Academic City,25-34,Walk-in,0,iOS App,-1
+C01000,2024-09-14,Downtown Dubai,35-44,Food Aggregator,0,Aggregator App,0
+C01001,2025-08-18,Deira,25-34,Walk-in,0,Android App,0
+C01002,2024-08-05,JVC,35-44,Walk-in,0,iOS App,0
+C01003,2025-01-21,Mirdif,18-24,Instagram Ads,1,Web,0
+C01004,2024-11-05,Bur Dubai,45-54,Referral,1,iOS App,0
+C01005,2025-05-17,JLT,55+,Instagram Ads,0,Web,0
+C01006,2025-09-05,Al Barsha,18-24,Food Aggregator,0,Web,1
+C01007,2025-08-04,Karama,25-34,Instagram Ads,1,Android App,0
+C01008,2024-03-11,International City,25-34,Instagram Ads,0,iOS App,0
+C01009,2024-10-30,Karama,45-54,Walk-in,0,Android App,1
+C01010,2026-03-22,Downtown Dubai,35-44,Food Aggregator,0,Android App,0
+C01011,2024-07-08,Al Barsha,35-44,Walk-in,0,Web,1
+C01012,2025-09-15,Business Bay,25-34,Organic Search,0,Android App,1
+C01013,2025-09-13,Deira,18-24,Instagram Ads,0,Android App,0
+C01014,2026-02-22,Dubai Silicon Oasis,35-44,Instagram Ads,0,Web,0
+C01015,2024-04-13,Business Bay,35-44,Google Ads,0,Web,0
+C01016,2025-09-28,JVC,45-54,Google Ads,0,Web,0
+C01017,2025-12-11,Karama,45-54,Instagram Ads,0,iOS App,0
+C01018,2025-11-15,Sheikh Zayed Road,35-44,Food Aggregator,1,Android App,0
+C01019,2025-10-09,JVC,25-34,Instagram Ads,0,Android App,0
+C01020,2026-01-13,Dubai Marina,45-54,Referral,1,Web,0
+C01021,2024-12-07,Downtown Dubai,45-54,Food Aggregator,0,Web,0
+C01022,2024-05-20,Bur Dubai,45-54,Referral,1,Aggregator App,0
+C01023,2024-03-24,Bur Dubai,55+,Instagram Ads,0,iOS App,0
+C01024,2026-04-02,Karama,25-34,Organic Search,0,Web,0
+C01025,2025-12-20,Downtown Dubai,35-44,Organic Search,0,Aggregator App,1
+C01026,2024-06-17,International City,35-44,Food Aggregator,0,iOS App,1
+C01027,2024-09-27,JVC,25-34,Google Ads,0,iOS App,-1
+C01028,2025-07-15,JVC,35-44,Organic Search,0,iOS App,0
+C01029,2024-05-19,Dubai Marina,25-34,Walk-in,0,Android App,0
+C01030,2025-07-20,Al Barsha,25-34,Referral,1,Android App,0
+C01031,2025-12-31,JLT,25-34,Food Aggregator,0,iOS App,0
+C01032,2025-07-10,JLT,35-44,Google Ads,0,Android App,0
+C01033,2025-11-23,JLT,35-44,Walk-in,0,Web,0
+C01034,2026-02-11,Sheikh Zayed Road,25-34,Organic Search,0,Aggregator App,0
+C01035,2026-01-11,Sheikh Zayed Road,18-24,Organic Search,0,Web,-1
+C01036,2025-11-29,International City,35-44,Walk-in,0,Aggregator App,0
+C01037,2025-04-23,Deira,18-24,Walk-in,0,Android App,0
+C01038,2025-04-08,Downtown Dubai,25-34,Google Ads,0,Aggregator App,0
+C01039,2026-04-08,International City,25-34,Organic Search,0,Android App,-1
+C01040,2025-10-17,Karama,45-54,Instagram Ads,0,Aggregator App,0
+C01041,2025-08-07,Business Bay,25-34,Food Aggregator,0,Aggregator App,-1
+C01042,2025-08-13,International City,35-44,Food Aggregator,0,Web,1
+C01043,2026-02-13,Dubai Marina,45-54,Instagram Ads,0,Android App,-1
+C01044,2024-04-19,Dubai Marina,25-34,Organic Search,0,iOS App,0
+C01045,2025-10-31,Mirdif,45-54,Referral,1,iOS App,0
+C01046,2024-06-11,Dubai Silicon Oasis,18-24,Food Aggregator,0,iOS App,-1
+C01047,2025-11-19,Downtown Dubai,25-34,Google Ads,1,iOS App,0
+C01048,2025-09-14,Dubai Marina,18-24,Referral,1,Android App,0
+C01049,2024-08-04,Dubai Marina,35-44,Walk-in,0,iOS App,-1
+C01050,2025-09-29,Academic City,55+,Instagram Ads,0,Aggregator App,0
+C01051,2024-07-20,JLT,35-44,Referral,1,Android App,0
+C01052,2024-10-01,Academic City,35-44,Referral,1,Aggregator App,-1
+C01053,2025-05-09,Business Bay,25-34,Google Ads,0,Android App,-1
+C01054,2026-02-28,Al Barsha,45-54,Food Aggregator,0,iOS App,0
+C01055,2024-07-13,Mirdif,25-34,Referral,1,iOS App,0
+C01056,2024-12-11,Academic City,25-34,Google Ads,0,Aggregator App,0
+C01057,2025-10-09,Business Bay,55+,Organic Search,0,iOS App,0
+C01058,2024-07-31,Karama,25-34,Referral,1,Web,0
+C01059,2024-04-02,JVC,25-34,Organic Search,0,iOS App,0
+C01060,2024-12-12,Al Barsha,18-24,Organic Search,0,Android App,0
+C01061,2026-02-17,Dubai Silicon Oasis,25-34,Google Ads,0,iOS App,0
+C01062,2024-03-24,Academic City,45-54,Referral,1,Android App,0
+C01063,2025-06-14,JLT,25-34,Walk-in,0,iOS App,0
+C01064,2025-10-10,International City,55+,Food Aggregator,0,Aggregator App,0
+C01065,2026-04-01,JVC,18-24,Food Aggregator,0,iOS App,0
+C01066,2024-06-05,Deira,35-44,Instagram Ads,0,iOS App,-1
+C01067,2025-05-03,Academic City,35-44,Google Ads,0,iOS App,0
+C01068,2024-09-01,Dubai Marina,35-44,Walk-in,0,Aggregator App,0
+C01069,2025-03-11,Mirdif,25-34,Instagram Ads,0,Android App,0
+C01070,2025-03-15,Business Bay,35-44,Food Aggregator,0,Android App,0
+C01071,2025-11-17,Bur Dubai,35-44,Google Ads,0,Android App,0
+C01072,2024-10-12,Bur Dubai,45-54,Instagram Ads,0,Aggregator App,0
+C01073,2025-06-25,Deira,25-34,Referral,1,iOS App,1
+C01074,2024-06-24,Deira,25-34,Instagram Ads,0,Web,0
+C01075,2024-05-12,Al Barsha,35-44,Organic Search,0,Web,1
+C01076,2025-11-19,Al Barsha,25-34,Instagram Ads,0,iOS App,0
+C01077,2026-03-22,Bur Dubai,25-34,Organic Search,0,iOS App,0
+C01078,2024-07-10,Dubai Silicon Oasis,55+,Instagram Ads,0,Android App,0
+C01079,2026-02-01,JLT,25-34,Food Aggregator,0,iOS App,0
+C01080,2025-03-04,Al Barsha,25-34,Instagram Ads,0,iOS App,1
+C01081,2024-07-03,Downtown Dubai,35-44,Food Aggregator,0,Android App,1
+C01082,2024-03-24,Sheikh Zayed Road,18-24,Google Ads,0,iOS App,0
+C01083,2025-08-11,Business Bay,18-24,Organic Search,0,Web,0
+C01084,2025-07-12,Dubai Silicon Oasis,18-24,Organic Search,0,Android App,0
+C01085,2026-02-16,Deira,18-24,Walk-in,0,Android App,0
+C01086,2025-08-15,Downtown Dubai,25-34,Referral,1,Android App,0
+C01087,2024-08-23,JLT,45-54,Walk-in,0,Android App,0
+C01088,2025-01-16,Dubai Marina,25-34,Instagram Ads,0,Android App,0
+C01089,2025-10-12,Dubai Marina,25-34,Food Aggregator,0,Aggregator App,0
+C01090,2026-02-14,Business Bay,35-44,Food Aggregator,0,Android App,0
+C01091,2025-02-19,Downtown Dubai,25-34,Walk-in,0,Android App,-1
+C01092,2026-01-16,JLT,25-34,Organic Search,0,Aggregator App,0
+C01093,2025-10-29,Dubai Marina,25-34,Walk-in,0,Android App,0
+C01094,2025-04-07,Bur Dubai,25-34,Instagram Ads,0,iOS App,0
+C01095,2025-07-12,JVC,25-34,Food Aggregator,0,iOS App,0
+C01096,2024-03-20,Academic City,18-24,Google Ads,0,Android App,1
+C01097,2024-07-14,JVC,45-54,Google Ads,0,Web,0
+C01098,2025-08-31,Dubai Silicon Oasis,55+,Instagram Ads,0,Web,0
+C01099,2024-06-25,Academic City,45-54,Food Aggregator,0,Web,0
+C01100,2026-01-14,Bur Dubai,18-24,Instagram Ads,0,iOS App,0
+C01101,2024-09-18,Dubai Silicon Oasis,35-44,Google Ads,0,Web,0
+C01102,2025-07-26,Dubai Silicon Oasis,35-44,Google Ads,0,Android App,0
+C01103,2026-02-05,Dubai Silicon Oasis,18-24,Food Aggregator,0,Aggregator App,0
+C01104,2026-02-28,Business Bay,45-54,Google Ads,0,Web,0
+C01105,2025-08-01,JLT,35-44,Referral,1,Android App,0
+C01106,2025-09-09,Dubai Silicon Oasis,18-24,Google Ads,0,Web,1
+C01107,2025-03-01,Deira,55+,Referral,1,Android App,0
+C01108,2025-09-19,Dubai Marina,18-24,Referral,1,iOS App,0
+C01109,2026-03-13,Mirdif,25-34,Referral,1,Android App,0
+C01110,2024-10-04,Academic City,18-24,Food Aggregator,1,iOS App,-1
+C01111,2025-11-10,Dubai Marina,18-24,Google Ads,0,iOS App,0
+C01112,2024-08-04,Dubai Marina,55+,Organic Search,0,Web,1
+C01113,2026-02-20,Bur Dubai,35-44,Referral,1,Android App,0
+C01114,2025-09-21,Dubai Marina,25-34,Organic Search,0,Web,1
+C01115,2026-01-12,Dubai Silicon Oasis,35-44,Instagram Ads,0,Android App,0
+C01116,2025-07-05,Business Bay,45-54,Food Aggregator,0,Web,0
+C01117,2025-06-08,JLT,45-54,Google Ads,0,Web,0
+C01118,2024-04-27,International City,45-54,Google Ads,0,Web,1
+C01119,2024-04-03,JLT,45-54,Walk-in,0,Android App,1
+C01120,2025-11-22,Bur Dubai,35-44,Instagram Ads,0,Aggregator App,0
+C01121,2025-03-05,JLT,25-34,Organic Search,0,Android App,0
+C01122,2024-05-18,Sheikh Zayed Road,45-54,Organic Search,0,Web,0
+C01123,2025-10-21,Business Bay,18-24,Instagram Ads,1,Android App,0
+C01124,2025-11-09,International City,25-34,Food Aggregator,0,iOS App,0
+C01125,2026-02-27,Mirdif,25-34,Food Aggregator,0,Android App,0
+C01126,2024-12-12,JLT,25-34,Google Ads,0,Android App,0
+C01127,2025-03-12,Academic City,35-44,Instagram Ads,0,iOS App,0
+C01128,2024-09-03,Dubai Silicon Oasis,45-54,Google Ads,0,Android App,0
+C01129,2024-07-17,Mirdif,25-34,Organic Search,0,iOS App,1
+C01130,2025-11-26,Mirdif,35-44,Referral,1,Aggregator App,0
+C01131,2024-05-30,Dubai Marina,25-34,Referral,1,Android App,0
+C01132,2025-05-30,Business Bay,35-44,Organic Search,0,iOS App,0
+C01133,2025-10-01,Al Barsha,18-24,Food Aggregator,0,Web,0
+C01134,2025-10-11,Academic City,18-24,Food Aggregator,0,Android App,0
+C01135,2024-09-26,Deira,35-44,Instagram Ads,0,Web,0
+C01136,2024-11-21,Sheikh Zayed Road,25-34,Referral,1,Android App,0
+C01137,2025-12-31,Business Bay,25-34,Referral,1,iOS App,0
+C01138,2026-01-05,JVC,25-34,Organic Search,0,iOS App,0
+C01139,2024-03-13,Al Barsha,18-24,Organic Search,0,Web,0
+C01140,2025-04-03,Dubai Marina,35-44,Referral,1,Web,0
+C01141,2024-03-20,Mirdif,25-34,Walk-in,0,Web,1
+C01142,2025-10-08,International City,25-34,Referral,1,iOS App,0
+C01143,2025-04-28,Deira,45-54,Google Ads,1,Web,0
+C01144,2026-02-22,Downtown Dubai,35-44,Referral,1,Android App,0
+C01145,2024-06-07,JLT,25-34,Google Ads,0,Web,0
+C01146,2025-06-27,Bur Dubai,35-44,Organic Search,0,iOS App,0
+C01147,2026-03-26,Bur Dubai,18-24,Instagram Ads,0,Web,0
+C01148,2025-05-17,Dubai Marina,25-34,Walk-in,0,Aggregator App,0
+C01149,2026-02-11,JLT,35-44,Food Aggregator,0,iOS App,0
+C01150,2025-11-15,Dubai Silicon Oasis,18-24,Walk-in,0,Web,0
+C01151,2026-02-09,Dubai Silicon Oasis,25-34,Organic Search,0,Android App,0
+C01152,2025-08-19,Karama,45-54,Google Ads,0,iOS App,0
+C01153,2025-03-21,Sheikh Zayed Road,35-44,Referral,1,iOS App,0
+C01154,2026-01-08,International City,45-54,Instagram Ads,0,Web,0
+C01155,2026-03-11,Business Bay,45-54,Instagram Ads,0,iOS App,-1
+C01156,2024-04-27,JLT,25-34,Food Aggregator,0,iOS App,0
+C01157,2026-02-27,Dubai Marina,35-44,Referral,1,Aggregator App,0
+C01158,2026-01-16,Bur Dubai,25-34,Referral,1,Android App,0
+C01159,2025-12-13,Business Bay,35-44,Instagram Ads,0,Web,0
+C01160,2025-02-08,International City,25-34,Google Ads,0,Android App,-1
+C01161,2025-07-23,Bur Dubai,18-24,Organic Search,0,Android App,0
+C01162,2026-03-09,Downtown Dubai,18-24,Organic Search,0,Web,-1
+C01163,2025-01-05,Bur Dubai,35-44,Google Ads,0,iOS App,0
+C01164,2024-09-06,Deira,18-24,Instagram Ads,0,iOS App,1
+C01165,2025-12-23,Dubai Silicon Oasis,35-44,Walk-in,0,Android App,0
+C01166,2024-08-13,Dubai Silicon Oasis,45-54,Google Ads,0,Aggregator App,0
+C01167,2026-02-03,Mirdif,35-44,Organic Search,1,Android App,0
+C01168,2024-11-05,JVC,25-34,Organic Search,0,Aggregator App,0
+C01169,2025-09-25,Deira,25-34,Food Aggregator,0,Web,-1
+C01170,2026-01-16,Mirdif,45-54,Organic Search,0,Android App,0
+C01171,2024-12-28,JVC,35-44,Organic Search,0,Android App,0
+C01172,2025-07-16,Sheikh Zayed Road,25-34,Google Ads,0,iOS App,0
+C01173,2026-01-03,Sheikh Zayed Road,55+,Instagram Ads,1,Android App,0
+C01174,2025-08-06,JVC,25-34,Referral,1,iOS App,0
+C01175,2026-02-03,Dubai Silicon Oasis,25-34,Google Ads,1,Android App,0
+C01176,2025-09-28,Mirdif,18-24,Organic Search,0,iOS App,-1
+C01177,2024-04-13,Karama,18-24,Food Aggregator,0,Aggregator App,-1
+C01178,2024-10-20,Mirdif,25-34,Google Ads,0,Android App,-1
+C01179,2026-03-14,Deira,35-44,Referral,1,Android App,0
+C01180,2026-01-11,Mirdif,25-34,Organic Search,0,Android App,1
+C01181,2025-03-25,Dubai Silicon Oasis,35-44,Referral,1,iOS App,0
+C01182,2025-12-12,Mirdif,45-54,Instagram Ads,0,Android App,0
+C01183,2024-04-03,Business Bay,45-54,Google Ads,0,Web,0
+C01184,2026-01-26,Mirdif,18-24,Instagram Ads,0,Android App,0
+C01185,2026-03-09,Academic City,35-44,Walk-in,0,Android App,0
+C01186,2025-11-25,Dubai Marina,18-24,Instagram Ads,0,Aggregator App,0
+C01187,2025-12-26,Downtown Dubai,35-44,Walk-in,1,iOS App,0
+C01188,2024-10-03,Business Bay,25-34,Walk-in,0,Aggregator App,0
+C01189,2025-06-27,Dubai Silicon Oasis,35-44,Google Ads,0,iOS App,0
+C01190,2024-10-24,Business Bay,25-34,Instagram Ads,0,Aggregator App,0
+C01191,2026-02-23,International City,35-44,Instagram Ads,0,Aggregator App,0
+C01192,2025-05-07,Karama,18-24,Walk-in,0,Web,0
+C01193,2025-12-07,Mirdif,25-34,Referral,1,iOS App,0
+C01194,2025-06-07,JVC,35-44,Google Ads,0,Android App,0
+C01195,2025-09-09,JVC,25-34,Organic Search,0,Aggregator App,0
+C01196,2024-10-29,Dubai Silicon Oasis,35-44,Food Aggregator,0,Android App,1
+C01197,2026-02-07,Academic City,35-44,Organic Search,0,Android App,1
+C01198,2025-07-24,Academic City,35-44,Organic Search,0,Android App,0
+C01199,2024-11-21,Karama,35-44,Instagram Ads,0,iOS App,0
+C01200,2025-07-30,Academic City,35-44,Google Ads,0,Android App,0
+C01201,2024-09-11,Dubai Marina,45-54,Walk-in,0,iOS App,0
+C01202,2024-11-30,JLT,18-24,Food Aggregator,0,Android App,1
+C01203,2025-11-22,Dubai Marina,35-44,Organic Search,0,Android App,1
+C01204,2025-11-08,Bur Dubai,35-44,Instagram Ads,0,iOS App,0
+C01205,2024-12-27,Al Barsha,25-34,Food Aggregator,0,iOS App,1
+C01206,2025-09-04,Dubai Silicon Oasis,25-34,Google Ads,0,Aggregator App,0
+C01207,2024-11-23,Business Bay,25-34,Organic Search,0,Android App,0
+C01208,2026-03-03,Downtown Dubai,35-44,Instagram Ads,0,Android App,0
+C01209,2024-08-22,Al Barsha,25-34,Referral,1,Web,0
+C01210,2025-03-17,Karama,35-44,Walk-in,0,Android App,0
+C01211,2025-10-29,Dubai Marina,35-44,Referral,1,Android App,0
+C01212,2026-02-28,Mirdif,35-44,Organic Search,0,Android App,0
+C01213,2025-07-12,Al Barsha,25-34,Referral,1,iOS App,0
+C01214,2025-09-10,Bur Dubai,35-44,Instagram Ads,0,Android App,0
+C01215,2026-01-21,Bur Dubai,35-44,Food Aggregator,0,iOS App,0
+C01216,2025-09-29,Al Barsha,18-24,Instagram Ads,0,Aggregator App,0
+C01217,2026-03-16,Business Bay,25-34,Organic Search,0,Android App,0
+C01218,2025-12-02,Business Bay,25-34,Google Ads,0,iOS App,0
+C01219,2025-12-21,Karama,45-54,Instagram Ads,0,Android App,0
+C01220,2026-01-08,Academic City,25-34,Instagram Ads,0,iOS App,0
+C01221,2025-04-29,Downtown Dubai,18-24,Referral,1,Android App,0
+C01222,2025-12-17,Mirdif,18-24,Food Aggregator,0,Aggregator App,0
+C01223,2025-12-06,Dubai Silicon Oasis,18-24,Food Aggregator,1,Web,0
+C01224,2026-04-06,Dubai Marina,25-34,Instagram Ads,0,Web,0
+C01225,2025-05-18,Karama,35-44,Organic Search,0,Android App,0
+C01226,2025-08-07,Business Bay,25-34,Google Ads,0,Android App,0
+C01227,2026-01-28,Business Bay,45-54,Google Ads,0,iOS App,0
+C01228,2025-04-25,Business Bay,18-24,Organic Search,0,Android App,0
+C01229,2024-07-28,Karama,25-34,Walk-in,0,Android App,0
+C01230,2025-08-10,JVC,35-44,Walk-in,0,iOS App,0
+C01231,2026-04-03,JVC,35-44,Organic Search,0,iOS App,0
+C01232,2025-09-02,Business Bay,45-54,Food Aggregator,0,iOS App,0
+C01233,2025-11-16,Downtown Dubai,25-34,Referral,1,iOS App,0
+C01234,2025-10-13,Sheikh Zayed Road,25-34,Instagram Ads,0,iOS App,1
+C01235,2025-04-25,Bur Dubai,35-44,Referral,1,Android App,0
+C01236,2025-10-03,Sheikh Zayed Road,25-34,Organic Search,0,Android App,0
+C01237,2025-12-28,Deira,45-54,Organic Search,0,Android App,0
+C01238,2025-06-16,Bur Dubai,25-34,Walk-in,0,iOS App,0
+C01239,2024-10-16,Downtown Dubai,18-24,Referral,1,Android App,1
+C01240,2026-01-31,Downtown Dubai,35-44,Instagram Ads,1,Web,0
+C01241,2025-09-23,Business Bay,35-44,Google Ads,0,iOS App,0
+C01242,2025-04-01,Dubai Silicon Oasis,45-54,Walk-in,0,iOS App,0
+C01243,2024-05-11,Mirdif,45-54,Google Ads,0,Android App,-1
+C01244,2025-05-16,JLT,25-34,Walk-in,0,iOS App,0
+C01245,2025-09-25,Business Bay,35-44,Food Aggregator,0,iOS App,0
+C01246,2024-08-29,Mirdif,55+,Instagram Ads,0,Android App,0
+C01247,2024-04-29,Bur Dubai,25-34,Referral,1,Android App,0
+C01248,2026-03-20,JLT,25-34,Referral,1,Web,0
+C01249,2026-01-26,International City,45-54,Food Aggregator,0,Aggregator App,-1
+C01250,2026-02-03,Dubai Marina,18-24,Instagram Ads,0,Android App,0
+C01251,2026-03-15,JVC,45-54,Organic Search,0,Android App,0
+C01252,2025-08-11,Karama,25-34,Organic Search,0,Aggregator App,-1
+C01253,2024-09-06,Deira,45-54,Referral,1,Android App,0
+C01254,2025-08-19,Dubai Silicon Oasis,35-44,Food Aggregator,0,Aggregator App,0
+C01255,2025-06-15,Al Barsha,35-44,Food Aggregator,1,Web,1
+C01256,2025-04-29,Business Bay,35-44,Referral,1,iOS App,0
+C01257,2024-05-11,JVC,18-24,Organic Search,0,iOS App,0
+C01258,2025-03-14,Karama,35-44,Organic Search,0,iOS App,0
+C01259,2024-05-20,Dubai Silicon Oasis,45-54,Food Aggregator,0,Web,0
+C01260,2024-06-28,Dubai Silicon Oasis,55+,Google Ads,1,iOS App,0
+C01261,2026-01-22,Deira,55+,Food Aggregator,0,Web,0
+C01262,2024-11-04,Bur Dubai,35-44,Organic Search,0,Android App,0
+C01263,2024-09-29,Dubai Silicon Oasis,35-44,Instagram Ads,0,Aggregator App,-1
+C01264,2025-07-25,JLT,35-44,Walk-in,0,Web,0
+C01265,2024-08-29,Dubai Marina,35-44,Organic Search,0,iOS App,1
+C01266,2024-05-27,Bur Dubai,35-44,Organic Search,0,iOS App,-1
+C01267,2025-04-25,Sheikh Zayed Road,18-24,Referral,1,Android App,0
+C01268,2024-11-02,Dubai Silicon Oasis,18-24,Referral,1,Web,0
+C01269,2025-07-09,JLT,35-44,Walk-in,0,Web,-1
+C01270,2026-03-22,Downtown Dubai,25-34,Walk-in,0,Android App,0
+C01271,2024-10-07,JVC,25-34,Food Aggregator,0,Web,-1
+C01272,2025-12-17,Business Bay,25-34,Organic Search,0,Android App,0
+C01273,2025-03-10,Bur Dubai,45-54,Google Ads,0,iOS App,0
+C01274,2024-06-26,International City,55+,Walk-in,0,Aggregator App,0
+C01275,2024-08-10,Mirdif,35-44,Google Ads,0,Android App,1
+C01276,2024-12-26,JLT,55+,Walk-in,0,Web,0
+C01277,2025-06-09,Bur Dubai,45-54,Referral,1,Android App,0
+C01278,2026-01-21,Bur Dubai,25-34,Organic Search,0,Android App,0
+C01279,2025-10-05,Al Barsha,18-24,Google Ads,0,iOS App,0
+C01280,2025-09-26,Al Barsha,25-34,Referral,1,Android App,0
+C01281,2025-04-20,Dubai Marina,18-24,Organic Search,0,iOS App,0
+C01282,2026-03-02,Mirdif,35-44,Instagram Ads,0,Web,0
+C01283,2025-10-13,Karama,25-34,Food Aggregator,0,iOS App,1
+C01284,2026-03-11,JVC,45-54,Organic Search,0,iOS App,0
+C01285,2025-09-24,Business Bay,35-44,Instagram Ads,0,Android App,0
+C01286,2025-02-09,Dubai Silicon Oasis,25-34,Referral,1,Android App,1
+C01287,2025-10-08,Dubai Marina,55+,Food Aggregator,0,Android App,0
+C01288,2025-07-08,Sheikh Zayed Road,55+,Google Ads,0,Web,0
+C01289,2026-03-19,Bur Dubai,35-44,Walk-in,0,Web,0
+C01290,2024-04-22,Al Barsha,35-44,Walk-in,0,Android App,0
+C01291,2025-10-02,Karama,55+,Google Ads,0,Android App,0
+C01292,2025-12-14,Business Bay,35-44,Organic Search,0,iOS App,0
+C01293,2024-11-17,Business Bay,45-54,Food Aggregator,0,Android App,1
+C01294,2024-11-06,Business Bay,18-24,Instagram Ads,0,Aggregator App,1
+C01295,2025-11-04,Academic City,35-44,Food Aggregator,0,Android App,0
+C01296,2025-09-07,Dubai Marina,25-34,Referral,1,Aggregator App,0
+C01297,2024-08-17,Dubai Marina,18-24,Instagram Ads,0,iOS App,0
+C01298,2024-03-17,Downtown Dubai,18-24,Google Ads,0,Web,0
+C01299,2025-06-13,Downtown Dubai,18-24,Google Ads,0,Web,0
+C01300,2024-06-15,Dubai Marina,25-34,Walk-in,0,Web,-1
+C01301,2025-04-27,Dubai Silicon Oasis,18-24,Instagram Ads,0,Web,1
+C01302,2024-11-28,Bur Dubai,25-34,Walk-in,0,iOS App,1
+C01303,2025-05-14,Sheikh Zayed Road,45-54,Organic Search,0,Web,0
+C01304,2025-09-10,Deira,35-44,Food Aggregator,0,Android App,0
+C01305,2025-10-04,Mirdif,35-44,Walk-in,0,Android App,0
+C01306,2025-10-04,Deira,18-24,Instagram Ads,0,iOS App,1
+C01307,2025-11-20,Business Bay,45-54,Organic Search,0,iOS App,0
+C01308,2025-07-01,Karama,18-24,Food Aggregator,0,Aggregator App,-1
+C01309,2025-07-12,Dubai Silicon Oasis,25-34,Food Aggregator,0,iOS App,-1
+C01310,2026-01-05,Sheikh Zayed Road,25-34,Instagram Ads,0,Android App,0
+C01311,2026-03-12,Bur Dubai,45-54,Google Ads,0,iOS App,0
+C01312,2025-12-26,Mirdif,55+,Food Aggregator,0,Android App,0
+C01313,2024-08-18,Academic City,35-44,Organic Search,0,Web,1
+C01314,2025-07-10,Mirdif,35-44,Referral,1,Aggregator App,1
+C01315,2025-11-18,Downtown Dubai,25-34,Google Ads,0,Android App,0
+C01316,2025-03-29,Dubai Silicon Oasis,35-44,Organic Search,0,iOS App,0
+C01317,2024-12-10,Al Barsha,18-24,Food Aggregator,0,iOS App,-1
+C01318,2025-12-15,Business Bay,25-34,Instagram Ads,0,iOS App,0
+C01319,2026-01-28,Dubai Marina,55+,Walk-in,0,Android App,0
+C01320,2025-07-17,Al Barsha,55+,Google Ads,0,Aggregator App,0
+C01321,2026-03-06,Dubai Silicon Oasis,25-34,Google Ads,0,iOS App,0
+C01322,2024-04-12,Deira,25-34,Google Ads,0,Android App,1
+C01323,2025-02-21,Dubai Marina,25-34,Instagram Ads,0,Web,0
+C01324,2025-07-07,Karama,25-34,Food Aggregator,0,Android App,1
+C01325,2026-02-26,Business Bay,25-34,Referral,1,Android App,0
+C01326,2024-11-18,Business Bay,35-44,Food Aggregator,0,Android App,0
+C01327,2025-07-05,Dubai Silicon Oasis,18-24,Google Ads,0,iOS App,-1
+C01328,2024-03-27,Bur Dubai,18-24,Instagram Ads,0,Android App,-1
+C01329,2025-02-14,Al Barsha,25-34,Organic Search,0,Android App,0
+C01330,2024-12-14,Al Barsha,35-44,Food Aggregator,0,Web,1
+C01331,2024-12-12,Dubai Silicon Oasis,25-34,Instagram Ads,0,iOS App,-1
+C01332,2025-08-18,JLT,25-34,Google Ads,0,Android App,0
+C01333,2025-07-19,Downtown Dubai,35-44,Google Ads,0,Aggregator App,0
+C01334,2025-10-12,JVC,35-44,Google Ads,0,Android App,0
+C01335,2025-01-29,Dubai Silicon Oasis,25-34,Referral,1,iOS App,0
+C01336,2024-07-01,JVC,35-44,Referral,1,Aggregator App,0
+C01337,2024-07-20,Dubai Marina,25-34,Walk-in,0,iOS App,0
+C01338,2024-04-28,Academic City,35-44,Organic Search,0,Web,0
+C01339,2024-07-31,Dubai Silicon Oasis,25-34,Referral,1,iOS App,0
+C01340,2025-09-12,Dubai Marina,45-54,Organic Search,0,Aggregator App,0
+C01341,2025-08-09,Academic City,55+,Food Aggregator,0,iOS App,1
+C01342,2025-01-27,Bur Dubai,35-44,Referral,1,Android App,0
+C01343,2025-02-25,JVC,45-54,Google Ads,0,Aggregator App,0
+C01344,2026-03-28,Bur Dubai,18-24,Food Aggregator,0,Android App,0
+C01345,2025-08-20,Business Bay,35-44,Google Ads,0,iOS App,0
+C01346,2026-03-17,Sheikh Zayed Road,25-34,Instagram Ads,0,iOS App,0
+C01347,2025-07-17,Dubai Silicon Oasis,25-34,Google Ads,0,iOS App,0
+C01348,2024-07-10,Al Barsha,25-34,Organic Search,0,iOS App,0
+C01349,2025-10-20,Downtown Dubai,35-44,Walk-in,0,Android App,0
+C01350,2024-08-24,Mirdif,35-44,Food Aggregator,0,Android App,1
+C01351,2024-09-26,Downtown Dubai,45-54,Food Aggregator,0,Aggregator App,0
+C01352,2024-04-13,Al Barsha,35-44,Food Aggregator,0,Web,1
+C01353,2025-12-21,Dubai Silicon Oasis,45-54,Food Aggregator,0,Aggregator App,0
+C01354,2026-03-07,Dubai Marina,45-54,Google Ads,0,Android App,0
+C01355,2025-01-11,JLT,45-54,Organic Search,0,Android App,0
+C01356,2025-12-16,Dubai Marina,25-34,Instagram Ads,0,Android App,0
+C01357,2026-01-25,Al Barsha,25-34,Walk-in,0,Android App,0
+C01358,2026-03-24,Dubai Marina,35-44,Walk-in,0,iOS App,0
+C01359,2024-07-08,Al Barsha,55+,Food Aggregator,0,Aggregator App,0
+C01360,2025-05-25,Academic City,18-24,Instagram Ads,0,Web,1
+C01361,2024-04-05,Dubai Marina,25-34,Organic Search,0,iOS App,0
+C01362,2025-10-29,Bur Dubai,25-34,Food Aggregator,0,Android App,0
+C01363,2024-09-06,Bur Dubai,25-34,Organic Search,0,iOS App,0
+C01364,2024-05-12,JVC,45-54,Referral,1,Android App,0
+C01365,2025-09-01,Al Barsha,18-24,Instagram Ads,0,Android App,-1
+C01366,2025-10-05,JLT,25-34,Instagram Ads,0,Aggregator App,0
+C01367,2024-03-28,Sheikh Zayed Road,35-44,Referral,1,Android App,-1
+C01368,2025-07-21,Sheikh Zayed Road,25-34,Walk-in,0,Android App,0
+C01369,2025-03-31,Business Bay,18-24,Food Aggregator,0,Web,0
+C01370,2025-06-18,Business Bay,35-44,Google Ads,0,Aggregator App,0
+C01371,2025-01-13,Business Bay,25-34,Google Ads,0,Web,0
+C01372,2025-10-27,Dubai Silicon Oasis,55+,Walk-in,0,Android App,0
+C01373,2025-07-16,Dubai Silicon Oasis,35-44,Referral,1,Android App,0
+C01374,2024-04-11,JLT,55+,Google Ads,0,Web,0
+C01375,2024-03-17,Sheikh Zayed Road,25-34,Referral,1,Web,0
+C01376,2025-08-28,JVC,35-44,Instagram Ads,0,Aggregator App,0
+C01377,2025-04-16,Karama,35-44,Organic Search,0,Android App,0
+C01378,2025-09-23,Dubai Silicon Oasis,35-44,Food Aggregator,0,Web,0
+C01379,2026-01-22,Mirdif,25-34,Referral,1,iOS App,0
+C01380,2024-09-11,Mirdif,25-34,Organic Search,0,iOS App,0
+C01381,2024-10-03,Al Barsha,18-24,Instagram Ads,0,iOS App,-1
+C01382,2024-08-11,Mirdif,45-54,Walk-in,0,iOS App,0
+C01383,2025-10-03,Bur Dubai,45-54,Referral,1,Android App,0
+C01384,2024-10-21,JVC,25-34,Referral,1,Android App,0
+C01385,2025-10-27,Al Barsha,35-44,Organic Search,0,Web,0
+C01386,2025-01-23,International City,35-44,Walk-in,1,Android App,0
+C01387,2026-02-08,Dubai Silicon Oasis,35-44,Walk-in,0,iOS App,0
+C01388,2024-12-19,Academic City,25-34,Google Ads,0,Web,1
+C01389,2024-05-07,Dubai Silicon Oasis,45-54,Instagram Ads,0,iOS App,1
+C01390,2025-09-19,Mirdif,35-44,Referral,1,iOS App,0
+C01391,2024-11-21,Bur Dubai,35-44,Food Aggregator,0,Aggregator App,0
+C01392,2026-01-17,JVC,35-44,Food Aggregator,0,iOS App,0
+C01393,2025-09-22,Bur Dubai,35-44,Walk-in,0,Android App,0
+C01394,2025-12-30,Karama,18-24,Referral,1,Android App,0
+C01395,2025-07-25,Mirdif,45-54,Instagram Ads,0,Android App,-1
+C01396,2024-11-24,Dubai Marina,25-34,Google Ads,0,Android App,0
+C01397,2024-03-16,Karama,45-54,Food Aggregator,0,Web,0
+C01398,2025-06-15,Dubai Marina,45-54,Instagram Ads,0,Android App,1
+C01399,2024-12-14,Al Barsha,35-44,Instagram Ads,0,Android App,0
+C01400,2026-02-13,Downtown Dubai,35-44,Food Aggregator,0,Aggregator App,0
+C01401,2024-05-18,Dubai Silicon Oasis,18-24,Google Ads,0,iOS App,1
+C01402,2024-09-03,International City,25-34,Food Aggregator,0,Android App,-1
+C01403,2024-12-01,Sheikh Zayed Road,35-44,Organic Search,0,iOS App,0
+C01404,2025-06-17,Al Barsha,18-24,Instagram Ads,0,iOS App,-1
+C01405,2025-11-27,Business Bay,18-24,Instagram Ads,0,Aggregator App,0
+C01406,2025-04-12,JLT,55+,Referral,1,Web,0
+C01407,2025-05-09,Bur Dubai,25-34,Food Aggregator,0,iOS App,1
+C01408,2025-11-30,Mirdif,25-34,Google Ads,0,Android App,0
+C01409,2026-01-06,Downtown Dubai,25-34,Google Ads,0,iOS App,0
+C01410,2024-03-14,Deira,35-44,Organic Search,0,Web,0
+C01411,2024-11-05,Deira,25-34,Referral,1,Android App,0
+C01412,2025-07-03,Business Bay,35-44,Walk-in,0,Aggregator App,0
+C01413,2025-10-31,International City,25-34,Food Aggregator,0,iOS App,0
+C01414,2025-10-09,JLT,18-24,Instagram Ads,0,Android App,1
+C01415,2025-08-06,Mirdif,25-34,Referral,1,Aggregator App,0
+C01416,2026-02-05,JVC,18-24,Instagram Ads,0,Aggregator App,0
+C01417,2025-09-23,Mirdif,45-54,Organic Search,0,iOS App,0
+C01418,2024-10-07,Academic City,18-24,Organic Search,0,Android App,0
+C01419,2024-09-19,Bur Dubai,25-34,Organic Search,0,Aggregator App,0
+C01420,2026-01-23,Bur Dubai,25-34,Organic Search,0,Web,0
+C01421,2024-11-30,Bur Dubai,25-34,Food Aggregator,0,Android App,1
+C01422,2025-08-31,Business Bay,25-34,Instagram Ads,0,Web,1
+C01423,2025-06-22,Al Barsha,25-34,Food Aggregator,0,Aggregator App,0
+C01424,2025-03-13,Sheikh Zayed Road,55+,Walk-in,0,Android App,-1
+C01425,2024-09-06,Sheikh Zayed Road,18-24,Referral,1,iOS App,0
+C01426,2025-08-04,Business Bay,35-44,Google Ads,0,Android App,0
+C01427,2025-08-14,Dubai Silicon Oasis,35-44,Food Aggregator,0,Web,0
+C01428,2024-07-28,Karama,18-24,Organic Search,0,Android App,0
+C01429,2024-04-27,International City,35-44,Google Ads,0,iOS App,0
+C01430,2026-02-13,Deira,45-54,Google Ads,0,Web,0
+C01431,2025-04-28,Dubai Silicon Oasis,35-44,Food Aggregator,0,Android App,1
+C01432,2025-12-31,Al Barsha,45-54,Food Aggregator,1,Aggregator App,0
+C01433,2026-01-26,Sheikh Zayed Road,35-44,Food Aggregator,0,Android App,0
+C01434,2025-01-15,JVC,25-34,Referral,1,Web,0
+C01435,2025-01-31,Sheikh Zayed Road,45-54,Google Ads,0,Android App,0
+C01436,2025-09-19,Dubai Silicon Oasis,25-34,Food Aggregator,0,iOS App,1
+C01437,2024-05-08,Dubai Marina,35-44,Food Aggregator,0,Android App,1
+C01438,2025-10-06,Deira,35-44,Google Ads,0,iOS App,0
+C01439,2025-09-12,JLT,45-54,Walk-in,0,Web,0
+C01440,2025-08-31,Business Bay,45-54,Food Aggregator,0,Web,0
+C01441,2025-09-23,Deira,18-24,Google Ads,0,iOS App,0
+C01442,2025-12-12,Dubai Marina,35-44,Organic Search,0,Android App,0
+C01443,2025-09-12,Karama,25-34,Instagram Ads,0,Aggregator App,1
+C01444,2026-02-26,Downtown Dubai,35-44,Food Aggregator,0,iOS App,0
+C01445,2025-02-09,Deira,35-44,Organic Search,0,Aggregator App,0
+C01446,2025-06-14,Deira,25-34,Google Ads,0,iOS App,-1
+C01447,2024-04-19,Al Barsha,45-54,Referral,1,iOS App,0
+C01448,2025-10-01,Business Bay,25-34,Food Aggregator,0,Android App,0
+C01449,2026-01-07,Business Bay,35-44,Food Aggregator,0,iOS App,0
+C01450,2025-10-18,Dubai Marina,55+,Food Aggregator,0,Aggregator App,0
+C01451,2025-01-20,Bur Dubai,35-44,Instagram Ads,0,Web,0
+C01452,2025-02-04,JLT,35-44,Organic Search,0,Web,0
+C01453,2026-02-22,Sheikh Zayed Road,18-24,Referral,1,Web,0
+C01454,2025-01-09,Mirdif,25-34,Organic Search,0,Web,0
+C01455,2025-10-22,JLT,18-24,Google Ads,0,Web,1
+C01456,2025-12-28,Academic City,25-34,Walk-in,0,Web,0
+C01457,2025-02-18,Mirdif,25-34,Google Ads,0,Aggregator App,0
+C01458,2024-11-16,Karama,25-34,Referral,1,Android App,1
+C01459,2025-03-10,JLT,35-44,Referral,1,Android App,-1
+C01460,2026-02-10,JVC,25-34,Food Aggregator,0,Android App,0
+C01461,2024-11-13,International City,35-44,Google Ads,0,Android App,0
+C01462,2024-10-10,Academic City,45-54,Google Ads,0,iOS App,0
+C01463,2025-12-09,Al Barsha,25-34,Organic Search,0,Android App,0
+C01464,2024-11-17,Academic City,35-44,Referral,1,Android App,1
+C01465,2025-09-24,Mirdif,18-24,Instagram Ads,0,iOS App,1
+C01466,2024-04-05,Downtown Dubai,25-34,Google Ads,0,Aggregator App,-1
+C01467,2025-06-24,Bur Dubai,35-44,Food Aggregator,0,Web,0
+C01468,2024-04-18,JVC,18-24,Organic Search,0,iOS App,0
+C01469,2025-12-20,JLT,25-34,Google Ads,0,Aggregator App,0
+C01470,2025-12-01,JLT,45-54,Organic Search,0,Aggregator App,1
+C01471,2026-02-07,Mirdif,25-34,Instagram Ads,0,Aggregator App,0
+C01472,2025-04-23,Business Bay,35-44,Organic Search,1,iOS App,0
+C01473,2025-09-09,Sheikh Zayed Road,35-44,Organic Search,0,Android App,0
+C01474,2025-01-05,Academic City,25-34,Walk-in,0,Android App,0
+C01475,2024-03-26,International City,35-44,Walk-in,0,Web,1
+C01476,2025-07-11,Downtown Dubai,25-34,Food Aggregator,0,Android App,0
+C01477,2026-02-08,Academic City,18-24,Referral,1,Web,0
+C01478,2025-11-26,Bur Dubai,55+,Food Aggregator,0,Web,0
+C01479,2025-07-02,JLT,25-34,Walk-in,0,Aggregator App,0
+C01480,2025-02-19,Dubai Silicon Oasis,35-44,Google Ads,0,Android App,0
+C01481,2024-10-03,Sheikh Zayed Road,25-34,Organic Search,0,Aggregator App,0
+C01482,2025-01-27,JLT,18-24,Referral,1,Web,0
+C01483,2025-03-06,JLT,35-44,Walk-in,0,iOS App,0
+C01484,2025-06-13,Dubai Marina,35-44,Instagram Ads,0,Web,0
+C01485,2025-11-26,Sheikh Zayed Road,25-34,Google Ads,0,iOS App,0
+C01486,2026-01-25,Dubai Marina,35-44,Instagram Ads,0,iOS App,0
+C01487,2025-10-22,International City,25-34,Instagram Ads,0,Aggregator App,0
+C01488,2025-08-10,Business Bay,25-34,Food Aggregator,0,Android App,0
+C01489,2026-01-24,Mirdif,35-44,Instagram Ads,0,Android App,0
+C01490,2025-12-30,Sheikh Zayed Road,35-44,Walk-in,0,Aggregator App,0
+C01491,2025-11-12,Business Bay,25-34,Food Aggregator,0,Android App,0
+C01492,2025-01-30,International City,35-44,Organic Search,0,iOS App,0
+C01493,2024-11-03,JLT,35-44,Food Aggregator,0,iOS App,0
+C01494,2024-10-31,Downtown Dubai,45-54,Food Aggregator,0,Android App,0
+C01495,2025-03-21,International City,45-54,Google Ads,0,iOS App,0
+C01496,2025-08-18,Academic City,25-34,Google Ads,0,iOS App,0
+C01497,2025-01-27,Sheikh Zayed Road,25-34,Food Aggregator,0,Web,1
+C01498,2025-11-24,Downtown Dubai,55+,Google Ads,0,iOS App,0
+C01499,2024-08-06,Business Bay,45-54,Organic Search,0,Android App,0
+C01500,2024-12-20,International City,25-34,Instagram Ads,0,iOS App,0
+C01501,2025-09-20,JLT,25-34,Instagram Ads,0,Android App,0
+C01502,2024-12-03,JVC,25-34,Referral,1,Android App,1
+C01503,2026-02-20,Bur Dubai,45-54,Organic Search,0,Android App,0
+C01504,2024-07-31,Deira,45-54,Referral,1,iOS App,0
+C01505,2025-04-26,Dubai Marina,45-54,Google Ads,0,iOS App,-1
+C01506,2025-11-30,Al Barsha,25-34,Food Aggregator,0,iOS App,0
+C01507,2026-01-21,Karama,45-54,Google Ads,0,iOS App,0
+C01508,2025-10-11,JVC,18-24,Walk-in,0,Android App,-1
+C01509,2025-02-14,JVC,25-34,Walk-in,0,iOS App,0
+C01510,2025-12-14,JLT,25-34,Organic Search,0,iOS App,0
+C01511,2025-12-06,Sheikh Zayed Road,25-34,Referral,1,iOS App,0
+C01512,2025-11-25,Dubai Silicon Oasis,35-44,Instagram Ads,0,Web,0
+C01513,2024-11-28,Dubai Silicon Oasis,25-34,Food Aggregator,0,Android App,1
+C01514,2025-11-08,Sheikh Zayed Road,25-34,Referral,1,Android App,0
+C01515,2025-07-10,Bur Dubai,45-54,Instagram Ads,0,Android App,1
+C01516,2025-10-22,Business Bay,18-24,Instagram Ads,0,Android App,0
+C01517,2024-10-27,Bur Dubai,25-34,Google Ads,0,iOS App,0
+C01518,2026-02-11,Bur Dubai,25-34,Food Aggregator,0,Android App,0
+C01519,2026-04-04,Dubai Marina,25-34,Food Aggregator,0,Android App,0
+C01520,2024-07-14,Academic City,25-34,Organic Search,0,Android App,0
+C01521,2025-04-11,International City,35-44,Instagram Ads,0,iOS App,0
+C01522,2025-10-25,Dubai Marina,25-34,Google Ads,0,Aggregator App,0
+C01523,2026-03-16,Dubai Marina,25-34,Referral,1,Web,0
+C01524,2024-10-15,Al Barsha,45-54,Organic Search,0,iOS App,0
+C01525,2024-09-20,Dubai Marina,18-24,Instagram Ads,1,Aggregator App,0
+C01526,2024-07-21,JVC,35-44,Food Aggregator,0,iOS App,0
+C01527,2025-07-03,Downtown Dubai,25-34,Google Ads,1,iOS App,1
+C01528,2026-03-01,Business Bay,45-54,Food Aggregator,0,iOS App,0
+C01529,2026-01-11,International City,18-24,Google Ads,0,Aggregator App,0
+C01530,2025-10-06,Karama,35-44,Google Ads,0,iOS App,0
+C01531,2026-03-27,Al Barsha,35-44,Referral,1,Web,0
+C01532,2025-09-25,Downtown Dubai,35-44,Instagram Ads,0,Android App,0
+C01533,2025-04-27,Bur Dubai,45-54,Instagram Ads,0,Android App,1
+C01534,2026-02-20,Downtown Dubai,18-24,Walk-in,0,Android App,0
+C01535,2024-08-22,Mirdif,25-34,Food Aggregator,0,iOS App,-1
+C01536,2025-09-04,Mirdif,45-54,Food Aggregator,0,Web,0
+C01537,2026-02-09,Dubai Silicon Oasis,45-54,Organic Search,0,Android App,0
+C01538,2025-09-05,Al Barsha,25-34,Organic Search,0,Android App,0
+C01539,2025-10-09,Business Bay,35-44,Organic Search,0,iOS App,0
+C01540,2025-07-08,Dubai Marina,35-44,Walk-in,0,Web,0
+C01541,2025-06-14,Deira,35-44,Food Aggregator,0,Web,1
+C01542,2024-03-08,Mirdif,45-54,Google Ads,0,Android App,0
+C01543,2026-03-06,Mirdif,45-54,Walk-in,1,Android App,0
+C01544,2026-02-02,Dubai Marina,25-34,Organic Search,0,iOS App,0
+C01545,2025-08-28,International City,35-44,Google Ads,0,Android App,-1
+C01546,2026-02-06,JVC,25-34,Organic Search,0,iOS App,0
+C01547,2026-03-10,Academic City,18-24,Instagram Ads,1,Web,0
+C01548,2024-12-08,Deira,45-54,Walk-in,0,iOS App,0
+C01549,2024-11-20,Dubai Marina,35-44,Food Aggregator,0,iOS App,0
+C01550,2025-12-28,International City,18-24,Organic Search,0,iOS App,0
+C01551,2025-12-05,International City,35-44,Instagram Ads,0,iOS App,0
+C01552,2026-03-21,Al Barsha,25-34,Referral,1,Android App,0
+C01553,2025-09-27,International City,18-24,Organic Search,0,Web,0
+C01554,2025-08-24,Business Bay,35-44,Google Ads,0,Android App,1
+C01555,2025-11-15,Business Bay,35-44,Referral,1,Android App,0
+C01556,2025-08-14,International City,25-34,Instagram Ads,0,Android App,0
+C01557,2026-03-20,JLT,18-24,Instagram Ads,0,Android App,-1
+C01558,2025-03-27,JLT,35-44,Instagram Ads,0,Aggregator App,-1
+C01559,2024-11-04,Business Bay,18-24,Walk-in,0,Web,0
+C01560,2024-11-17,Dubai Marina,45-54,Instagram Ads,0,Aggregator App,0
+C01561,2025-06-28,Mirdif,25-34,Referral,1,Aggregator App,0
+C01562,2025-01-17,Dubai Silicon Oasis,45-54,Instagram Ads,1,Aggregator App,0
+C01563,2025-11-14,Bur Dubai,18-24,Referral,1,Android App,0
+C01564,2024-07-26,Al Barsha,18-24,Organic Search,0,Android App,-1
+C01565,2024-10-18,Dubai Silicon Oasis,25-34,Organic Search,0,Web,1
+C01566,2026-01-27,Mirdif,35-44,Food Aggregator,0,iOS App,0
+C01567,2024-06-16,Bur Dubai,55+,Food Aggregator,0,Android App,1
+C01568,2026-03-15,Dubai Marina,25-34,Instagram Ads,0,Aggregator App,0
+C01569,2025-06-22,Dubai Silicon Oasis,25-34,Instagram Ads,0,Android App,0
+C01570,2025-04-12,Business Bay,18-24,Walk-in,0,iOS App,0
+C01571,2024-04-09,JLT,35-44,Organic Search,0,Android App,0
+C01572,2024-08-22,Business Bay,25-34,Organic Search,0,iOS App,-1
+C01573,2025-06-16,Mirdif,45-54,Google Ads,0,Android App,0
+C01574,2024-09-11,Mirdif,25-34,Instagram Ads,0,Android App,1
+C01575,2025-11-19,Business Bay,35-44,Referral,1,Android App,0
+C01576,2025-08-02,Sheikh Zayed Road,45-54,Referral,1,Android App,0
+C01577,2026-02-17,Dubai Marina,18-24,Google Ads,0,iOS App,0
+C01578,2025-06-07,Deira,25-34,Referral,1,Android App,0
+C01579,2024-06-25,Deira,45-54,Google Ads,0,iOS App,1
+C01580,2024-10-22,Al Barsha,25-34,Food Aggregator,0,Android App,0
+C01581,2024-09-06,Business Bay,35-44,Organic Search,0,Android App,0
+C01582,2025-11-18,Business Bay,45-54,Instagram Ads,1,iOS App,0
+C01583,2025-08-23,JVC,25-34,Referral,1,Aggregator App,-1
+C01584,2024-06-04,International City,45-54,Instagram Ads,0,Android App,1
+C01585,2026-03-19,JLT,25-34,Organic Search,0,iOS App,0
+C01586,2025-03-25,JLT,35-44,Instagram Ads,0,Android App,1
+C01587,2025-11-23,Dubai Silicon Oasis,25-34,Food Aggregator,0,iOS App,0
+C01588,2024-05-06,Sheikh Zayed Road,25-34,Organic Search,0,iOS App,0
+C01589,2026-04-01,Mirdif,18-24,Food Aggregator,0,Aggregator App,0
+C01590,2025-10-04,Mirdif,18-24,Food Aggregator,0,Web,1
+C01591,2024-03-22,Sheikh Zayed Road,25-34,Referral,1,Web,0
+C01592,2025-08-04,Downtown Dubai,25-34,Instagram Ads,0,Android App,1
+C01593,2024-07-13,Dubai Marina,35-44,Food Aggregator,0,Aggregator App,0
+C01594,2024-10-10,JVC,18-24,Instagram Ads,0,Aggregator App,0
+C01595,2025-08-16,Dubai Marina,25-34,Walk-in,0,iOS App,0
+C01596,2024-05-05,International City,25-34,Referral,1,iOS App,0
+C01597,2026-03-29,International City,25-34,Organic Search,0,Android App,0
+C01598,2026-02-12,International City,25-34,Food Aggregator,1,Android App,0
+C01599,2024-08-27,Academic City,18-24,Google Ads,0,Android App,0
+C01600,2024-09-04,Al Barsha,35-44,Google Ads,0,iOS App,1
+C01601,2024-03-13,Business Bay,35-44,Google Ads,0,Web,0
+C01602,2025-09-17,International City,35-44,Referral,1,iOS App,1
+C01603,2026-04-10,Dubai Marina,25-34,Food Aggregator,0,Web,0
+C01604,2025-01-13,Business Bay,45-54,Walk-in,0,Android App,1
+C01605,2025-06-15,Dubai Silicon Oasis,35-44,Instagram Ads,0,iOS App,0
+C01606,2025-07-18,Mirdif,35-44,Referral,1,Aggregator App,1
+C01607,2024-07-03,Deira,25-34,Referral,1,Android App,0
+C01608,2025-11-08,JLT,25-34,Referral,1,Web,0
+C01609,2024-06-02,Mirdif,25-34,Google Ads,0,Aggregator App,0
+C01610,2024-06-03,JVC,25-34,Instagram Ads,0,iOS App,0
+C01611,2024-06-24,Dubai Marina,35-44,Food Aggregator,0,iOS App,0
+C01612,2026-01-15,Dubai Marina,25-34,Instagram Ads,0,iOS App,0
+C01613,2025-08-26,International City,18-24,Instagram Ads,0,iOS App,1
+C01614,2025-10-26,Dubai Silicon Oasis,18-24,Google Ads,0,Aggregator App,0
+C01615,2025-05-28,Dubai Marina,18-24,Instagram Ads,0,Web,0
+C01616,2026-03-06,Downtown Dubai,25-34,Organic Search,0,Android App,0
+C01617,2024-05-13,Karama,18-24,Organic Search,0,Web,0
+C01618,2024-06-03,JLT,35-44,Referral,1,Aggregator App,0
+C01619,2024-12-27,Academic City,25-34,Walk-in,0,iOS App,-1
+C01620,2026-01-14,JLT,35-44,Google Ads,0,iOS App,0
+C01621,2024-04-15,Al Barsha,45-54,Organic Search,0,Aggregator App,0
+C01622,2026-03-12,JLT,45-54,Food Aggregator,1,Web,0
+C01623,2024-11-21,Sheikh Zayed Road,35-44,Instagram Ads,0,iOS App,0
+C01624,2026-03-13,JVC,25-34,Walk-in,0,Android App,0
+C01625,2026-01-08,Bur Dubai,35-44,Google Ads,0,iOS App,0
+C01626,2025-11-01,JLT,45-54,Instagram Ads,0,Android App,0
+C01627,2025-08-02,Dubai Marina,25-34,Google Ads,0,Android App,0
+C01628,2025-11-26,JLT,18-24,Instagram Ads,0,iOS App,0
+C01629,2025-01-30,Downtown Dubai,35-44,Food Aggregator,0,Web,0
+C01630,2024-07-14,Academic City,18-24,Organic Search,0,Android App,0
+C01631,2025-05-06,International City,35-44,Food Aggregator,0,Web,-1
+C01632,2025-03-25,Bur Dubai,18-24,Food Aggregator,0,Android App,-1
+C01633,2024-08-13,Bur Dubai,18-24,Food Aggregator,0,Android App,0
+C01634,2025-03-31,Karama,35-44,Walk-in,0,iOS App,0
+C01635,2025-05-10,Business Bay,35-44,Instagram Ads,0,iOS App,1
+C01636,2024-07-16,JLT,35-44,Google Ads,0,Web,0
+C01637,2025-09-06,JVC,45-54,Food Aggregator,0,Android App,1
+C01638,2025-12-19,International City,45-54,Instagram Ads,0,iOS App,0
+C01639,2025-08-25,JLT,25-34,Organic Search,0,Aggregator App,0
+C01640,2025-03-02,Deira,55+,Instagram Ads,0,Web,0
+C01641,2025-11-23,Bur Dubai,25-34,Instagram Ads,0,iOS App,0
+C01642,2024-05-24,Mirdif,25-34,Food Aggregator,0,iOS App,1
+C01643,2025-11-16,Dubai Marina,45-54,Google Ads,0,Android App,0
+C01644,2025-11-24,Al Barsha,25-34,Referral,1,iOS App,0
+C01645,2025-07-02,JLT,45-54,Walk-in,0,Aggregator App,0
+C01646,2025-07-28,JVC,18-24,Instagram Ads,0,Android App,0
+C01647,2024-12-12,Al Barsha,18-24,Food Aggregator,0,iOS App,-1
+C01648,2024-05-03,Downtown Dubai,18-24,Organic Search,0,Android App,-1
+C01649,2024-12-08,Deira,35-44,Organic Search,0,iOS App,0
+C01650,2025-06-29,Sheikh Zayed Road,45-54,Organic Search,0,Android App,0
+C01651,2025-06-26,Al Barsha,25-34,Instagram Ads,0,iOS App,1
+C01652,2025-11-18,Dubai Silicon Oasis,18-24,Instagram Ads,0,Aggregator App,0
+C01653,2025-03-05,Business Bay,25-34,Google Ads,0,Web,0
+C01654,2024-09-28,JVC,25-34,Instagram Ads,0,Aggregator App,0
+C01655,2025-06-19,Downtown Dubai,35-44,Organic Search,0,iOS App,0
+C01656,2025-06-10,JLT,35-44,Referral,1,Android App,0
+C01657,2026-03-30,Business Bay,18-24,Organic Search,0,Web,0
+C01658,2026-01-08,Al Barsha,25-34,Food Aggregator,0,Android App,1
+C01659,2026-03-29,JVC,35-44,Walk-in,1,Android App,-1
+C01660,2026-04-06,Downtown Dubai,25-34,Food Aggregator,0,Aggregator App,0
+C01661,2025-12-16,JLT,25-34,Referral,1,Web,0
+C01662,2025-08-28,Downtown Dubai,35-44,Referral,1,Aggregator App,0
+C01663,2025-08-15,Karama,25-34,Referral,1,Android App,0
+C01664,2025-12-21,Deira,18-24,Walk-in,0,Android App,0
+C01665,2025-12-31,Dubai Marina,25-34,Walk-in,0,Android App,0
+C01666,2026-03-31,Dubai Silicon Oasis,35-44,Google Ads,0,Android App,0
+C01667,2025-06-25,International City,25-34,Referral,1,iOS App,1
+C01668,2025-12-04,JLT,45-54,Food Aggregator,0,Aggregator App,0
+C01669,2024-06-14,Bur Dubai,25-34,Organic Search,0,Android App,0
+C01670,2024-04-29,Bur Dubai,25-34,Google Ads,0,Android App,0
+C01671,2024-03-12,Dubai Silicon Oasis,35-44,Referral,1,Aggregator App,0
+C01672,2026-03-06,Downtown Dubai,25-34,Food Aggregator,0,Web,0
+C01673,2024-06-27,Dubai Marina,25-34,Instagram Ads,0,iOS App,0
+C01674,2026-03-26,Dubai Silicon Oasis,18-24,Instagram Ads,0,Android App,0
+C01675,2025-07-23,Business Bay,35-44,Organic Search,0,Android App,0
+C01676,2025-02-14,Al Barsha,25-34,Google Ads,0,iOS App,0
+C01677,2025-09-22,Dubai Silicon Oasis,45-54,Walk-in,0,iOS App,0
+C01678,2024-03-31,JLT,25-34,Walk-in,0,Android App,-1
+C01679,2025-07-18,International City,25-34,Instagram Ads,0,Web,0
+C01680,2025-08-02,Dubai Marina,25-34,Instagram Ads,0,Aggregator App,0
+C01681,2024-08-31,JLT,25-34,Food Aggregator,0,Android App,1
+C01682,2024-12-25,JVC,45-54,Food Aggregator,0,Android App,0
+C01683,2024-09-10,Mirdif,18-24,Google Ads,0,iOS App,0
+C01684,2025-06-17,Bur Dubai,45-54,Instagram Ads,0,Aggregator App,0
+C01685,2024-06-18,JLT,18-24,Organic Search,0,Aggregator App,-1
+C01686,2025-12-17,International City,25-34,Food Aggregator,0,Aggregator App,0
+C01687,2025-12-24,International City,18-24,Referral,1,Android App,0
+C01688,2025-12-02,Dubai Silicon Oasis,35-44,Instagram Ads,0,iOS App,0
+C01689,2024-08-20,Al Barsha,25-34,Walk-in,0,Android App,0
+C01690,2025-08-13,JLT,35-44,Referral,1,Android App,0
+C01691,2026-01-07,Deira,45-54,Walk-in,0,Android App,0
+C01692,2026-03-15,JLT,35-44,Google Ads,0,iOS App,0
+C01693,2025-08-04,Bur Dubai,25-34,Google Ads,0,iOS App,0
+C01694,2025-10-19,Sheikh Zayed Road,35-44,Walk-in,0,Android App,0
+C01695,2024-07-25,Sheikh Zayed Road,25-34,Walk-in,0,Aggregator App,0
+C01696,2025-06-05,Deira,18-24,Walk-in,0,Web,0
+C01697,2025-08-24,Mirdif,25-34,Food Aggregator,0,Web,1
+C01698,2024-11-08,JVC,45-54,Google Ads,0,iOS App,0
+C01699,2025-02-26,Dubai Marina,25-34,Instagram Ads,0,Web,0
+C01700,2024-03-16,Downtown Dubai,35-44,Instagram Ads,0,Android App,1
+C01701,2025-09-16,Karama,35-44,Walk-in,0,iOS App,0
+C01702,2025-05-27,Academic City,25-34,Instagram Ads,0,Android App,1
+C01703,2025-11-02,Al Barsha,25-34,Food Aggregator,0,iOS App,0
+C01704,2024-06-03,JVC,35-44,Walk-in,0,Aggregator App,0
+C01705,2024-05-25,JVC,25-34,Walk-in,0,Aggregator App,0
+C01706,2025-12-27,Downtown Dubai,25-34,Walk-in,0,iOS App,0
+C01707,2025-11-15,Mirdif,25-34,Google Ads,0,Android App,0
+C01708,2024-08-17,Mirdif,45-54,Google Ads,0,Android App,0
+C01709,2026-01-14,Dubai Silicon Oasis,25-34,Walk-in,0,iOS App,0
+C01710,2025-05-08,Academic City,25-34,Instagram Ads,0,Android App,-1
+C01711,2024-04-08,Dubai Silicon Oasis,18-24,Organic Search,0,Web,1
+C01712,2025-11-10,Al Barsha,18-24,Walk-in,0,Web,1
+C01713,2024-09-25,Dubai Silicon Oasis,55+,Referral,1,iOS App,1
+C01714,2024-11-16,Academic City,25-34,Google Ads,0,Android App,0
+C01715,2025-10-23,Dubai Marina,35-44,Organic Search,0,iOS App,0
+C01716,2024-07-26,Karama,35-44,Google Ads,0,iOS App,0
+C01717,2026-01-05,JLT,25-34,Walk-in,0,iOS App,0
+C01718,2025-05-29,Karama,35-44,Referral,1,iOS App,1
+C01719,2024-06-16,JVC,55+,Instagram Ads,0,iOS App,0
+C01720,2026-02-13,Deira,35-44,Google Ads,0,Android App,0
+C01721,2024-05-10,Bur Dubai,35-44,Food Aggregator,0,Web,-1
+C01722,2025-06-20,JLT,25-34,Walk-in,0,iOS App,0
+C01723,2024-11-04,Sheikh Zayed Road,45-54,Instagram Ads,0,iOS App,1
+C01724,2025-12-13,Downtown Dubai,18-24,Referral,1,Aggregator App,0
+C01725,2024-06-27,Sheikh Zayed Road,35-44,Instagram Ads,0,Aggregator App,0
+C01726,2025-12-20,Mirdif,25-34,Google Ads,0,iOS App,0
+C01727,2025-01-16,Dubai Marina,35-44,Instagram Ads,0,Android App,0
+C01728,2025-06-14,International City,45-54,Google Ads,0,iOS App,0
+C01729,2024-04-02,Academic City,35-44,Referral,1,Aggregator App,0
+C01730,2025-09-05,International City,18-24,Instagram Ads,0,Android App,0
+C01731,2025-01-29,Dubai Marina,35-44,Instagram Ads,0,iOS App,-1
+C01732,2025-12-23,Downtown Dubai,45-54,Organic Search,0,Web,0
+C01733,2024-09-30,Deira,35-44,Organic Search,0,Web,-1
+C01734,2025-06-13,Dubai Marina,45-54,Food Aggregator,0,iOS App,0
+C01735,2025-06-27,Dubai Silicon Oasis,45-54,Instagram Ads,0,iOS App,0
+C01736,2026-03-09,JLT,45-54,Organic Search,0,Android App,0
+C01737,2025-06-05,Downtown Dubai,25-34,Walk-in,1,iOS App,0
+C01738,2025-09-07,Mirdif,25-34,Instagram Ads,0,iOS App,0
+C01739,2026-03-20,Deira,45-54,Walk-in,0,Web,0
+C01740,2025-08-25,JVC,45-54,Referral,1,Web,0
+C01741,2025-08-01,Downtown Dubai,18-24,Food Aggregator,0,Web,0
+C01742,2026-02-04,Bur Dubai,25-34,Google Ads,0,Web,0
+C01743,2024-09-13,Downtown Dubai,25-34,Organic Search,0,Android App,0
+C01744,2026-02-26,Bur Dubai,35-44,Food Aggregator,0,Android App,0
+C01745,2024-12-12,Karama,45-54,Food Aggregator,0,Web,-1
+C01746,2025-09-09,Karama,35-44,Instagram Ads,0,iOS App,1
+C01747,2025-09-22,Karama,18-24,Food Aggregator,0,iOS App,1
+C01748,2025-05-22,Academic City,25-34,Google Ads,0,iOS App,1
+C01749,2026-01-05,Deira,45-54,Walk-in,0,Web,0
+C01750,2026-03-11,Deira,25-34,Food Aggregator,0,Android App,0
+C01751,2026-02-24,Deira,18-24,Organic Search,0,Android App,-1
+C01752,2024-11-05,Dubai Silicon Oasis,25-34,Food Aggregator,0,Android App,1
+C01753,2025-09-08,Sheikh Zayed Road,45-54,Walk-in,0,Aggregator App,0
+C01754,2025-08-10,Business Bay,25-34,Food Aggregator,0,iOS App,0
+C01755,2026-03-22,Dubai Silicon Oasis,25-34,Organic Search,0,Android App,0
+C01756,2025-06-22,International City,25-34,Food Aggregator,0,Web,1
+C01757,2025-06-20,Sheikh Zayed Road,55+,Referral,1,Android App,1
+C01758,2024-09-06,JLT,25-34,Instagram Ads,0,Android App,-1
+C01759,2025-11-27,International City,25-34,Food Aggregator,0,iOS App,0
+C01760,2025-12-09,Dubai Marina,18-24,Google Ads,0,Aggregator App,0
+C01761,2024-03-23,Bur Dubai,25-34,Food Aggregator,0,Android App,1
+C01762,2025-06-22,JLT,45-54,Referral,1,Aggregator App,0
+C01763,2025-03-08,Sheikh Zayed Road,35-44,Instagram Ads,0,Web,0
+C01764,2025-07-06,Bur Dubai,25-34,Walk-in,0,Aggregator App,0
+C01765,2024-10-31,Karama,45-54,Referral,1,iOS App,0
+C01766,2024-12-19,JVC,25-34,Google Ads,0,Android App,1
+C01767,2026-01-31,Bur Dubai,45-54,Instagram Ads,0,iOS App,0
+C01768,2025-06-12,Bur Dubai,18-24,Organic Search,0,iOS App,0
+C01769,2026-03-09,Karama,25-34,Referral,1,iOS App,-1
+C01770,2024-03-28,JLT,45-54,Google Ads,0,Android App,0
+C01771,2025-02-25,Dubai Silicon Oasis,45-54,Walk-in,0,Android App,0
+C01772,2025-01-02,Bur Dubai,35-44,Walk-in,0,Android App,0
+C01773,2026-03-18,Sheikh Zayed Road,35-44,Food Aggregator,0,iOS App,0
+C01774,2024-09-02,JVC,45-54,Instagram Ads,0,iOS App,0
+C01775,2025-11-08,Bur Dubai,35-44,Food Aggregator,0,Android App,0
+C01776,2025-10-06,Sheikh Zayed Road,25-34,Organic Search,0,Web,0
+C01777,2026-01-27,Al Barsha,25-34,Food Aggregator,0,iOS App,0
+C01778,2025-12-25,Sheikh Zayed Road,35-44,Google Ads,0,Web,0
+C01779,2025-08-16,Mirdif,35-44,Walk-in,0,iOS App,0
+C01780,2025-07-27,Mirdif,45-54,Instagram Ads,1,Android App,0
+C01781,2026-02-04,Dubai Silicon Oasis,25-34,Instagram Ads,0,Web,0
+C01782,2025-10-18,Dubai Silicon Oasis,25-34,Walk-in,0,Android App,0
+C01783,2025-11-13,Business Bay,25-34,Google Ads,0,Android App,0
+C01784,2024-05-19,JLT,45-54,Food Aggregator,1,Aggregator App,1
+C01785,2024-03-19,JLT,18-24,Walk-in,0,iOS App,0
+C01786,2025-11-30,Dubai Silicon Oasis,45-54,Google Ads,0,Android App,0
+C01787,2024-04-05,Bur Dubai,18-24,Google Ads,0,Aggregator App,0
+C01788,2024-09-03,Academic City,25-34,Google Ads,0,Aggregator App,0
+C01789,2025-04-27,Al Barsha,45-54,Food Aggregator,0,Android App,0
+C01790,2026-03-26,Mirdif,25-34,Walk-in,0,iOS App,0
+C01791,2025-12-21,Karama,45-54,Instagram Ads,0,iOS App,0
+C01792,2025-09-19,Downtown Dubai,18-24,Food Aggregator,0,Aggregator App,0
+C01793,2024-04-14,Deira,25-34,Instagram Ads,0,Web,-1
+C01794,2024-04-29,Business Bay,35-44,Referral,1,iOS App,0
+C01795,2024-03-27,JLT,45-54,Food Aggregator,0,iOS App,0
+C01796,2024-05-02,International City,18-24,Food Aggregator,0,Web,-1
+C01797,2024-10-20,JVC,25-34,Google Ads,0,Android App,0
+C01798,2025-12-21,Bur Dubai,35-44,Instagram Ads,0,Aggregator App,0
+C01799,2026-01-10,JLT,55+,Instagram Ads,0,Android App,0
+C01800,2024-11-27,Dubai Marina,45-54,Organic Search,0,Android App,0
+C01801,2025-01-03,Al Barsha,45-54,Instagram Ads,0,iOS App,0
+C01802,2024-08-13,International City,25-34,Food Aggregator,0,Android App,-1
+C01803,2025-05-24,Downtown Dubai,35-44,Instagram Ads,0,iOS App,0
+C01804,2024-10-10,International City,45-54,Instagram Ads,0,iOS App,0
+C01805,2025-07-29,International City,45-54,Food Aggregator,0,iOS App,0
+C01806,2026-01-14,Karama,45-54,Instagram Ads,1,iOS App,-1
+C01807,2025-08-16,Al Barsha,45-54,Instagram Ads,0,Web,0
+C01808,2025-03-03,Al Barsha,45-54,Walk-in,0,iOS App,0
+C01809,2025-10-06,Bur Dubai,18-24,Organic Search,0,Android App,0
+C01810,2024-05-02,Deira,25-34,Instagram Ads,0,Web,-1
+C01811,2025-02-21,Dubai Marina,55+,Referral,1,iOS App,0
+C01812,2025-08-28,JVC,35-44,Instagram Ads,0,Android App,0
+C01813,2026-03-05,Mirdif,25-34,Instagram Ads,0,Aggregator App,0
+C01814,2025-10-26,Bur Dubai,25-34,Instagram Ads,0,Android App,-1
+C01815,2024-08-13,Dubai Marina,35-44,Instagram Ads,1,Android App,0
+C01816,2024-04-16,Downtown Dubai,45-54,Walk-in,0,Aggregator App,1
+C01817,2025-10-31,Sheikh Zayed Road,45-54,Google Ads,0,Aggregator App,0
+C01818,2025-04-01,Al Barsha,18-24,Instagram Ads,1,Aggregator App,0
+C01819,2024-10-12,Al Barsha,25-34,Instagram Ads,0,Android App,0
+C01820,2025-04-26,JVC,18-24,Walk-in,0,Android App,0
+C01821,2024-09-17,Dubai Marina,45-54,Organic Search,0,Android App,0
+C01822,2024-09-27,International City,25-34,Food Aggregator,0,iOS App,1
+C01823,2024-03-12,Downtown Dubai,35-44,Instagram Ads,0,Android App,0
+C01824,2025-02-04,Bur Dubai,35-44,Walk-in,1,Aggregator App,1
+C01825,2024-12-17,Bur Dubai,35-44,Instagram Ads,0,iOS App,0
+C01826,2026-01-12,Bur Dubai,35-44,Organic Search,0,Aggregator App,0
+C01827,2026-03-31,Deira,35-44,Google Ads,0,Aggregator App,0
+C01828,2024-07-29,Business Bay,35-44,Instagram Ads,0,iOS App,0
+C01829,2025-11-19,JLT,18-24,Food Aggregator,0,iOS App,0
+C01830,2025-09-07,Downtown Dubai,25-34,Referral,1,Aggregator App,0
+C01831,2025-08-26,Downtown Dubai,35-44,Referral,1,iOS App,0
+C01832,2024-10-07,Academic City,25-34,Organic Search,0,Web,0
+C01833,2024-10-15,Mirdif,35-44,Referral,1,iOS App,0
+C01834,2025-06-23,Dubai Marina,25-34,Instagram Ads,0,iOS App,0
+C01835,2026-03-14,Sheikh Zayed Road,45-54,Walk-in,0,iOS App,-1
+C01836,2025-08-19,International City,18-24,Food Aggregator,0,iOS App,0
+C01837,2024-06-29,JLT,35-44,Referral,1,Aggregator App,0
+C01838,2024-07-23,Bur Dubai,25-34,Food Aggregator,0,iOS App,0
+C01839,2025-05-05,Dubai Silicon Oasis,25-34,Referral,1,iOS App,0
+C01840,2025-04-16,Downtown Dubai,25-34,Google Ads,0,Web,0
+C01841,2025-01-27,Mirdif,35-44,Instagram Ads,0,Aggregator App,0
+C01842,2024-09-12,Deira,25-34,Referral,1,Android App,0
+C01843,2024-12-08,International City,35-44,Instagram Ads,0,Web,0
+C01844,2026-01-26,Dubai Silicon Oasis,35-44,Organic Search,0,iOS App,-1
+C01845,2026-03-21,Dubai Silicon Oasis,55+,Food Aggregator,0,Aggregator App,0
+C01846,2024-10-12,Karama,35-44,Organic Search,1,Web,0
+C01847,2024-08-29,Dubai Silicon Oasis,35-44,Referral,1,Aggregator App,0
+C01848,2025-09-10,Dubai Marina,45-54,Organic Search,0,Android App,0
+C01849,2025-09-19,Academic City,25-34,Google Ads,0,Aggregator App,0
+C01850,2025-04-07,Karama,35-44,Food Aggregator,1,Android App,0
+C01851,2025-11-24,Sheikh Zayed Road,25-34,Organic Search,0,Web,0
+C01852,2025-12-16,Sheikh Zayed Road,35-44,Referral,1,Web,-1
+C01853,2025-08-31,Dubai Silicon Oasis,18-24,Referral,1,iOS App,0
+C01854,2025-06-21,Dubai Marina,25-34,Food Aggregator,0,Aggregator App,1
+C01855,2024-05-29,JVC,35-44,Organic Search,0,Web,0
+C01856,2025-10-29,Dubai Silicon Oasis,25-34,Food Aggregator,0,Aggregator App,0
+C01857,2024-06-04,Mirdif,25-34,Google Ads,0,Android App,0
+C01858,2024-04-13,JVC,25-34,Google Ads,0,Aggregator App,0
+C01859,2024-08-24,Bur Dubai,45-54,Instagram Ads,0,iOS App,0
+C01860,2025-02-26,Academic City,25-34,Instagram Ads,0,Aggregator App,0
+C01861,2024-07-26,Mirdif,25-34,Google Ads,0,iOS App,0
+C01862,2026-02-15,Deira,55+,Organic Search,1,Android App,0
+C01863,2025-01-08,JLT,45-54,Google Ads,0,iOS App,0
+C01864,2026-01-22,Karama,18-24,Referral,1,Web,0
+C01865,2025-12-12,Al Barsha,25-34,Google Ads,0,Android App,0
+C01866,2025-07-18,Bur Dubai,18-24,Organic Search,0,Aggregator App,0
+C01867,2025-08-11,Downtown Dubai,45-54,Instagram Ads,0,Aggregator App,0
+C01868,2024-03-21,Sheikh Zayed Road,25-34,Google Ads,0,Android App,-1
+C01869,2026-02-24,Business Bay,25-34,Referral,1,Web,0
+C01870,2024-12-26,International City,25-34,Walk-in,0,Web,1
+C01871,2024-11-10,Dubai Silicon Oasis,35-44,Google Ads,0,Android App,0
+C01872,2024-06-25,Downtown Dubai,18-24,Referral,1,Android App,0
+C01873,2025-03-08,JLT,35-44,Organic Search,0,iOS App,0
+C01874,2025-08-09,Dubai Silicon Oasis,25-34,Walk-in,0,iOS App,0
+C01875,2025-06-12,Sheikh Zayed Road,35-44,Instagram Ads,0,Android App,1
+C01876,2025-11-09,Deira,45-54,Instagram Ads,0,Android App,0
+C01877,2025-08-22,Karama,25-34,Instagram Ads,0,Android App,0
+C01878,2024-07-01,JLT,25-34,Organic Search,0,Aggregator App,0
+C01879,2024-03-28,Dubai Marina,25-34,Food Aggregator,0,iOS App,0
+C01880,2025-10-03,JLT,35-44,Instagram Ads,0,Aggregator App,0
+C01881,2025-11-28,Dubai Silicon Oasis,18-24,Instagram Ads,0,Web,0
+C01882,2024-12-03,Sheikh Zayed Road,35-44,Organic Search,0,Web,0
+C01883,2025-09-17,Karama,25-34,Walk-in,0,Android App,0
+C01884,2025-06-01,International City,35-44,Food Aggregator,0,iOS App,1
+C01885,2025-10-07,Dubai Silicon Oasis,35-44,Walk-in,0,Aggregator App,0
+C01886,2025-02-28,International City,18-24,Food Aggregator,0,Web,-1
+C01887,2024-09-08,Sheikh Zayed Road,25-34,Walk-in,0,Aggregator App,0
+C01888,2025-01-31,Business Bay,35-44,Google Ads,0,iOS App,0
+C01889,2025-05-22,Mirdif,25-34,Organic Search,0,Android App,-1
+C01890,2024-10-16,Dubai Marina,35-44,Instagram Ads,0,Android App,0
+C01891,2026-01-01,JVC,55+,Instagram Ads,1,Android App,1
+C01892,2024-11-12,Mirdif,18-24,Food Aggregator,0,Web,-1
+C01893,2024-03-17,JVC,25-34,Organic Search,0,iOS App,0
+C01894,2025-08-19,Dubai Silicon Oasis,25-34,Organic Search,0,iOS App,0
+C01895,2024-04-27,JVC,18-24,Referral,1,iOS App,0
+C01896,2026-03-25,Al Barsha,55+,Organic Search,0,iOS App,0
+C01897,2024-12-29,Dubai Silicon Oasis,55+,Organic Search,0,iOS App,0
+C01898,2025-10-16,JLT,25-34,Organic Search,0,iOS App,0
+C01899,2024-06-06,Al Barsha,55+,Referral,1,Android App,0
+C01900,2024-03-27,JVC,18-24,Organic Search,0,Web,0
+C01901,2024-12-18,Al Barsha,55+,Organic Search,0,Web,0
+C01902,2024-11-06,Bur Dubai,45-54,Instagram Ads,0,Android App,0
+C01903,2025-10-08,Dubai Silicon Oasis,25-34,Food Aggregator,0,iOS App,1
+C01904,2025-11-09,Dubai Marina,35-44,Instagram Ads,0,Web,0
+C01905,2025-10-03,Karama,35-44,Organic Search,0,Android App,0
+C01906,2024-04-18,Karama,25-34,Walk-in,0,iOS App,-1
+C01907,2025-05-22,Business Bay,25-34,Food Aggregator,0,Android App,0
+C01908,2024-07-19,Bur Dubai,35-44,Organic Search,0,Aggregator App,1
+C01909,2026-01-29,Academic City,18-24,Instagram Ads,1,Android App,0
+C01910,2025-09-22,JLT,18-24,Organic Search,1,Aggregator App,-1
+C01911,2026-01-25,Dubai Silicon Oasis,25-34,Food Aggregator,0,iOS App,0
+C01912,2024-10-28,JLT,35-44,Instagram Ads,0,iOS App,0
+C01913,2024-12-24,Dubai Marina,25-34,Walk-in,0,iOS App,1
+C01914,2025-08-14,Sheikh Zayed Road,25-34,Food Aggregator,0,Web,1
+C01915,2025-12-20,Bur Dubai,25-34,Referral,1,Android App,0
+C01916,2025-06-11,Downtown Dubai,25-34,Organic Search,0,Android App,0
+C01917,2025-04-02,Al Barsha,35-44,Food Aggregator,0,Aggregator App,0
+C01918,2025-05-05,JLT,18-24,Food Aggregator,0,Android App,1
+C01919,2025-02-26,Business Bay,35-44,Food Aggregator,0,iOS App,1
+C01920,2026-03-06,Mirdif,25-34,Organic Search,0,Web,0
+C01921,2025-02-19,International City,35-44,Referral,1,iOS App,0
+C01922,2025-08-11,Sheikh Zayed Road,25-34,Food Aggregator,0,Android App,0
+C01923,2025-11-08,Al Barsha,45-54,Walk-in,0,Aggregator App,0
+C01924,2026-01-28,JLT,18-24,Referral,1,Android App,0
+C01925,2025-12-09,Mirdif,45-54,Google Ads,0,iOS App,0
+C01926,2024-06-05,Dubai Marina,25-34,Google Ads,0,Android App,0
+C01927,2026-01-12,Business Bay,18-24,Referral,1,iOS App,0
+C01928,2024-11-28,Dubai Marina,35-44,Walk-in,0,iOS App,0
+C01929,2025-08-23,International City,25-34,Referral,1,Android App,0
+C01930,2025-10-11,Karama,25-34,Instagram Ads,0,iOS App,0
+C01931,2025-06-26,JVC,45-54,Organic Search,0,iOS App,-1
+C01932,2024-08-12,International City,35-44,Referral,1,Android App,0
+C01933,2025-08-15,Deira,35-44,Food Aggregator,0,Android App,0
+C01934,2026-02-15,Al Barsha,55+,Organic Search,0,Android App,0
+C01935,2024-07-07,Academic City,25-34,Instagram Ads,0,Aggregator App,1
+C01936,2024-09-25,Dubai Silicon Oasis,18-24,Walk-in,0,iOS App,0
+C01937,2024-04-11,Deira,45-54,Google Ads,0,iOS App,0
+C01938,2025-12-17,Downtown Dubai,25-34,Instagram Ads,0,Aggregator App,0
+C01939,2024-12-28,Dubai Silicon Oasis,25-34,Instagram Ads,0,iOS App,-1
+C01940,2025-04-12,Sheikh Zayed Road,18-24,Instagram Ads,0,Aggregator App,0
+C01941,2024-07-08,JLT,25-34,Organic Search,0,Web,1
+C01942,2025-07-07,Downtown Dubai,25-34,Referral,1,Android App,0
+C01943,2026-03-08,Downtown Dubai,25-34,Referral,1,iOS App,-1
+C01944,2026-02-07,Dubai Marina,35-44,Referral,1,Android App,0
+C01945,2024-11-29,Bur Dubai,35-44,Referral,1,Aggregator App,0
+C01946,2026-03-26,Dubai Marina,45-54,Organic Search,0,iOS App,0
+C01947,2024-11-27,Sheikh Zayed Road,18-24,Organic Search,0,Web,1
+C01948,2024-08-21,Al Barsha,18-24,Organic Search,1,Aggregator App,1
+C01949,2025-06-27,Deira,35-44,Organic Search,0,Web,0
+C01950,2025-07-18,Academic City,18-24,Food Aggregator,0,iOS App,1
+C01951,2025-06-24,JVC,25-34,Organic Search,1,Web,0
+C01952,2024-04-20,Sheikh Zayed Road,35-44,Referral,1,Web,0
+C01953,2025-02-03,Academic City,35-44,Organic Search,0,iOS App,0
+C01954,2024-09-13,Academic City,25-34,Organic Search,0,Aggregator App,0
+C01955,2025-11-19,Deira,35-44,Organic Search,0,iOS App,0
+C01956,2025-01-09,Dubai Silicon Oasis,35-44,Google Ads,0,Aggregator App,0
+C01957,2025-03-27,Downtown Dubai,45-54,Referral,1,iOS App,1
+C01958,2026-03-12,Academic City,25-34,Food Aggregator,0,iOS App,0
+C01959,2025-01-27,Sheikh Zayed Road,35-44,Organic Search,0,Web,1
+C01960,2025-11-03,Business Bay,35-44,Referral,1,iOS App,0
+C01961,2024-09-21,Bur Dubai,25-34,Food Aggregator,0,iOS App,0
+C01962,2025-06-25,International City,35-44,Instagram Ads,0,iOS App,0
+C01963,2025-12-05,Dubai Silicon Oasis,35-44,Organic Search,0,Aggregator App,0
+C01964,2025-07-25,Karama,25-34,Organic Search,0,iOS App,0
+C01965,2024-10-24,Business Bay,25-34,Organic Search,0,Android App,0
+C01966,2025-12-06,Deira,25-34,Food Aggregator,0,Android App,0
+C01967,2025-06-19,Academic City,35-44,Instagram Ads,0,Android App,1
+C01968,2024-11-09,Dubai Silicon Oasis,18-24,Google Ads,0,Android App,-1
+C01969,2025-12-08,International City,25-34,Food Aggregator,0,iOS App,0
+C01970,2025-07-11,Sheikh Zayed Road,25-34,Instagram Ads,0,Aggregator App,1
+C01971,2024-07-13,Business Bay,35-44,Referral,1,Web,0
+C01972,2026-03-27,Dubai Marina,35-44,Organic Search,0,Aggregator App,0
+C01973,2026-03-13,Business Bay,25-34,Google Ads,0,Web,0
+C01974,2024-12-30,Bur Dubai,35-44,Organic Search,0,Aggregator App,0
+C01975,2025-01-24,Karama,25-34,Instagram Ads,0,Aggregator App,1
+C01976,2024-05-01,Dubai Silicon Oasis,25-34,Instagram Ads,0,Android App,1
+C01977,2025-06-06,Bur Dubai,35-44,Food Aggregator,0,Aggregator App,1
+C01978,2024-05-03,Downtown Dubai,18-24,Referral,1,iOS App,0
+C01979,2024-07-02,Business Bay,35-44,Food Aggregator,0,iOS App,0
+C01980,2024-12-24,Dubai Silicon Oasis,35-44,Organic Search,0,Android App,0
+C01981,2025-10-29,JLT,45-54,Walk-in,0,Android App,0
+C01982,2026-02-05,Al Barsha,25-34,Organic Search,0,Android App,-1
+C01983,2024-08-17,Dubai Silicon Oasis,25-34,Food Aggregator,0,Android App,-1
+C01984,2026-02-22,Karama,18-24,Food Aggregator,0,Android App,0
+C01985,2026-01-21,JLT,45-54,Referral,1,Aggregator App,0
+C01986,2024-11-14,Downtown Dubai,35-44,Google Ads,0,Android App,0
+C01987,2025-08-19,JLT,35-44,Food Aggregator,0,iOS App,0
+C01988,2025-06-21,Karama,35-44,Food Aggregator,0,Web,0
+C01989,2024-06-09,JVC,25-34,Organic Search,0,Android App,0
+C01990,2026-01-02,Al Barsha,35-44,Food Aggregator,0,Aggregator App,0
+C01991,2024-05-12,Dubai Silicon Oasis,45-54,Organic Search,0,iOS App,0
+C01992,2024-06-01,Sheikh Zayed Road,18-24,Google Ads,0,iOS App,1
+C01993,2026-03-17,Bur Dubai,55+,Referral,1,Aggregator App,0
+C01994,2025-07-02,Academic City,45-54,Food Aggregator,0,iOS App,0
+C01995,2026-01-11,Downtown Dubai,55+,Google Ads,0,Web,0
+C01996,2025-12-23,Al Barsha,45-54,Instagram Ads,0,iOS App,0
+C01997,2025-07-13,Dubai Silicon Oasis,25-34,Google Ads,0,Android App,0
+C01998,2024-06-23,Sheikh Zayed Road,35-44,Instagram Ads,0,Aggregator App,0
+C01999,2025-02-10,Dubai Marina,18-24,Google Ads,0,Android App,0
+C02000,2026-03-29,Downtown Dubai,35-44,Google Ads,0,iOS App,0
